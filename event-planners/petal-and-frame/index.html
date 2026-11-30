@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Petal &amp; Frame | Wedding flowers and photography</title>
+  <meta name="description" content="Petal &amp; Frame is a clean, minimal theme for wedding vendors such as florists and photographers, with a wedding budget planner and a booking inquiry.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Petal &amp; Frame</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#budget">Budget planner</a>
+        <a href="#book">Book</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="eyebrow">Wedding flowers &amp; photography</p>
+        <h1>Flowers you'll remember.<br>Photos you'll keep.</h1>
+        <div class="hero-row">
+          <p class="lead">A small studio of one florist and one photographer. Seasonal, garden-style flowers and honest, unposed photographs, for weddings of every size.</p>
+          <div class="hero-actions">
+            <a class="button" href="#book">Check our availability</a>
+            <a class="text-link" href="#budget">Plan your budget →</a>
+          </div>
+        </div>
+      </div>
+      <div class="container hero-gallery" aria-hidden="true">
+        <div class="frame f1"></div>
+        <div class="frame f2"></div>
+        <div class="frame f3"></div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Recent work</p><h2>A few favorite days</h2></div>
+        <div class="work-grid">
+          <figure><div class="frame f4" aria-hidden="true"></div><figcaption><strong>Ella &amp; Noah</strong> Peonies, ranunculus and a long table in May</figcaption></figure>
+          <figure><div class="frame f5" aria-hidden="true"></div><figcaption><strong>Grace &amp; Tom</strong> A meadow arch and dancing until midnight</figcaption></figure>
+          <figure><div class="frame f6" aria-hidden="true"></div><figcaption><strong>Ines &amp; Kofi</strong> Dahlias, citrus and a courthouse ceremony</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container services-grid">
+        <article>
+          <p class="eyebrow">Flowers</p>
+          <h2>Garden-style, in season</h2>
+          <p>Bouquets, boutonnieres, ceremony arches and table flowers, grown locally whenever we can.</p>
+          <ul class="price-list">
+            <li><span>Bridal bouquet</span><span>from $260</span></li>
+            <li><span>Ceremony arch</span><span>from $1,200</span></li>
+            <li><span>Table centerpieces</span><span>from $85 each</span></li>
+            <li><span>Full wedding flowers</span><span>from $3,500</span></li>
+          </ul>
+        </article>
+        <article>
+          <p class="eyebrow">Photography</p>
+          <h2>Honest, unposed, timeless</h2>
+          <p>We document the day as it happens, with a gentle hand for the family photos everyone wants.</p>
+          <ul class="price-list">
+            <li><span>Elopement, 2 hours</span><span>from $1,400</span></li>
+            <li><span>Half day, 5 hours</span><span>from $2,900</span></li>
+            <li><span>Full day, 9 hours</span><span>from $4,200</span></li>
+            <li><span>Flowers and photos together</span><span>save 10%</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="budget" id="budget">
+      <div class="container budget-grid">
+        <div>
+          <p class="eyebrow">Budget planner</p>
+          <h2>Where does a wedding budget go?</h2>
+          <p>Enter your total budget and guest count to see a typical split. Use it as a starting point when you talk to venues and vendors.</p>
+          <form class="budget-form" data-budget-form>
+            <div class="form-row">
+              <label>Total budget ($)<input type="number" name="budget" min="2000" max="500000" step="500" value="30000" inputmode="numeric"></label>
+              <label>Guests<input type="number" name="guests" min="2" max="600" value="100" inputmode="numeric"></label>
+            </div>
+          </form>
+          <p class="small-print">Typical shares from recent weddings we've worked on. Your venue and region change the numbers.</p>
+        </div>
+        <div class="budget-result" data-budget-result aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="testimonial">
+      <div class="container">
+        <blockquote>"The flowers made us cry and the photos made our parents cry. We couldn't have asked for more."<cite>Ella &amp; Noah</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="book" id="book">
+      <div class="container book-grid">
+        <div>
+          <p class="eyebrow">Book</p>
+          <h2>Tell us about your day</h2>
+          <p>We take one wedding a day and book up to a year ahead. Send us your date and we'll reply within two days.</p>
+          <p><a class="text-link" href="mailto:hello@example.com">hello@example.com</a><br><a class="text-link" href="tel:+15550133900">(555) 013-3900</a></p>
+        </div>
+        <form class="book-form" data-book-form>
+          <div class="form-row">
+            <label>Your names<input name="names" autocomplete="name" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+          </div>
+          <div class="form-row">
+            <label>Wedding date<input type="date" name="date"></label>
+            <label>Venue<input name="venue" placeholder="Venue or town"></label>
+          </div>
+          <fieldset>
+            <legend>You're interested in</legend>
+            <label class="check"><input type="checkbox" name="service" value="flowers" checked> Flowers</label>
+            <label class="check"><input type="checkbox" name="service" value="photos" checked> Photography</label>
+          </fieldset>
+          <label>Budget for us<input name="budget" placeholder="e.g. $6,000" data-book-budget></label>
+          <label>Anything else?<textarea name="message" rows="4" placeholder="Colors, flowers you love, the feeling of the day"></textarea></label>
+          <button class="button" type="submit">Send inquiry</button>
+          <p class="form-note" data-book-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="34" height="34"><span>Petal &amp; Frame</span></a>
+      <p>Studio 2, 9 Linden Row · <a href="tel:+15550133900">(555) 013-3900</a> · <a href="https://instagram.com/">Instagram</a></p>
+      <p>© <span data-year></span> Petal &amp; Frame · Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

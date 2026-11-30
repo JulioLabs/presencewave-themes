@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ever After | Wedding planning, done with heart</title>
+  <meta name="description" content="Ever After is a romantic wedding planner theme with a date availability check and a wedding inquiry form.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Ever After<small>Weddings &amp; Events</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#date">Check your date</a>
+        <a href="#packages">Packages</a>
+        <a href="#weddings">Real weddings</a>
+        <a href="#about">About us</a>
+        <a class="button button-small" href="#inquiry">Start planning</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Wedding planning &amp; design</p>
+          <h1>A wedding that feels <em>completely yours.</em></h1>
+          <p class="lead">From the first venue tour to the last dance, we plan every detail so you can enjoy the people you love. Full planning, partial planning and wedding-day coordination.</p>
+          <div class="hero-actions">
+            <a class="button" href="#date">Is our date open?</a>
+            <a class="button button-ghost" href="#packages">See packages</a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>180+</strong> weddings planned</li>
+            <li><strong>12</strong> years together</li>
+            <li><strong>5.0</strong> from 140 couples</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="arch">
+            <div class="arch-inner">
+              <span class="ring ring-one"></span>
+              <span class="ring ring-two"></span>
+            </div>
+          </div>
+          <span class="petal petal-one"></span>
+          <span class="petal petal-two"></span>
+          <span class="petal petal-three"></span>
+          <div class="hero-card">
+            <p class="hero-card-label">Next open Saturday</p>
+            <p class="hero-card-date" data-next-open>October 17</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="date-check" id="date">
+      <div class="container date-grid">
+        <div>
+          <p class="eyebrow">Check your date</p>
+          <h2>Is your wedding date still open?</h2>
+          <p>We take a limited number of weddings each season, so every couple gets our full attention. Pick your date to see if we're free, then ask us to hold it.</p>
+          <p class="small-print">Availability updates every week. A date is only held once we've spoken.</p>
+        </div>
+        <form class="card date-form" data-date-form>
+          <label>Your wedding date
+            <input type="date" name="date" required data-date-input>
+          </label>
+          <label>Guests (about)
+            <select name="guests">
+              <option>Under 50</option>
+              <option selected>50 to 100</option>
+              <option>100 to 150</option>
+              <option>150 to 250</option>
+              <option>Over 250</option>
+            </select>
+          </label>
+          <button class="button" type="submit">Check availability</button>
+          <div class="date-result" data-date-result aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="packages" id="packages">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Packages</p>
+          <h2>As much help as you'd like</h2>
+          <p>Every package includes a dedicated planner, our vendor list and a wedding-day timeline. Prices are starting points; we send a written proposal after our first call.</p>
+        </div>
+        <div class="package-grid">
+          <article class="card package">
+            <h3>Wedding-day coordination</h3>
+            <p class="price">from $2,400</p>
+            <p>You've planned it; we make sure it runs. We step in eight weeks out.</p>
+            <ul>
+              <li>Two planning meetings and a venue walk-through</li>
+              <li>Vendor confirmations and the day-of timeline</li>
+              <li>Rehearsal and ten hours on the day</li>
+            </ul>
+          </article>
+          <article class="card package package-featured">
+            <p class="badge">Most loved</p>
+            <h3>Partial planning</h3>
+            <p class="price">from $4,800</p>
+            <p>You've started; we help you finish beautifully. From six months out.</p>
+            <ul>
+              <li>Everything in coordination</li>
+              <li>Vendor recommendations and budget tracking</li>
+              <li>Design board, floor plan and monthly check-ins</li>
+            </ul>
+          </article>
+          <article class="card package">
+            <h3>Full planning &amp; design</h3>
+            <p class="price">from $8,500</p>
+            <p>From "we're engaged!" to the send-off, we're with you all the way.</p>
+            <ul>
+              <li>Everything in partial planning</li>
+              <li>Venue search, vendor booking and contracts</li>
+              <li>Full design, guest logistics and the welcome party</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>Calm, from the first call</h2>
+        </div>
+        <ol class="steps">
+          <li><span>1</span><h3>Say hello</h3><p>Tell us your date and your dream. We reply within a day.</p></li>
+          <li><span>2</span><h3>Meet us</h3><p>A relaxed call or coffee to talk about you, your guests and your budget.</p></li>
+          <li><span>3</span><h3>Plan together</h3><p>A shared timeline, vendor picks and design boards, with us on every step.</p></li>
+          <li><span>4</span><h3>Enjoy the day</h3><p>We run the timeline, you hold hands with the person you love.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="weddings" id="weddings">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Real weddings</p>
+          <h2>Love stories we've been part of</h2>
+        </div>
+        <div class="wedding-grid">
+          <article class="card wedding">
+            <div class="wedding-art art-garden" aria-hidden="true"></div>
+            <h3>Olivia &amp; Sam</h3>
+            <p class="meta">Garden ceremony · 120 guests · June</p>
+            <p>"They handled a rain plan we never needed, and a surprise brass band we'll never forget."</p>
+          </article>
+          <article class="card wedding">
+            <div class="wedding-art art-ballroom" aria-hidden="true"></div>
+            <h3>Priya &amp; Daniel</h3>
+            <p class="meta">Ballroom reception · 220 guests · October</p>
+            <p>"Two families, two ceremonies, one perfect weekend. Every detail was exactly right."</p>
+          </article>
+          <article class="card wedding">
+            <div class="wedding-art art-coast" aria-hidden="true"></div>
+            <h3>Maya &amp; Chris</h3>
+            <p class="meta">Waterfront dinner · 60 guests · May</p>
+            <p>"Small, slow and full of the people we love. It felt like a dinner party with vows."</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-art" aria-hidden="true">
+          <div class="portrait portrait-one"><span>A</span></div>
+          <div class="portrait portrait-two"><span>L</span></div>
+        </div>
+        <div>
+          <p class="eyebrow">About us</p>
+          <h2>Two planners, one promise</h2>
+          <p>We're Ava and Lena. We met planning our own weddings, and have spent twelve years helping couples plan theirs: big and small, close to home and far away.</p>
+          <p>We take a limited number of weddings each season, answer every message within a day, and know the vendors we recommend by name.</p>
+          <blockquote>"We'd hire them again tomorrow. Our guests still talk about the welcome dinner."<cite>Hannah &amp; Leo</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="inquiry" id="inquiry">
+      <div class="container inquiry-grid">
+        <div>
+          <p class="eyebrow">Start planning</p>
+          <h2>Tell us about your wedding</h2>
+          <p>Share a few details and we'll reply within one day with our availability and a time to talk. No pressure, no obligation.</p>
+          <ul class="contact-list">
+            <li><strong>Call</strong> <a href="tel:+15550144200">(555) 014-4200</a></li>
+            <li><strong>Email</strong> <a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><strong>Studio</strong> 18 Orchard Lane, by appointment</li>
+          </ul>
+        </div>
+        <form class="card inquiry-form" data-inquiry-form>
+          <div class="form-row">
+            <label>Your names<input name="names" autocomplete="name" placeholder="e.g. Olivia &amp; Sam" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+          </div>
+          <div class="form-row">
+            <label>Wedding date<input type="date" name="date" data-inquiry-date></label>
+            <label>Guests<select name="guests"><option>Under 50</option><option selected>50 to 100</option><option>100 to 150</option><option>150 to 250</option><option>Over 250</option></select></label>
+          </div>
+          <label>Which package?<select name="package"><option>Not sure yet</option><option>Wedding-day coordination</option><option>Partial planning</option><option>Full planning &amp; design</option></select></label>
+          <label>Anything else?<textarea name="message" rows="4" placeholder="Venue ideas, the feeling you're after, questions…"></textarea></label>
+          <button class="button" type="submit">Send inquiry</button>
+          <p class="form-note" data-inquiry-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="38" height="38"><span>Ever After<small>Weddings &amp; Events</small></span></a>
+        <p>Wedding planning, done with heart.</p>
+      </div>
+      <div><h3>Studio</h3><p>18 Orchard Lane<br>By appointment</p></div>
+      <div><h3>Say hello</h3><p><a href="tel:+15550144200">(555) 014-4200</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+      <div><h3>Hours</h3><p>Tue–Fri 10am–6pm<br>Weekends for weddings</p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Ever After Weddings &amp; Events</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

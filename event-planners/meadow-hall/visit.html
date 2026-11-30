@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a tour | Meadow Hall</title>
+  <meta name="description" content="Book a tour of Meadow Hall's barn and gardens.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Meadow Hall<small>Barn &amp; Gardens</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="spaces.html">Spaces</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="visit.html" aria-current="page">Visit</a>
+        <a class="button button-small" href="visit.html">Book a tour</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Visit</p>
+        <h1>Come and walk the meadow</h1>
+        <p class="lead">Tours take about an hour, with time to sit in each space and ask everything. Thursday to Sunday, by appointment.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container visit-grid">
+        <form class="visit-form" data-visit-form>
+          <p class="carry-note" data-carry-note hidden></p>
+          <div class="form-row">
+            <label>Your names<input name="names" autocomplete="name" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+          </div>
+          <div class="form-row">
+            <label>Preferred tour day<input type="date" name="tour" required data-tour-date></label>
+            <label>Time<select name="time"><option>10:00 am</option><option>12:00 pm</option><option>2:00 pm</option><option>4:00 pm</option></select></label>
+          </div>
+          <div class="form-row">
+            <label>Event date or season<input name="date" placeholder="e.g. September 2027"></label>
+            <label>Guests<input type="number" name="guests" min="10" max="400" inputmode="numeric" data-visit-guests></label>
+          </div>
+          <label>Anything we should know?<textarea name="message" rows="4" placeholder="The kind of day you're imagining"></textarea></label>
+          <button class="button" type="submit">Request my tour</button>
+          <p class="form-note" data-visit-note aria-live="polite"></p>
+        </form>
+        <aside class="visit-aside">
+          <div class="map" aria-hidden="true"><span class="pin"></span></div>
+          <h2>Getting here</h2>
+          <p>1200 Mill Creek Road. Twenty minutes from downtown, with parking for 120 cars and a shuttle stop at the gate.</p>
+          <p><a href="tel:+15550158300">(555) 015-8300</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="38" height="38"><span>Meadow Hall<small>Barn &amp; Gardens</small></span></a>
+        <p>A restored 1890s barn on forty acres of meadow and woodland.</p>
+      </div>
+      <div><h3>Find us</h3><p>1200 Mill Creek Road<br>Twenty minutes from downtown</p></div>
+      <div><h3>Contact</h3><p><a href="tel:+15550158300">(555) 015-8300</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+      <div><h3>Tours</h3><p>Thursday to Sunday<br>By appointment</p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Meadow Hall Barn &amp; Gardens</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a consultation | Black Tie Event Design</title>
+  <meta name="description" content="Request a private consultation with a founding planner.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Black Tie<small>Event Design</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="button button-small" href="contact.html">Book a consultation</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>Book a consultation</h1>
+        <p class="lead">Tell us about your celebration. A founding planner replies within one business day to arrange a private consultation.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container contact-grid">
+        <form class="contact-form" data-contact-form>
+          <p class="estimate-note" data-estimate-note hidden></p>
+          <div class="form-row">
+            <label>Your name<input name="name" autocomplete="name" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+          </div>
+          <div class="form-row">
+            <label>Date or season<input name="date" placeholder="e.g. June 2027"></label>
+            <label>Guests<input type="number" name="guests" min="2" max="2000" inputmode="numeric" data-contact-guests></label>
+          </div>
+          <label>Planning level<select name="level" data-contact-level><option value="">Not sure yet</option><option value="signature">Signature</option><option value="atelier">Atelier</option><option value="voyage">Voyage</option></select></label>
+          <label>Location or venue<input name="venue" placeholder="Venue, city or 'help us choose'"></label>
+          <label>Tell us more<textarea name="message" rows="5" placeholder="The feeling you're after, traditions, anything we should know"></textarea></label>
+          <button class="button" type="submit">Request a consultation</button>
+          <p class="form-note" data-contact-note aria-live="polite"></p>
+        </form>
+        <aside class="contact-aside">
+          <h2>Our studio</h2>
+          <p>400 Harbor Street, Floor 9<br>Consultations by appointment, in person or by video.</p>
+          <p><a href="tel:+15550167700">(555) 016-7700</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
+          <p class="small-print">We accept a limited number of celebrations each year and recommend getting in touch twelve to eighteen months ahead.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="36" height="36"><span>Black Tie<small>Event Design</small></span></a>
+        <p>Weddings and celebrations, planned without compromise.</p>
+      </div>
+      <div><h3>Studio</h3><p>400 Harbor Street, Floor 9<br>By appointment</p></div>
+      <div><h3>Contact</h3><p><a href="tel:+15550167700">(555) 016-7700</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+      <div><h3>Destinations</h3><p>Coast, countryside and abroad<br>Travel included in full planning</p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Black Tie Event Design</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

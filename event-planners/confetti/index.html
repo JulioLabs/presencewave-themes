@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confetti | Parties and events, planned for you</title>
+  <meta name="description" content="Confetti is a bold, colorful party and corporate event planner theme with an event picker and a quote request.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Confetti</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#picker">Plan my event</a>
+        <a href="#events">What we plan</a>
+        <a href="#work">Our work</a>
+        <a href="#faq">FAQ</a>
+        <a class="button button-small" href="#quote">Get a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="sticker">🎉 Parties · Corporate · Milestones</p>
+          <h1>Your party, <span class="hl">minus</span> the planning.</h1>
+          <p class="lead">Birthdays, office parties, product launches and everything worth celebrating. Tell us the occasion; we bring the venue, the food, the music and the fun.</p>
+          <div class="hero-actions">
+            <a class="button" href="#picker">Plan my event</a>
+            <a class="button button-outline" href="#work">See past parties</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="blob blob-coral"></span>
+          <span class="blob blob-teal"></span>
+          <span class="blob blob-yellow"></span>
+          <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span><span class="dot d4"></span><span class="dot d5"></span><span class="dot d6"></span>
+          <div class="stat-card"><strong>650+</strong> events thrown</div>
+          <div class="stat-card stat-two"><strong>48 h</strong> to your first plan</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <p>Birthdays ✦ Office parties ✦ Baby showers ✦ Product launches ✦ Anniversaries ✦ Graduations ✦ Holiday parties ✦ Team retreats ✦ Birthdays ✦ Office parties ✦ Baby showers ✦ Product launches ✦</p>
+    </div>
+
+    <section class="picker" id="picker">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Plan my event</p>
+          <h2>What are we celebrating?</h2>
+          <p>Pick the occasion and the size of the crowd. We'll show you the package that fits, what's included and when we'd start.</p>
+        </div>
+        <form class="picker-card" data-picker>
+          <fieldset>
+            <legend>The occasion</legend>
+            <div class="chips" data-event-chips></div>
+          </fieldset>
+          <fieldset>
+            <legend>How many guests?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="size" value="small"> Up to 30</label>
+              <label class="chip"><input type="radio" name="size" value="medium" checked> 30 to 100</label>
+              <label class="chip"><input type="radio" name="size" value="large"> 100 to 300</label>
+              <label class="chip"><input type="radio" name="size" value="huge"> 300+</label>
+            </div>
+          </fieldset>
+          <div class="recommendation" data-recommendation aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="events" id="events">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What we plan</p>
+          <h2>Big days, small gatherings and everything between</h2>
+        </div>
+        <div class="event-grid">
+          <article class="event-card c-coral"><span class="icon">🎂</span><h3>Birthdays</h3><p>From a surprise 40th to a backyard 5th, with themes kids and grown-ups love.</p></article>
+          <article class="event-card c-teal"><span class="icon">💼</span><h3>Corporate events</h3><p>Holiday parties, launches and offsites that people actually want to attend.</p></article>
+          <article class="event-card c-yellow"><span class="icon">🍼</span><h3>Showers</h3><p>Baby and bridal showers with games, treats and zero stress for the host.</p></article>
+          <article class="event-card c-purple"><span class="icon">🎓</span><h3>Milestones</h3><p>Graduations, anniversaries and retirements worth remembering.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Our work</p>
+          <h2>Parties people still talk about</h2>
+        </div>
+        <div class="work-grid">
+          <article class="work-card"><div class="work-art w1" aria-hidden="true"></div><h3>Neon roller disco</h3><p>A 30th birthday for 80 friends, with skates, a DJ and a taco truck.</p></article>
+          <article class="work-card"><div class="work-art w2" aria-hidden="true"></div><h3>Rooftop launch party</h3><p>A product launch for 250 guests, with live demos and a skyline view.</p></article>
+          <article class="work-card"><div class="work-art w3" aria-hidden="true"></div><h3>Garden baby shower</h3><p>Sixty guests, a flower bar and the best lemonade in town.</p></article>
+        </div>
+        <div class="reviews">
+          <blockquote>"We booked them for our office party and our CEO asked who planned it within ten minutes. Already booked next year."<cite>Dana, people team lead</cite></blockquote>
+          <blockquote>"My daughter's party had a magician, a bouncy castle and a cake shaped like a llama. I drank coffee the whole time."<cite>Marcus, very relaxed dad</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container faq-grid">
+        <div>
+          <p class="eyebrow">FAQ</p>
+          <h2>Good questions</h2>
+          <p>Still wondering? Call us at <a href="tel:+15550162600">(555) 016-2600</a>.</p>
+        </div>
+        <div class="faq-list">
+          <details open><summary>How far ahead should we book?</summary><p>Four to eight weeks for most parties, three months for big corporate events. Last-minute? Ask anyway.</p></details>
+          <details><summary>Do you find the venue?</summary><p>Yes. We know dozens of spaces, from rooftops to backyards, and handle the booking.</p></details>
+          <details><summary>Can we use our own caterer?</summary><p>Of course. We'll coordinate with anyone you love, or suggest our favorites.</p></details>
+          <details><summary>What does it cost?</summary><p>Packages start at $950 for planning and coordination. Venue, food and entertainment are quoted separately with no markup.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote" id="quote">
+      <div class="container quote-grid">
+        <div>
+          <p class="eyebrow">Get a quote</p>
+          <h2>Let's throw a party</h2>
+          <p>Tell us the basics and we'll send a plan and a quote within 48 hours.</p>
+        </div>
+        <form class="quote-form" data-quote-form>
+          <div class="form-row">
+            <label>Your name<input name="name" autocomplete="name" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" required></label>
+          </div>
+          <div class="form-row">
+            <label>Occasion<select name="occasion" data-quote-occasion></select></label>
+            <label>Date<input type="date" name="date"></label>
+          </div>
+          <label>Package<select name="package" data-quote-package><option>Not sure yet</option><option>Spark</option><option>Pop</option><option>Showstopper</option></select></label>
+          <label>Tell us more<textarea name="message" rows="4" placeholder="Theme ideas, budget, must-haves…"></textarea></label>
+          <button class="button" type="submit">Send my request</button>
+          <p class="form-note" data-quote-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Confetti</span></a>
+        <p>Parties and events, planned for you.</p>
+      </div>
+      <div><h3>Visit</h3><p>75 Market Street, Studio 3<br>Mon–Fri 9am–6pm</p></div>
+      <div><h3>Say hi</h3><p><a href="tel:+15550162600">(555) 016-2600</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+      <div><h3>Follow</h3><p><a href="https://instagram.com/">Instagram</a><br><a href="https://www.tiktok.com/">TikTok</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Confetti Events</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

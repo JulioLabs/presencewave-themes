@@ -110,6 +110,18 @@ Themes for neighborhood agents, luxury and condo brokerages, open house agents, 
 | Common Ground | Editorial multi-page theme for relocation agents with a neighborhood compare | [real-estate-common-ground.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/real-estate-common-ground.zip) |
 | Keystone | Steady landing page for first-time buyer specialists with a mortgage payment calculator | [real-estate-keystone.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/real-estate-keystone.zip) |
 
+## Event planners and wedding vendors
+
+Themes for wedding planners, luxury and destination planners, party and corporate event planners, event venues, and florists and photographers. [Browse the collection](event-planners/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Ever After | Romantic landing page for wedding planners with a date availability check and a wedding inquiry | [event-planners-ever-after.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-ever-after.zip) |
+| Black Tie | Dark, gold multi-page theme for luxury and destination planners with a planning estimate | [event-planners-black-tie.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-black-tie.zip) |
+| Confetti | Bold, colorful landing page for party and corporate planners with an event picker and timeline | [event-planners-confetti.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-confetti.zip) |
+| Meadow Hall | Editorial multi-page theme for barn and garden venues with a capacity finder and tour bookings | [event-planners-meadow-hall.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-meadow-hall.zip) |
+| Petal & Frame | Clean, minimal landing page for florists and photographers with a wedding budget planner | [event-planners-petal-and-frame.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-petal-and-frame.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.
