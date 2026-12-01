@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wild Trail | Adventure elopement photography</title>
+  <meta name="description" content="Wild Trail is an adventure and elopement photographer theme with a golden hour planner, packages and an inquiry form.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Wild Trail<small>Elopements</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#places">Places</a>
+        <a href="#planner">Light planner</a>
+        <a href="#packages">Packages</a>
+        <a class="button button-small" href="#inquire">Plan your elopement</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="hero-scene" aria-hidden="true">
+        <span class="sun"></span>
+        <span class="ridge ridge-back"></span>
+        <span class="ridge ridge-mid"></span>
+        <span class="ridge ridge-front"></span>
+      </div>
+      <div class="container hero-copy">
+        <p class="eyebrow">Adventure elopements · Colorado, Utah &amp; beyond</p>
+        <h1>Say your vows somewhere wild.</h1>
+        <p class="lead">Sunrise on a summit, a quiet canyon, a windy coast. I help you pick the place and the light, then photograph the whole adventure.</p>
+        <div class="hero-actions">
+          <a class="button" href="#planner">Find your light</a>
+          <a class="button button-outline" href="#packages">See packages</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="places" id="places">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Where we go</p>
+          <h2>Pick a landscape, I'll find the spot</h2>
+          <p>Permits, trail conditions and the quietest viewpoints: I scout every location so you can just show up and be together.</p>
+        </div>
+        <div class="place-grid">
+          <article class="place"><div class="place-art scene scene-peaks" aria-hidden="true"></div><h3>Mountains</h3><p>Alpine lakes, summits and wildflower meadows. Best June to October.</p></article>
+          <article class="place"><div class="place-art scene scene-desert" aria-hidden="true"></div><h3>Desert</h3><p>Red rock arches, slot canyons and enormous night skies. Best spring and fall.</p></article>
+          <article class="place"><div class="place-art scene scene-coast" aria-hidden="true"></div><h3>Coast</h3><p>Sea stacks, foggy mornings and sunsets over the water. Any season.</p></article>
+          <article class="place"><div class="place-art scene scene-forest" aria-hidden="true"></div><h3>Forest</h3><p>Aspen groves and old pines, soft light even at midday. Gold in late September.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="planner" id="planner">
+      <div class="container planner-grid">
+        <div>
+          <p class="eyebrow">Golden hour planner</p>
+          <h2>When should you say "I do"?</h2>
+          <p>The best photos happen in the hour after sunrise and the hour before sunset. Pick a month and a landscape to see the light and when we'd start.</p>
+          <p class="small-print">Times are for central Colorado and shift by a few minutes with the exact place and date. We confirm everything when we plan.</p>
+        </div>
+        <form class="planner-card" data-planner>
+          <div class="form-row">
+            <label>Month
+              <select name="month" data-month></select>
+            </label>
+            <label>Landscape
+              <select name="landscape">
+                <option value="mountains">Mountains</option>
+                <option value="desert">Desert</option>
+                <option value="coast">Coast</option>
+                <option value="forest">Forest</option>
+              </select>
+            </label>
+          </div>
+          <div class="light-bar" aria-hidden="true"><span class="light-gold light-morning" data-bar-morning></span><span class="light-gold light-evening" data-bar-evening></span></div>
+          <div class="light-times">
+            <div><p class="light-label">Sunrise</p><p class="light-value" data-sunrise>6:02 am</p></div>
+            <div><p class="light-label">Sunset</p><p class="light-value" data-sunset>7:45 pm</p></div>
+            <div><p class="light-label">Evening gold</p><p class="light-value" data-golden>6:45 pm</p></div>
+          </div>
+          <div class="light-plan" aria-live="polite" data-plan></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="packages" id="packages">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Packages</p>
+          <h2>All the adventure, none of the stress</h2>
+          <p>Every package includes location scouting, permit help, a timeline built around the light and an online gallery. Prices are starting points.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package"><h3>Half day</h3><p class="price">from $2,400</p><ul><li>Up to 4 hours</li><li>One location, short hike</li><li>300+ edited photos</li></ul></article>
+          <article class="package package-featured"><p class="badge">Most chosen</p><h3>Full day</h3><p class="price">from $4,800</p><ul><li>Up to 10 hours, sunrise or sunset</li><li>Two locations and a picnic</li><li>600+ edited photos</li></ul></article>
+          <article class="package"><h3>Multi-day</h3><p class="price">from $7,500</p><ul><li>Two or three days together</li><li>Welcome dinner with family</li><li>1,000+ edited photos</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="container about-grid">
+        <div class="about-badge" aria-hidden="true"><span>140+</span><small>elopements</small></div>
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Hey, I'm Jesse</h2>
+          <p>I'm a photographer, a trail runner and a licensed officiant, so I can marry you on the mountain too. I've hiked to sunrise vows at 13,000 feet and danced in the rain on the Oregon coast.</p>
+          <blockquote>"Jesse planned everything around the weather and the light. We just held hands and walked."<cite>Kai &amp; Morgan, Maroon Lake</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="inquire" id="inquire">
+      <div class="container inquire-grid">
+        <div>
+          <p class="eyebrow">Plan your elopement</p>
+          <h2>Where do you want to go?</h2>
+          <p>Tell me your dream spot (or just "somewhere with mountains") and I'll reply within two days with ideas and dates.</p>
+          <p class="contact"><a href="tel:+15550145800">(555) 014-5800</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+        <form class="inquire-form" data-inquire-form>
+          <div class="form-row">
+            <label>Your names<input name="names" autocomplete="name" placeholder="e.g. Kai &amp; Morgan" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+          </div>
+          <div class="form-row">
+            <label>Rough date<input name="when" placeholder="e.g. late September" data-inquire-when></label>
+            <label>Guests<select name="guests"><option>Just us</option><option>Up to 10</option><option>10 to 30</option></select></label>
+          </div>
+          <label>Your dream spot<textarea name="message" rows="4" data-inquire-message placeholder="A place, a feeling, a hike you love…"></textarea></label>
+          <button class="button" type="submit">Send inquiry</button>
+          <p class="form-note" data-inquire-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="36" height="36"><span>Wild Trail<small>Elopements</small></span></a>
+        <p>Adventure elopement photography in Colorado, Utah and beyond.</p>
+      </div>
+      <div><h3>Based in</h3><p>Boulder, Colorado<br>Traveling year-round</p></div>
+      <div><h3>Say hello</h3><p><a href="tel:+15550145800">(555) 014-5800</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Wild Trail Elopements</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

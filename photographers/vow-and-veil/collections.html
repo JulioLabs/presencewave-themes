@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collections | Vow & Veil Photography</title>
+  <meta name="description" content="Wedding photography collections and a coverage builder with a starting estimate.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span>Vow &amp; Veil</span><small>Wedding Photography</small></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="collections.html" aria-current="page">Collections</a>
+        <a href="stories.html">Stories</a>
+        <a href="contact.html">Contact</a>
+        <a class="button button-small" href="collections.html#builder">Build your collection</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Collections</p>
+        <h1>Build the coverage you need</h1>
+        <p class="lead">Most couples choose eight hours. Start with the hours, add what matters to you, and see your starting estimate.</p>
+      </div>
+    </section>
+
+    <section class="builder" id="builder">
+      <div class="container builder-grid">
+        <form class="builder-form" data-builder>
+          <fieldset>
+            <legend>Hours of coverage</legend>
+            <div class="hours" role="radiogroup">
+              <label class="pill"><input type="radio" name="hours" value="4"><span>4 hours<small>Elopement, intimate</small></span></label>
+              <label class="pill"><input type="radio" name="hours" value="6"><span>6 hours<small>Ceremony to toasts</small></span></label>
+              <label class="pill"><input type="radio" name="hours" value="8" checked><span>8 hours<small>Getting ready to the dance</small></span></label>
+              <label class="pill"><input type="radio" name="hours" value="10"><span>10 hours<small>The whole day, send-off too</small></span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Add to your collection</legend>
+            <label class="addon"><input type="checkbox" name="second" value="1"><span><strong>Second photographer</strong> Both of you getting ready, more angles at the ceremony <em>+$900</em></span></label>
+            <label class="addon"><input type="checkbox" name="engagement" value="1" checked><span><strong>Engagement session</strong> An hour together before the wedding, a great warm-up <em>+$650</em></span></label>
+            <label class="addon"><input type="checkbox" name="album" value="1"><span><strong>Linen heirloom album</strong> 30 pages, designed by us, bound by hand <em>+$1,200</em></span></label>
+            <label class="addon"><input type="checkbox" name="rehearsal" value="1"><span><strong>Rehearsal dinner</strong> Two hours of the night before <em>+$700</em></span></label>
+          </fieldset>
+        </form>
+        <aside class="summary" aria-live="polite">
+          <p class="eyebrow">Your collection</p>
+          <ul class="summary-list" data-summary-list></ul>
+          <p class="summary-label">Starting estimate</p>
+          <p class="summary-total" data-summary-total>$5,450</p>
+          <p class="small-print">Travel outside Savannah and Charleston is quoted separately. A 30% retainer holds your date.</p>
+          <a class="button" href="contact.html" data-summary-send>Ask about our date</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span>Vow &amp; Veil</span><small>Wedding Photography</small></a>
+        <p>Timeless, editorial wedding photography in Savannah and wherever love takes you.</p>
+      </div>
+      <div><h3>Studio</h3><p>27 Jones Street<br>Savannah, by appointment</p></div>
+      <div><h3>Write to us</h3><p><a href="mailto:hello@example.com">hello@example.com</a><br><a href="tel:+15550146600">(555) 014-6600</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Vow &amp; Veil Photography</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Darkroom | Wedding and editorial photography</title>
+  <meta name="description" content="Darkroom is a dark, gallery-first photographer theme with a filterable portfolio, a lightbox and a booking inquiry.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="36" height="36"><span>Darkroom</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#kind-words">Kind words</a>
+        <a class="button button-small" href="#inquire">Inquire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Wedding &amp; editorial photographer · New York and beyond</p>
+        <h1>Honest pictures of <em>real</em> moments.</h1>
+        <div class="hero-row">
+          <p class="lead">Documentary wedding photography and quiet, cinematic portraits. I don't direct your day; I notice it. Booking weddings for next season now.</p>
+          <a class="button" href="#work">View the work</a>
+        </div>
+      </div>
+      <div class="filmstrip" aria-hidden="true">
+        <div class="strip-frame scene scene-dusk"></div>
+        <div class="strip-frame scene scene-window"></div>
+        <div class="strip-frame scene scene-veil"></div>
+        <div class="strip-frame scene scene-city"></div>
+        <div class="strip-frame scene scene-candle"></div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="container">
+        <div class="work-head">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2>Portfolio</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter the portfolio" data-filters>
+            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter" data-filter="weddings" aria-pressed="false">Weddings</button>
+            <button type="button" class="filter" data-filter="portraits" aria-pressed="false">Portraits</button>
+            <button type="button" class="filter" data-filter="editorial" aria-pressed="false">Editorial</button>
+          </div>
+        </div>
+        <ul class="portfolio" data-portfolio>
+          <li data-kind="weddings"><button type="button" class="tile tile-tall" data-title="First look, Brooklyn rooftop" data-scene="scene-dusk"><span class="scene scene-dusk"></span><span class="tile-label">First look, Brooklyn rooftop</span></button></li>
+          <li data-kind="portraits"><button type="button" class="tile" data-title="Morning light, the studio window" data-scene="scene-window"><span class="scene scene-window"></span><span class="tile-label">Morning light, the studio window</span></button></li>
+          <li data-kind="editorial"><button type="button" class="tile" data-title="Rain on Mercer Street" data-scene="scene-city"><span class="scene scene-city"></span><span class="tile-label">Rain on Mercer Street</span></button></li>
+          <li data-kind="weddings"><button type="button" class="tile" data-title="The veil, before the ceremony" data-scene="scene-veil"><span class="scene scene-veil"></span><span class="tile-label">The veil, before the ceremony</span></button></li>
+          <li data-kind="weddings"><button type="button" class="tile tile-wide" data-title="Last dance, candles out" data-scene="scene-candle"><span class="scene scene-candle"></span><span class="tile-label">Last dance, candles out</span></button></li>
+          <li data-kind="editorial"><button type="button" class="tile" data-title="Studio still life for Field &amp; Fold" data-scene="scene-still"><span class="scene scene-still"></span><span class="tile-label">Studio still life for Field &amp; Fold</span></button></li>
+          <li data-kind="portraits"><button type="button" class="tile tile-tall" data-title="Portrait of a cellist" data-scene="scene-shadow"><span class="scene scene-shadow"></span><span class="tile-label">Portrait of a cellist</span></button></li>
+          <li data-kind="editorial"><button type="button" class="tile" data-title="Coastline, off season" data-scene="scene-coast"><span class="scene scene-coast"></span><span class="tile-label">Coastline, off season</span></button></li>
+          <li data-kind="portraits"><button type="button" class="tile" data-title="Two brothers, one jacket" data-scene="scene-warm"><span class="scene scene-warm"></span><span class="tile-label">Two brothers, one jacket</span></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Services</p>
+          <h2>Ways to work together</h2>
+          <p>Prices are starting points. Every booking includes a planning call, an online gallery and full printing rights.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service"><p class="service-num">01</p><h3>Weddings</h3><p>Documentary coverage from getting ready to the last dance. Eight hours, a second shooter on request.</p><p class="price">from $4,200</p></article>
+          <article class="service"><p class="service-num">02</p><h3>Elopements</h3><p>Two to four hours, anywhere you like: city hall, a mountain top, your favorite diner.</p><p class="price">from $1,800</p></article>
+          <article class="service"><p class="service-num">03</p><h3>Portraits &amp; editorial</h3><p>Artists, musicians, brands and magazines. Studio or on location, half or full day.</p><p class="price">from $900</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="kind-words" id="kind-words">
+      <div class="container quote-grid">
+        <blockquote>"We forgot she was there, and then we saw the photos. Every one of them feels like the day felt."<cite>Nadia &amp; Theo · married in the Hudson Valley</cite></blockquote>
+        <ul class="press">
+          <li>As seen in</li>
+          <li>The Wed Journal</li>
+          <li>Field &amp; Fold</li>
+          <li>Portrait Annual</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="inquire" id="inquire">
+      <div class="container inquire-grid">
+        <div>
+          <p class="eyebrow">Inquire</p>
+          <h2>Tell me about your day</h2>
+          <p>I take twenty weddings a year so each one gets my full attention. Send your date and I'll reply within two days.</p>
+          <p class="contact-line"><a href="mailto:studio@example.com">studio@example.com</a><br><a href="tel:+15550148300">(555) 014-8300</a></p>
+        </div>
+        <form class="inquire-form" data-inquire-form>
+          <div class="form-row">
+            <label>Your names<input name="names" autocomplete="name" placeholder="e.g. Nadia &amp; Theo" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+          </div>
+          <div class="form-row">
+            <label>Date<input type="date" name="date"></label>
+            <label>What kind of shoot?<select name="kind"><option>Wedding</option><option>Elopement</option><option>Portraits</option><option>Editorial or brand</option></select></label>
+          </div>
+          <label>Where, and a little about you<textarea name="message" rows="4" placeholder="The venue, the vibe, the photos you love…"></textarea></label>
+          <button class="button" type="submit">Send inquiry</button>
+          <p class="form-note" data-inquire-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" data-lightbox aria-label="Photo viewer">
+    <div class="lightbox-frame scene" data-lightbox-scene></div>
+    <p class="lightbox-caption" data-lightbox-caption></p>
+    <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" data-lightbox-prev aria-label="Previous photo">‹</button>
+    <button type="button" class="lightbox-nav lightbox-next" data-lightbox-next aria-label="Next photo">›</button>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="32" height="32"><span>Darkroom</span></a>
+        <p>Wedding and editorial photography, New York and beyond.</p>
+      </div>
+      <div><h3>Studio</h3><p>214 Grand Street, Studio 5<br>By appointment</p></div>
+      <div><h3>Contact</h3><p><a href="mailto:studio@example.com">studio@example.com</a><br><a href="tel:+15550148300">(555) 014-8300</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Darkroom Photography</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

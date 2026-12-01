@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Vow & Veil Photography</title>
+  <meta name="description" content="Ask Vow & Veil about your wedding date.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span>Vow &amp; Veil</span><small>Wedding Photography</small></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="collections.html">Collections</a>
+        <a href="stories.html">Stories</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="button button-small" href="collections.html#builder">Build your collection</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>Tell us about your wedding</h1>
+        <p class="lead">We reply to every inquiry within two days, with our availability and a time to talk.</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="container contact-grid">
+        <form class="contact-form" data-contact-form>
+          <div class="collection-note" data-collection-note hidden></div>
+          <div class="form-row">
+            <label>Your names<input name="names" autocomplete="name" placeholder="e.g. Elena &amp; Marcus" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+          </div>
+          <div class="form-row">
+            <label>Wedding date<input type="date" name="date"></label>
+            <label>Venue or city<input name="venue" placeholder="If you know it"></label>
+          </div>
+          <label>Tell us about your day<textarea name="message" rows="5" data-contact-message placeholder="Guest count, the feeling you're after, how you met…"></textarea></label>
+          <button class="button" type="submit">Send inquiry</button>
+          <p class="form-note" data-contact-note aria-live="polite"></p>
+        </form>
+        <aside class="contact-aside">
+          <div class="aside-photo scene scene-veil" aria-hidden="true"></div>
+          <p><strong>Studio</strong><br>27 Jones Street, Savannah<br>By appointment</p>
+          <p><strong>Write or call</strong><br><a href="mailto:hello@example.com">hello@example.com</a><br><a href="tel:+15550146600">(555) 014-6600</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span>Vow &amp; Veil</span><small>Wedding Photography</small></a>
+        <p>Timeless, editorial wedding photography in Savannah and wherever love takes you.</p>
+      </div>
+      <div><h3>Studio</h3><p>27 Jones Street<br>Savannah, by appointment</p></div>
+      <div><h3>Write to us</h3><p><a href="mailto:hello@example.com">hello@example.com</a><br><a href="tel:+15550146600">(555) 014-6600</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Vow &amp; Veil Photography</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

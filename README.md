@@ -122,6 +122,18 @@ Themes for wedding planners, luxury and destination planners, party and corporat
 | Meadow Hall | Editorial multi-page theme for barn and garden venues with a capacity finder and tour bookings | [event-planners-meadow-hall.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-meadow-hall.zip) |
 | Petal & Frame | Clean, minimal landing page for florists and photographers with a wedding budget planner | [event-planners-petal-and-frame.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/event-planners-petal-and-frame.zip) |
 
+## Photographers
+
+Themes for family and newborn photographers, wedding photographers, headshot studios, and adventure and elopement photographers. [Browse the collection](photographers/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Golden Hour | Warm landing page for family and newborn photographers with a mini-session booker | [photographers-golden-hour.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/photographers-golden-hour.zip) |
+| Darkroom | Dark, gallery-first landing page for wedding and editorial photographers with a portfolio filter and lightbox | [photographers-darkroom.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/photographers-darkroom.zip) |
+| Studio North | Clean multi-page theme for headshot studios with team days and a headshot quote | [photographers-studio-north.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/photographers-studio-north.zip) |
+| Vow & Veil | Editorial multi-page theme for wedding photographers with a coverage builder | [photographers-vow-and-veil.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/photographers-vow-and-veil.zip) |
+| Wild Trail | Bold landing page for adventure and elopement photographers with a golden hour planner | [photographers-wild-trail.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/photographers-wild-trail.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.
