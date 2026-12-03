@@ -134,6 +134,18 @@ Themes for family and newborn photographers, wedding photographers, headshot stu
 | Vow & Veil | Editorial multi-page theme for wedding photographers with a coverage builder | [photographers-vow-and-veil.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/photographers-vow-and-veil.zip) |
 | Wild Trail | Bold landing page for adventure and elopement photographers with a golden hour planner | [photographers-wild-trail.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/photographers-wild-trail.zip) |
 
+## Pet services
+
+Themes for dog groomers, daycares and boarding kennels, dog walkers and pet sitters, and cat hotels. [Browse the collection](pet-services/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Good Day | Warm landing page for all-in-one pet care with a visit planner | [pet-services-good-day.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/pet-services-good-day.zip) |
+| Suds & Scissors | Bright, playful landing page for grooming salons with a groom estimator | [pet-services-suds-and-scissors.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/pet-services-suds-and-scissors.zip) |
+| Pack House | Bold multi-page theme for dog daycares and boarding with a stay calculator | [pet-services-pack-house.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/pet-services-pack-house.zip) |
+| Leash & Stroll | Calm, minimal landing page for dog walkers and pet sitters with a neighborhood check | [pet-services-leash-and-stroll.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/pet-services-leash-and-stroll.zip) |
+| Whisker Lodge | Calm multi-page theme for cat hotels and cat sitters with a suite picker | [pet-services-whisker-lodge.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/pet-services-whisker-lodge.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.

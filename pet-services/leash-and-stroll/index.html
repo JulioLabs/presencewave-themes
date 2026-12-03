@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leash &amp; Stroll | Dog walking and pet sitting</title>
+  <meta name="description" content="Leash & Stroll is a calm, minimal theme for dog walkers and pet sitters, with a neighborhood check and a weekly walk plan.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Leash &amp; Stroll</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#services">Services</a>
+        <a href="#area">Where we walk</a>
+        <a href="#how">How it works</a>
+        <a class="button button-small" href="#start">Get started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Dog walking · Pet sitting · Drop-in visits</p>
+          <h1>Your dog's favorite part of the day.</h1>
+          <p class="lead">Reliable midday walks, puppy visits and pet sitting from the same friendly walker every week. A photo and a short report after every visit.</p>
+          <form class="zip-quick" data-zip-quick>
+            <label class="visually-hidden" for="zip-quick">Your ZIP code</label>
+            <input id="zip-quick" name="zip" inputmode="numeric" maxlength="5" placeholder="Your ZIP code" autocomplete="postal-code">
+            <button class="button" type="submit">Check my street</button>
+          </form>
+          <p class="hero-note">Insured and bonded · Pet CPR certified · Background checked</p>
+        </div>
+        <aside class="report" aria-label="Example walk report">
+          <div class="report-head">
+            <span class="avatar" aria-hidden="true">N</span>
+            <div><strong>Walk report for Rosie</strong><span>Today, 12:04 pm · with Nora</span></div>
+          </div>
+          <img src="assets/route.svg" alt="Map of today's walk route around the park" width="320" height="180">
+          <dl class="report-stats">
+            <div><dt>Time</dt><dd>32 min</dd></div>
+            <div><dt>Distance</dt><dd>1.6 mi</dd></div>
+            <div><dt>Water</dt><dd>Fresh bowl</dd></div>
+          </dl>
+          <p class="report-note">"Rosie said hi to every dog in the park and found a very important stick. Paws wiped, treat given!"</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Simple services, honest prices</h2>
+          <p>Starting prices for one dog. A second dog from the same home adds $8 a visit.</p>
+        </div>
+        <div class="service-list">
+          <article><h3>Midday walk</h3><p>30 or 60 minutes, weekdays between 10am and 3pm.</p><p class="price">$25 · $38</p></article>
+          <article><h3>Puppy visit</h3><p>20 minutes of potty break, play and a little training.</p><p class="price">$20</p></article>
+          <article><h3>Drop-in visit</h3><p>Feeding, litter, meds and cuddles, for cats and dogs.</p><p class="price">$24</p></article>
+          <article><h3>Overnight sitting</h3><p>We stay at your home, with walks morning and evening.</p><p class="price">$95 a night</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="area" id="area">
+      <div class="container area-grid">
+        <div>
+          <h2>Do we walk your street?</h2>
+          <p>We keep routes small so your walker is never more than ten minutes away. Type your ZIP code, then build a weekly plan to see what it costs.</p>
+          <form class="zip-check" data-zip-check>
+            <label>ZIP code<input name="zip" inputmode="numeric" maxlength="5" placeholder="e.g. 80304" data-zip-input autocomplete="postal-code"></label>
+            <button class="button button-line" type="submit">Check</button>
+          </form>
+          <p class="zip-result" data-zip-result aria-live="polite"></p>
+          <p class="small-print">We cover: <span data-zip-list></span></p>
+        </div>
+        <div class="card plan" data-plan>
+          <h3>Weekly walk plan</h3>
+          <fieldset>
+            <legend>Days</legend>
+            <div class="days" data-days></div>
+          </fieldset>
+          <fieldset>
+            <legend>Walk length</legend>
+            <div class="segmented" data-lengths></div>
+          </fieldset>
+          <fieldset>
+            <legend>Dogs</legend>
+            <div class="segmented" data-dogs></div>
+          </fieldset>
+          <div class="plan-total" aria-live="polite">
+            <p><span data-plan-total>$0</span> a week</p>
+            <p class="small-print" data-plan-meta></p>
+          </div>
+          <a class="button" href="#start" data-plan-use>Use this plan</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it works</h2>
+        </div>
+        <ol class="how-steps">
+          <li><h3>Meet your walker</h3><p>A free 15-minute meet and greet at your home. We pick up a key or set up a code.</p></li>
+          <li><h3>Same walker, same time</h3><p>Your dog gets one regular walker and a backup they've met.</p></li>
+          <li><h3>Reports after every visit</h3><p>A photo, the route and notes, by text or email.</p></li>
+          <li><h3>Pay monthly</h3><p>One invoice at the end of the month. Change days any time.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="container">
+        <blockquote>"Nora has walked Rosie three times a week for two years. Rosie waits by the door at noon, and we never worry."<cite>Hannah K., Rosie's human</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="start" id="start">
+      <div class="container start-grid">
+        <div>
+          <h2>Get started</h2>
+          <p>Send a few details and we'll set up your free meet and greet this week.</p>
+          <p class="contact-line"><a href="tel:+15550149500">(555) 014-9500</a> · <a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+        <form class="start-form" data-start-form>
+          <div class="form-row">
+            <label>Your name<input name="name" autocomplete="name" placeholder="e.g. Hannah Kim" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+          </div>
+          <div class="form-row">
+            <label>Dog's name<input name="dog" placeholder="e.g. Rosie" required></label>
+            <label>ZIP code<input name="zip" inputmode="numeric" maxlength="5" placeholder="e.g. 80304" data-start-zip autocomplete="postal-code"></label>
+          </div>
+          <label>Your weekly plan<input name="plan" data-start-plan placeholder="Build a plan above, or tell us below" readonly></label>
+          <label>Anything we should know?<textarea name="message" rows="3" placeholder="Pulls on the leash, scared of bikes, loves squirrels…"></textarea></label>
+          <button class="button" type="submit">Book a meet and greet</button>
+          <p class="form-note" data-start-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="36" height="36"><span>Leash &amp; Stroll</span></a>
+      <p>Walks Mon–Fri 9am–5pm · Visits and sitting 7 days</p>
+      <p>© <span data-year></span> Leash &amp; Stroll · Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Map of a walk route around a park">
+  <rect width="320" height="180" fill="#e9efe6"/>
+  <g stroke="#ffffff" stroke-width="10" fill="none"><path d="M0 52h320M0 132h320M88 0v180M228 0v180"/></g>
+  <rect x="104" y="64" width="110" height="56" rx="10" fill="#cfe0c8"/>
+  <circle cx="136" cy="84" r="9" fill="#b5cfac"/><circle cx="184" cy="98" r="12" fill="#b5cfac"/><circle cx="160" cy="108" r="7" fill="#b5cfac"/>
+  <path d="M40 132h48V52h140v80h-60v-24h-40" fill="none" stroke="#c97b4a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 8"/>
+  <circle cx="40" cy="132" r="8" fill="#24453a"/><circle cx="40" cy="132" r="3" fill="#ffffff"/>
+  <circle cx="128" cy="108" r="8" fill="#c97b4a"/>
+</svg>

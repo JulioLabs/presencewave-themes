@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suds &amp; Scissors | Dog and cat grooming salon</title>
+  <meta name="description" content="Suds & Scissors is a bright, playful grooming salon theme with a groom estimator, a grooming menu and an appointment form.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="ribbon"><div class="container">New clients: 15% off the first full groom. <a href="#book">Book now</a></div></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Suds <em>&amp;</em> Scissors</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#menu">Grooming menu</a>
+        <a href="#estimate">Get an estimate</a>
+        <a href="#team">Groomers</a>
+        <a href="#faq">FAQ</a>
+        <a class="button button-small" href="#book">Book a groom</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="sticker">Fear-free certified groomers</p>
+          <h1>Fresh, fluffy and <span>totally pampered.</span></h1>
+          <p class="lead">Baths, haircuts and spa extras for dogs and cats of every size and coat. Gentle hands, no cages, and a tail-wagging finish every time.</p>
+          <div class="hero-actions">
+            <a class="button" href="#estimate">Estimate my groom</a>
+            <a class="button button-outline" href="#menu">See the menu</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <span class="dot dot-a" aria-hidden="true"></span><span class="dot dot-b" aria-hidden="true"></span><span class="dot dot-c" aria-hidden="true"></span>
+          <img src="assets/tub.svg" alt="A smiling dog in a bubble bath" width="420" height="394">
+        </div>
+      </div>
+      <div class="container trust">
+        <p><strong>9,400+</strong> grooms</p>
+        <p><strong>4.9 ★</strong> on 520 reviews</p>
+        <p><strong>Cage-free</strong> salon</p>
+        <p><strong>Text</strong> when it's pick-up time</p>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <div class="container">
+        <div class="section-head center">
+          <h2>The grooming menu</h2>
+          <p>Starting prices for a small dog. Bigger dogs and thicker coats take longer, so get an estimate below.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card tone-aqua">
+            <h3>Bath &amp; Brush</h3><p class="price">$45+</p>
+            <ul><li>Warm bath and blow-dry</li><li>Brush-out</li><li>Nails and ears</li></ul>
+          </article>
+          <article class="menu-card tone-pink">
+            <p class="tag">Favorite</p>
+            <h3>Full Groom</h3><p class="price">$65+</p>
+            <ul><li>Everything in Bath &amp; Brush</li><li>Haircut in any style</li><li>Bandana or bow</li></ul>
+          </article>
+          <article class="menu-card tone-lemon">
+            <h3>Puppy's First</h3><p class="price">$35</p>
+            <ul><li>Under 6 months</li><li>Short, happy, lots of treats</li><li>Face, feet and bath</li></ul>
+          </article>
+          <article class="menu-card tone-lilac">
+            <h3>Cat Groom</h3><p class="price">$75+</p>
+            <ul><li>Quiet room, no dogs</li><li>Bath or lion cut</li><li>Nails and sanitary trim</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="estimator" id="estimate">
+      <div class="container estimator-grid">
+        <div class="estimator-copy">
+          <h2>How much will my groom be?</h2>
+          <p>Tell us about your pup's size and coat. We'll show an estimated price range and how long the appointment takes, so there are no surprises at pick-up.</p>
+          <p class="small-print">An estimate, not a quote: matted coats and extra-wiggly pups can take longer, and we always ask before doing more.</p>
+        </div>
+        <form class="estimator-card" data-estimator>
+          <div class="step">
+            <p class="step-title"><span>1</span> Service</p>
+            <div class="pills" data-pills="service"></div>
+          </div>
+          <div class="step">
+            <p class="step-title"><span>2</span> Size</p>
+            <div class="pills" data-pills="size"></div>
+          </div>
+          <div class="step">
+            <p class="step-title"><span>3</span> Coat</p>
+            <div class="pills" data-pills="coat"></div>
+          </div>
+          <div class="step">
+            <p class="step-title"><span>4</span> Spa extras</p>
+            <div class="addons" data-addons></div>
+          </div>
+          <div class="result" aria-live="polite">
+            <div>
+              <p class="result-range" data-range>$0</p>
+              <p class="result-time" data-time></p>
+            </div>
+            <a class="button button-dark" href="#book" data-estimate-book>Book this groom</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="team" id="team">
+      <div class="container">
+        <div class="section-head center">
+          <h2>Meet the groomers</h2>
+          <p>Certified, patient and very good at belly rubs.</p>
+        </div>
+        <div class="team-grid">
+          <article class="groomer"><div class="avatar tone-aqua" aria-hidden="true">JR</div><h3>Jess</h3><p>Doodles and poodles. Ten years of teddy bear cuts.</p></article>
+          <article class="groomer"><div class="avatar tone-pink" aria-hidden="true">MT</div><h3>Marco</h3><p>Nervous pups and seniors. Takes all the time they need.</p></article>
+          <article class="groomer"><div class="avatar tone-lemon" aria-hidden="true">AK</div><h3>Aisha</h3><p>Cats, double coats and creative color for the brave.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container faq-grid">
+        <h2>Good questions</h2>
+        <div>
+          <details open><summary>How often should my dog be groomed?</summary><p>Curly and long coats every 4–6 weeks, double coats every 8–12 weeks, short coats a bath every month or two.</p></details>
+          <details><summary>Do you need vaccination records?</summary><p>Yes, an up-to-date rabies vaccination. Email it or bring it to the first visit.</p></details>
+          <details><summary>Can I stay with my dog?</summary><p>Our salon is open plan, so you can watch through the window. Most pups settle faster once you've waved goodbye.</p></details>
+          <details><summary>What if my dog is matted?</summary><p>We'll call you first. Dematting is charged per 15 minutes, or we suggest a short, comfy shave-down to start fresh.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="book" id="book">
+      <div class="container book-grid">
+        <div>
+          <h2>Book a groom</h2>
+          <p>Send a request and we'll text you the first open time. Your estimate is added below if you made one.</p>
+          <ul class="contact-list">
+            <li><strong>Call or text</strong> <a href="tel:+15550148600">(555) 014-8600</a></li>
+            <li><strong>Email</strong> <a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><strong>Salon</strong> 88 Bubble Lane</li>
+          </ul>
+        </div>
+        <form class="book-form" data-book-form>
+          <div class="form-row">
+            <label>Your name<input name="name" autocomplete="name" placeholder="e.g. Sam Rivera" required></label>
+            <label>Mobile<input type="tel" name="phone" autocomplete="tel" placeholder="(555) 014-0000" required></label>
+          </div>
+          <div class="form-row">
+            <label>Pet's name<input name="pet" placeholder="e.g. Waffles" required></label>
+            <label>Breed<input name="breed" placeholder="e.g. Goldendoodle"></label>
+          </div>
+          <label>Your estimate<input name="estimate" data-book-estimate placeholder="Use the estimator above, or leave blank" readonly></label>
+          <label>Preferred day<select name="day"><option>Any weekday</option><option>Weekend</option><option>First available</option></select></label>
+          <button class="button" type="submit">Request appointment</button>
+          <p class="form-note" data-book-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Suds <em>&amp;</em> Scissors</span></a>
+        <p>Dog and cat grooming with gentle hands.</p>
+      </div>
+      <div><h3>Salon</h3><p>88 Bubble Lane<br>Parking behind the salon</p></div>
+      <div><h3>Hours</h3><p>Tue–Sat 8am–6pm<br>Sun–Mon closed</p></div>
+      <div><h3>Contact</h3><p><a href="tel:+15550148600">(555) 014-8600</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Suds &amp; Scissors Grooming</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

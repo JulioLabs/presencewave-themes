@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Pack House</title>
+  <meta name="description" content="Book a free assessment or request a boarding stay at Pack House.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44">Pack House</a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="daycare.html">Daycare</a>
+        <a href="boarding.html">Boarding</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="button button-small" href="boarding.html#calculator">Plan a stay</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker kicker-light">Contact</p>
+        <h1>Let's meet your dog.</h1>
+        <p>Book a free assessment, ask about daycare or request a boarding stay. We reply within a few hours.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container contact-grid">
+        <div>
+          <h2>Say hello</h2>
+          <p class="muted">Tours any day from 10am to 4pm. Come meet the team and see the yards.</p>
+          <ul class="contact-list">
+            <li><a href="tel:+15550149100">(555) 014-9100</a></li>
+            <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li>1450 Mill Road</li>
+          </ul>
+        </div>
+        <form class="card" data-contact-form>
+          <div class="stay-box" data-stay-box></div>
+          <div class="form-row">
+            <label>Your name<input name="name" autocomplete="name" placeholder="e.g. Priya Shah" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+          </div>
+          <div class="form-row">
+            <label>Dog's name<input name="dog" placeholder="e.g. Otis" required></label>
+            <label>I'm interested in<select name="topic" data-topic><option>Free assessment</option><option>Daycare</option><option>Boarding stay</option><option>A tour</option></select></label>
+          </div>
+          <input type="hidden" name="stay" data-stay-field>
+          <label>Anything we should know?<textarea name="message" rows="4" placeholder="Breed, age, how your dog does with others…"></textarea></label>
+          <button class="button" type="submit">Send</button>
+          <p class="form-note" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40">Pack House</a>
+        <p>Dog daycare and boarding with real playtime, real naps and real updates.</p>
+      </div>
+      <div><h3>Visit</h3><p>1450 Mill Road<br>Fenced yards and indoor playrooms</p></div>
+      <div><h3>Hours</h3><p>Mon–Fri 6:30am–7pm<br>Sat–Sun 8am–6pm (boarding pick-up)</p></div>
+      <div><h3>Contact</h3><p><a href="tel:+15550149100">(555) 014-9100</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Pack House Dog Daycare &amp; Boarding</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

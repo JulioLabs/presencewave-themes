@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Good Day | Grooming, daycare, boarding and dog walks</title>
+  <meta name="description" content="Good Day is a warm, all-in-one pet care theme for groomers, dog daycares, boarding and dog walkers, with a visit planner and a booking form.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Good Day<small>Pet Care</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#services">Services</a>
+        <a href="#planner">Plan a visit</a>
+        <a href="#first-visit">First visit</a>
+        <a href="#reviews">Reviews</a>
+        <a class="button button-small" href="#book">Book a visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Grooming · Daycare · Boarding · Walks</p>
+          <h1>Every day is a <span class="underline">good day</span> here.</h1>
+          <p class="lead">A friendly neighborhood team for baths and haircuts, playful daycare, cozy overnight stays and walks while you're at work. Your dog comes home tired, clean and happy.</p>
+          <div class="hero-actions">
+            <a class="button" href="#planner">Plan a visit</a>
+            <a class="button button-ghost" href="#services">See services</a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>4.9</strong> from 380 reviews</li>
+            <li><strong>1,200+</strong> regulars</li>
+            <li><strong>7 days</strong> a week</li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <div class="blob" aria-hidden="true"></div>
+          <img class="hero-dog" src="assets/dog.svg" alt="A happy dog with a collar and tag" width="360" height="360">
+          <div class="bubble bubble-one" aria-hidden="true"><span>🛁</span> Bath done!</div>
+          <div class="bubble bubble-two" aria-hidden="true"><span>🎾</span> Playgroup at 2pm</div>
+          <div class="hero-card">
+            <p class="hero-card-label">Today's openings</p>
+            <p class="hero-card-text">3 grooms · 5 daycare spots</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Services</p>
+          <h2>Everything your dog needs, under one roof</h2>
+          <p>Prices are starting points and depend on size, coat and how many extras you add. Cats welcome for grooming and boarding.</p>
+        </div>
+        <div class="service-grid">
+          <article class="card service">
+            <img class="service-icon" src="assets/icon-groom.svg" alt="" width="60" height="60">
+            <h3>Grooming</h3>
+            <p class="price">from $55</p>
+            <p>Bath, haircut, nails and ears, by groomers who take their time with nervous pups.</p>
+          </article>
+          <article class="card service">
+            <img class="service-icon" src="assets/icon-daycare.svg" alt="" width="60" height="60">
+            <h3>Daycare</h3>
+            <p class="price">from $35 a day</p>
+            <p>Small playgroups sorted by size and energy, with naps, puzzle toys and a shady yard.</p>
+          </article>
+          <article class="card service">
+            <img class="service-icon" src="assets/icon-boarding.svg" alt="" width="60" height="60">
+            <h3>Boarding</h3>
+            <p class="price">from $48 a night</p>
+            <p>Cozy suites, daily play, bedtime treats and a photo update every evening.</p>
+          </article>
+          <article class="card service">
+            <img class="service-icon" src="assets/icon-walk.svg" alt="" width="60" height="60">
+            <h3>Dog walks</h3>
+            <p class="price">from $25 a walk</p>
+            <p>30 or 60 minute walks in the neighborhood, with a text and a photo after each one.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="planner" id="planner">
+      <div class="container planner-grid">
+        <div class="planner-intro">
+          <p class="eyebrow">Plan a visit</p>
+          <h2>See the price and what to bring</h2>
+          <p>Pick a service and your dog's size, add any extras, and we'll show you a starting price and a checklist for the first visit. Happy with it? We'll fill in the booking form for you.</p>
+          <img class="planner-dog" src="assets/dog.svg" alt="" width="180" height="180">
+        </div>
+        <div class="card planner-card" data-planner>
+          <fieldset>
+            <legend>Service</legend>
+            <div class="choice-row" data-service-choices></div>
+          </fieldset>
+          <fieldset>
+            <legend>Your dog's size</legend>
+            <div class="choice-row" data-size-choices></div>
+          </fieldset>
+          <fieldset>
+            <legend>Extras</legend>
+            <div class="extras" data-extras></div>
+          </fieldset>
+          <div class="estimate" aria-live="polite">
+            <div>
+              <p class="estimate-label" data-estimate-label>Estimated price</p>
+              <p class="estimate-total" data-estimate-total>$0</p>
+              <p class="estimate-meta" data-estimate-meta></p>
+            </div>
+            <a class="button" href="#book" data-plan-book>Book this</a>
+          </div>
+          <div class="bring">
+            <p class="bring-title">Bring on the first visit</p>
+            <ul data-bring></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="first-visit" id="first-visit">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">First visit</p>
+          <h2>New here? It's easy.</h2>
+        </div>
+        <ol class="steps">
+          <li><span>1</span><h3>Say hello</h3><p>Send the booking form. We reply within a few hours with a time.</p></li>
+          <li><span>2</span><h3>Meet and greet</h3><p>A free 20-minute visit so your dog can sniff around and meet the team.</p></li>
+          <li><span>3</span><h3>First day</h3><p>Bring your dog's vaccination record. We send photos through the day.</p></li>
+          <li><span>4</span><h3>Come back</h3><p>Regulars book online and get every tenth daycare day free.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Reviews</p>
+          <h2>Wagging tails, happy humans</h2>
+        </div>
+        <div class="review-grid">
+          <blockquote class="card review">"Biscuit drags me through the door every morning. The evening photo updates while we're away are the best part of our trips."<cite>Dana, Biscuit's mom</cite></blockquote>
+          <blockquote class="card review">"Our rescue is nervous with strangers. The groomers took it slow and he came out calm and fluffy."<cite>Marcus, Pepper's dad</cite></blockquote>
+          <blockquote class="card review">"Midday walks have changed our weekdays. Reliable, friendly and always a cute photo."<cite>Leah, Juniper's mom</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="book" id="book">
+      <div class="container book-grid">
+        <div>
+          <p class="eyebrow">Book a visit</p>
+          <h2>Tell us about your dog</h2>
+          <p>We'll reply within a few hours with a time. Used the planner? Your choice is filled in below.</p>
+          <ul class="contact-list">
+            <li><strong>Call</strong> <a href="tel:+15550148200">(555) 014-8200</a></li>
+            <li><strong>Email</strong> <a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><strong>Visit</strong> 214 Maple Avenue</li>
+          </ul>
+          <p class="small-print">All dogs need up-to-date rabies, DHPP and bordetella vaccinations for daycare and boarding.</p>
+        </div>
+        <form class="card book-form" data-book-form>
+          <div class="form-row">
+            <label>Your name<input name="name" autocomplete="name" placeholder="e.g. Dana Brooks" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+          </div>
+          <div class="form-row">
+            <label>Dog's name<input name="dog" placeholder="e.g. Biscuit" required></label>
+            <label>Service<select name="service" data-book-service><option>Grooming</option><option>Daycare</option><option>Boarding</option><option>Dog walks</option><option>Not sure yet</option></select></label>
+          </div>
+          <label>Your plan (from the planner)<input name="plan" data-book-plan placeholder="Use the planner above, or leave blank" readonly></label>
+          <label>Anything we should know?<textarea name="message" rows="4" placeholder="Breed, age, dates, a nervous pup…"></textarea></label>
+          <button class="button" type="submit">Send request</button>
+          <p class="form-note" data-book-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Good Day<small>Pet Care</small></span></a>
+        <p>Grooming, daycare, boarding and walks for happy, tired dogs.</p>
+      </div>
+      <div><h3>Visit</h3><p>214 Maple Avenue<br>Free parking out front</p></div>
+      <div><h3>Say hello</h3><p><a href="tel:+15550148200">(555) 014-8200</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+      <div><h3>Hours</h3><p>Mon–Fri 7am–7pm<br>Sat–Sun 8am–6pm</p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Good Day Pet Care</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

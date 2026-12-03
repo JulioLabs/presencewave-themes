@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Whisker Lodge</title>
+  <meta name="description" content="Request a stay, book a tour or ask about cat sitting visits at Whisker Lodge.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Whisker Lodge<small>Cats only</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="suites.html">Suites</a>
+        <a href="care.html">Care</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="button button-small" href="suites.html#picker">Plan a stay</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>Let's plan a stay.</h1>
+        <p class="lead">Request your dates, book a tour or ask about cat sitting. We reply the same day.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container contact-grid">
+        <div>
+          <h2>Say hello</h2>
+          <ul class="contact-list">
+            <li><a href="tel:+15550149800">(555) 014-9800</a></li>
+            <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li>27 Linden Court</li>
+          </ul>
+          <p class="small-print">Tours by appointment, so the guests stay relaxed.</p>
+        </div>
+        <form class="card" data-contact-form>
+          <div class="stay-box" data-stay-box></div>
+          <div class="form-row">
+            <label>Your name<input name="name" autocomplete="name" placeholder="e.g. Elena Ruiz" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+          </div>
+          <div class="form-row">
+            <label>Cat's name<input name="cat" placeholder="e.g. Miso" required></label>
+            <label>Dates<input name="dates" placeholder="e.g. June 10 to 15"></label>
+          </div>
+          <input type="hidden" name="stay" data-stay-field>
+          <label>Anything we should know?<textarea name="message" rows="4" placeholder="Shy, senior, picky eater, medication…"></textarea></label>
+          <button class="button" type="submit">Send request</button>
+          <p class="form-note" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="38" height="38"><span>Whisker Lodge<small>Cats only</small></span></a>
+        <p>A calm, cats-only boarding hotel and cat sitting service.</p>
+      </div>
+      <div><h3>Visit</h3><p>27 Linden Court<br>Tours by appointment</p></div>
+      <div><h3>Check-in</h3><p>Mon–Sat 8am–6pm<br>Sun 10am–2pm</p></div>
+      <div><h3>Contact</h3><p><a href="tel:+15550149800">(555) 014-9800</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Whisker Lodge Cat Hotel</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
