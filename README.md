@@ -150,9 +150,9 @@ Themes for dog groomers, daycares and boarding kennels, dog walkers and pet sitt
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.
 
-## Usage
+## License and usage
 
-You are free to use, customize, and share these themes, provided that you attribute the original work to [presencewave.com](https://presencewave.com).
+The themes are [MIT licensed](LICENSE): use them for personal or client sites, customize them, and share them, free of charge. Keep the license notice with the files (each ZIP includes it). A credit link to [presencewave.com](https://presencewave.com) is appreciated but not required.
 
 ---
 

@@ -27,6 +27,7 @@ jobs:
             industry="$(dirname "$theme_dir")"
             theme="$(basename "$theme_dir")"
             (cd "$industry" && zip -qr "../dist/${industry}-${theme}.zip" "$theme")
+            zip -qj "dist/${industry}-${theme}.zip" LICENSE   # MIT: the notice travels with every download
             if [ "$industry" = "cleaning-services" ]; then
               cp "dist/${industry}-${theme}.zip" "dist/${theme}.zip"
             fi
