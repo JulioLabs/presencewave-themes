@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Maplewood Online School</title>
+  <meta name="description" content="Meet the teacher behind Maplewood Online School, read how the courses work, and get in touch.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Maplewood<small>Online School</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="courses.html">Courses</a>
+        <a href="courses.html?format=free">Free lessons</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="#contact">Contact</a>
+        <a class="button button-small" href="courses.html">Find a course</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About the school</p>
+          <h1>Hi, I'm Rosa. I teach art to people who think they can't.</h1>
+          <p class="lead">I taught evening art classes at a community college for nine years. Maplewood started when students moved away and asked for lessons they could take at home.</p>
+          <p>Every course is filmed at my kitchen table with affordable supplies, because that's where most of us paint. I answer questions in the comments myself, usually within a day.</p>
+        </div>
+        <img class="about-art" src="assets/studio.svg" alt="" width="420" height="420">
+      </div>
+    </section>
+
+    <section class="values">
+      <div class="container value-grid">
+        <article><h3>Small steps</h3><p>Every lesson ends with something finished, however small.</p></article>
+        <article><h3>Cheap supplies</h3><p>Each course lists exactly what you need, usually under $30.</p></article>
+        <article><h3>Kind feedback</h3><p>The student gallery is friendly by design, and moderated.</p></article>
+        <article><h3>Yours for life</h3><p>Buy once, keep every lesson and every future update.</p></article>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container faq-grid">
+        <div class="section-head">
+          <p class="eyebrow">Questions</p>
+          <h2>How the courses work.</h2>
+        </div>
+        <div class="faq">
+          <details><summary>Do I need any experience?</summary><p>No. Beginner courses assume you've never held a brush.</p></details>
+          <details><summary>How long do I have access?</summary><p>For life, including updates and new lessons added later.</p></details>
+          <details><summary>What's the difference between self-paced and live?</summary><p>Self-paced courses are recorded lessons you take any time. Live courses meet on video once a week, with feedback on your homework.</p></details>
+          <details><summary>Can I get a refund?</summary><p>Yes, within 30 days, no questions asked.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h2>Ask me anything.</h2>
+          <p>Not sure which course to take, or want to buy one as a gift? Send a note.</p>
+          <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+        <form class="contact-form" data-contact-form>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="button button-wide" type="submit">Send message</button>
+          <p class="form-note" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="38" height="38"><span>Maplewood<small>Online School</small></span></a>
+        <p>Friendly art courses for grown-up beginners.</p>
+      </div>
+      <div><h3>Learn</h3><p><a href="courses.html">All courses</a><br><a href="courses.html?format=free">Free lessons</a></p></div>
+      <div><h3>School</h3><p><a href="about.html">About</a><br><a href="about.html#contact">Contact</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Maplewood Online School</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

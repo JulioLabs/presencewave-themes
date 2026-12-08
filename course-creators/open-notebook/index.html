@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Crumb Notebook | Learn to bake bread at home with Sam Okafor</title>
+  <meta name="description" content="Open Notebook is a warm, personal theme for creators who teach online, built around a newsletter, a free mini-course and a free lesson picker.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Public+Sans:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>The Crumb Notebook</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#free">Free lessons</a>
+        <a href="#courses">Courses</a>
+        <a href="#notes">Notes</a>
+        <a href="#about">About</a>
+        <a class="button button-small" href="#signup">Join free</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="handwritten">Hi, I'm Sam 👋</p>
+          <h1>Bake bread you're proud of, in a normal home kitchen.</h1>
+          <p class="lead">Every Sunday I send one bread lesson to 18,000 home bakers: a short video, a printable recipe and the mistakes I made so you don't have to. Start with my free five-day course.</p>
+          <form class="signup-card" id="signup" data-signup>
+            <p class="signup-title">Five days to your first great loaf <span>Free · by email</span></p>
+            <div class="signup-row">
+              <label class="visually-hidden" for="su-email">Email</label>
+              <input id="su-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+              <input type="hidden" name="lesson" data-lesson-field value="first-loaf">
+              <button class="button" type="submit" data-signup-button>Start the free course</button>
+            </div>
+            <p class="small-print" data-signup-note aria-live="polite">One email a week after the course. Unsubscribe any time.</p>
+          </form>
+        </div>
+        <figure class="notebook" aria-hidden="true">
+          <img src="assets/loaf.svg" alt="" width="460" height="420">
+          <figcaption>day 3: the poke test!</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="free" id="free">
+      <div class="container free-grid">
+        <div class="section-head">
+          <p class="eyebrow">Free lesson picker</p>
+          <h2>What do you want to fix first?</h2>
+          <p>Pick the one that sounds most like you, and I'll start you on the free lesson that helps most.</p>
+          <div class="goals" data-goals role="radiogroup" aria-label="Your goal"></div>
+        </div>
+        <article class="lesson-card" aria-live="polite">
+          <p class="lesson-label">Your free lesson</p>
+          <h3 data-lesson-title></h3>
+          <p data-lesson-text></p>
+          <ul class="lesson-points" data-lesson-points></ul>
+          <p class="lesson-meta" data-lesson-meta></p>
+          <a class="button button-wide" href="#signup" data-lesson-go>Send me this lesson</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="courses">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Courses</p>
+          <h2>When you're ready for more.</h2>
+          <p>Prices are examples; set your own.</p>
+        </div>
+        <div class="course-grid">
+          <article class="course">
+            <p class="course-kind">Self-paced course</p>
+            <h3>Sourdough from Scratch</h3>
+            <p>From a jar of flour and water to an open, tangy crumb. 28 lessons, a starter troubleshooting guide and a baking schedule for working weeks.</p>
+            <p class="course-price">$89</p>
+            <a class="button button-outline" href="#">See the course</a>
+          </article>
+          <article class="course">
+            <p class="course-kind">Self-paced course</p>
+            <h3>Weeknight Breads</h3>
+            <p>Focaccia, flatbreads, rolls and sandwich loaves you can start after work and eat the same evening.</p>
+            <p class="course-price">$49</p>
+            <a class="button button-outline" href="#">See the course</a>
+          </article>
+          <article class="course course-member">
+            <p class="course-kind">Membership</p>
+            <h3>The Bake Club</h3>
+            <p>A new bake-along every month, live Q&amp;A, and a friendly forum where people post their crumb shots.</p>
+            <p class="course-price">$12<span>/month</span></p>
+            <a class="button" href="#">Join the club</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="notes" id="notes">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">From the notebook</p>
+          <h2>Recent notes.</h2>
+        </div>
+        <div class="note-grid">
+          <article class="note"><p class="note-date">Sunday note #212</p><h3>Why your loaf spreads flat (and three fixes)</h3><p>It's almost never the recipe. It's shaping and timing.</p></article>
+          <article class="note"><p class="note-date">Sunday note #211</p><h3>A baking schedule for people with jobs</h3><p>Mix before work, shape after dinner, bake in the morning.</p></article>
+          <article class="note"><p class="note-date">Sunday note #210</p><h3>Flour, explained without the jargon</h3><p>What "strong", "00" and "whole wheat" change in your dough.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <img class="about-art" src="assets/kitchen.svg" alt="" width="380" height="380">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Self-taught, slightly obsessed.</h2>
+          <p>I learned to bake during a long winter with a tiny oven and a lot of flat loaves. Now I teach the methods that worked in a small kitchen with ordinary flour and no special gear.</p>
+          <p>My students have baked more than 90,000 loaves and counting. My favorite emails are the ones with crumb photos.</p>
+          <p class="handwritten">— Sam</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="kind-words">
+      <div class="container quote-grid">
+        <blockquote><p>“My family thinks I bought it from a bakery.”</p><footer>Ines, Lisbon</footer></blockquote>
+        <blockquote><p>“The only newsletter I read every single week.”</p><footer>Dev, Toronto</footer></blockquote>
+        <blockquote><p>“Finally understood what my starter was telling me.”</p><footer>Hana, Osaka</footer></blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="36" height="36"><span>The Crumb Notebook</span></a>
+        <p>Bread lessons for home bakers, every Sunday.</p>
+      </div>
+      <div><h3>Learn</h3><p><a href="#free">Free lessons</a><br><a href="#courses">Courses</a></p></div>
+      <div><h3>Say hi</h3><p><a href="mailto:hello@example.com">hello@example.com</a><br>I read every reply</p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> The Crumb Notebook</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

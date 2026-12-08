@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Packages and prices | Lena Park Tutoring</title>
+  <meta name="description" content="Build a tutoring package: pick the session length, how many sessions a month and for how long, and see the price with the package discount.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Lena Park<small>Tutoring</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#subjects">Subjects</a>
+        <a href="index.html#how">How it works</a>
+        <a href="packages.html" aria-current="page">Packages</a>
+        <a href="index.html#reviews">Reviews</a>
+        <a class="button button-small" href="#request">Free intro call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Packages and prices</p>
+        <h1>Build a package that fits your week.</h1>
+        <p class="lead">Pick a session length, how often and for how long. Longer packages cost less per session. Prices are examples; set your own.</p>
+      </div>
+    </section>
+
+    <section class="builder-section">
+      <div class="container builder-grid" data-builder>
+        <div class="builder">
+          <fieldset><legend>Session length</legend><div class="options" data-option="length"></div></fieldset>
+          <fieldset><legend>Sessions a month</legend><div class="options" data-option="frequency"></div></fieldset>
+          <fieldset><legend>Package length</legend><div class="options" data-option="months"></div></fieldset>
+        </div>
+        <aside class="summary" aria-live="polite">
+          <p class="summary-label">Your package</p>
+          <p class="summary-name" data-summary-name></p>
+          <p class="summary-price"><strong data-monthly></strong><span>/ month</span></p>
+          <ul class="summary-lines">
+            <li><span>Per session</span><strong data-per-session></strong></li>
+            <li><span>Package discount</span><strong data-discount></strong></li>
+            <li><span>Total for the package</span><strong data-total></strong></li>
+          </ul>
+          <p class="saving" data-saving></p>
+          <a class="button button-wide" href="#request" data-choose>Request this package</a>
+          <p class="small-print">Every package starts with a free intro call. Pause or cancel any time.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="included">
+      <div class="container included-grid">
+        <article><h3>In every package</h3><p>A personal plan, a shared whiteboard you can revisit, and a progress note after each session.</p></article>
+        <article><h3>Rescheduling</h3><p>Move a session with 24 hours' notice, free. Unused sessions roll over one month.</p></article>
+        <article><h3>Siblings</h3><p>Siblings share one package: book sessions for either student.</p></article>
+      </div>
+    </section>
+
+    <section class="intro" id="request">
+      <div class="container intro-grid">
+        <div class="section-head">
+          <p class="eyebrow">Get started</p>
+          <h2>Request your package.</h2>
+          <p>I'll reply within a day with times for a free 20-minute intro call. Nothing is charged until after it.</p>
+        </div>
+        <form class="card-form" data-request-form>
+          <label>Your name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Grade and subject<input name="subject" placeholder="e.g. 10th grade, geometry" required></label>
+          <label>Package<input name="package" data-package-field readonly></label>
+          <button class="button button-wide" type="submit">Send request</button>
+          <p class="form-note" data-request-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="36" height="36"><span>Lena Park<small>Tutoring</small></span></a>
+        <p>Online math tutoring for grades 6–12.</p>
+      </div>
+      <div><h3>Tutoring</h3><p><a href="packages.html">Packages</a><br><a href="index.html#intro">Free intro call</a></p></div>
+      <div><h3>Contact</h3><p><a href="mailto:hello@example.com">hello@example.com</a><br>Mon–Sat, 3pm–9pm</p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Lena Park Tutoring</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -146,6 +146,18 @@ Themes for dog groomers, daycares and boarding kennels, dog walkers and pet sitt
 | Leash & Stroll | Calm, minimal landing page for dog walkers and pet sitters with a neighborhood check | [pet-services-leash-and-stroll.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/pet-services-leash-and-stroll.zip) |
 | Whisker Lodge | Calm multi-page theme for cat hotels and cat sitters with a suite picker | [pet-services-whisker-lodge.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/pet-services-whisker-lodge.zip) |
 
+## Course creators
+
+Themes for people who create and sell courses online: self-paced courses, live cohorts and bootcamps, online schools, newsletter-first creators, and tutors and coaches. [Browse the collection](course-creators/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Syllabus | Editorial sales page for one flagship self-paced course with a study pace planner | [course-creators-syllabus.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/course-creators-syllabus.zip) |
+| Cohort | Bold, dark page for live cohort courses and bootcamps with session times in each visitor's time zone | [course-creators-cohort.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/course-creators-cohort.zip) |
+| Campus | Friendly multi-page online school with a course catalog and a course finder | [course-creators-campus.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/course-creators-campus.zip) |
+| Open Notebook | Warm, newsletter-first creator homepage with a free lesson picker | [course-creators-open-notebook.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/course-creators-open-notebook.zip) |
+| Office Hours | Calm two-page site for tutors and coaches with a package builder | [course-creators-office-hours.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/course-creators-office-hours.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.
