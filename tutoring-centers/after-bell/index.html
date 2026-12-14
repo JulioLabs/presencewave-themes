@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maple Street After School | Homework help, snacks and clubs, 3–6 pm</title>
+  <meta name="description" content="After Bell is a warm theme for after-school programs and homework clubs, with a week planner that prices the days a family needs.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Maple Street<small>After School</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#day">A day here</a>
+        <a href="#planner">Prices</a>
+        <a href="#safety">Safety</a>
+        <a href="#join">FAQ</a>
+        <a class="button button-small" href="#join">Save a spot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">After school for grades K–6</p>
+          <h1>Homework done. Snack eaten. A happy kid at pickup.</h1>
+          <p class="lead">We walk your child over from school, help with homework, then it's clubs, games and fresh air until you arrive.</p>
+          <div class="hero-actions">
+            <a class="button" href="#planner">Plan your week</a>
+            <a class="button button-yellow" href="#join">Save a spot</a>
+          </div>
+          <p class="hours-card"><span><strong>Mon–Fri</strong> 3:00–6:00 pm</span><span><strong>Walking pickup</strong> from 3 schools</span><span><strong>1:8</strong> staff to children</span></p>
+        </div>
+        <img class="hero-art" src="assets/schoolhouse.svg" alt="" width="480" height="420">
+      </div>
+    </section>
+
+    <section class="day" id="day">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">A day at Maple Street</p>
+          <h2>From the bell to the hug at pickup.</h2>
+        </div>
+        <ol class="timeline">
+          <li><time>3:00</time><h3>Walk over</h3><p>Staff meet children at the school gate and walk them over together.</p></li>
+          <li><time>3:20</time><h3>Snack</h3><p>A healthy snack and a chance to talk about the day.</p></li>
+          <li><time>3:45</time><h3>Homework hour</h3><p>Quiet tables, tutors on hand, and a check that it's finished.</p></li>
+          <li><time>4:45</time><h3>Clubs</h3><p>Art, Lego, chess, gardening or outdoor games, a new pick each week.</p></li>
+          <li><time>5:30</time><h3>Pickup</h3><p>A quick word about the day, and homework already in the bag.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="included">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Included every day</p>
+          <h2>Everything in one monthly price.</h2>
+        </div>
+        <div class="included-grid">
+          <article><h3>Homework help</h3><p>Tutors who check the work, not just the box.</p></article>
+          <article><h3>Healthy snack</h3><p>Fruit, crackers, cheese, and nut-free always.</p></article>
+          <article><h3>Clubs and play</h3><p>Weekly clubs and time outside in every weather but storms.</p></article>
+          <article><h3>Walking pickup</h3><p>From Maple, Lincoln and Oak Grove elementary schools.</p></article>
+          <article><h3>Reading corner</h3><p>A library of 600 books and a weekly read-aloud.</p></article>
+          <article><h3>Parent texts</h3><p>A message when your child arrives, and photos of club projects.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="planner" id="planner">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Week planner</p>
+          <h2>Pick your days, see your price.</h2>
+          <p>Choose the days you need, your pickup time and how many children. Siblings get 15% off.</p>
+        </div>
+        <div class="planner-card">
+          <form class="planner-form" data-planner aria-label="Week planner">
+            <fieldset>
+              <legend>Days each week</legend>
+              <div class="day-row">
+                <label class="day-pick"><input type="checkbox" name="day" value="Mon" checked><span>Mon</span></label>
+                <label class="day-pick"><input type="checkbox" name="day" value="Tue" checked><span>Tue</span></label>
+                <label class="day-pick"><input type="checkbox" name="day" value="Wed"><span>Wed</span></label>
+                <label class="day-pick"><input type="checkbox" name="day" value="Thu" checked><span>Thu</span></label>
+                <label class="day-pick"><input type="checkbox" name="day" value="Fri"><span>Fri</span></label>
+              </div>
+            </fieldset>
+            <label>Pickup by
+              <select name="pickup">
+                <option value="17:00">5:00 pm</option>
+                <option value="17:30" selected>5:30 pm</option>
+                <option value="18:00">6:00 pm</option>
+              </select>
+            </label>
+            <label>Children
+              <select name="kids">
+                <option value="1">1 child</option>
+                <option value="2">2 children</option>
+                <option value="3">3 children</option>
+              </select>
+            </label>
+          </form>
+          <div class="planner-result" data-planner-result aria-live="polite">
+            <h3>Your month</h3>
+            <p class="total" data-total>$0</p>
+            <p>a month, billed on the 1st</p>
+            <ul>
+              <li><span>Days</span><span data-days></span></li>
+              <li><span>Per child</span><span data-per-child></span></li>
+              <li><span>Sibling discount</span><span data-discount></span></li>
+            </ul>
+            <a class="button button-yellow" href="#join" data-hold>Save these days</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety">
+      <div class="container safety-grid">
+        <div class="section-head">
+          <p class="eyebrow">Safety</p>
+          <h2>Peace of mind, built in.</h2>
+          <p>We're licensed by the state, and every grown-up here is someone we'd trust with our own kids.</p>
+        </div>
+        <ul class="checklist">
+          <li>Background-checked staff, trained in first aid and CPR</li>
+          <li>Pickup only by adults on your approved list, with ID</li>
+          <li>A text the moment your child arrives</li>
+          <li>Allergy plans on file and a nut-free kitchen</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="join" id="join">
+      <div class="container join-grid">
+        <div class="faq">
+          <p class="eyebrow">Questions</p>
+          <h2>Families often ask.</h2>
+          <details><summary>Can we change days later?</summary><p>Yes, with a week's notice. Extra drop-in days are $25 when there's room.</p></details>
+          <details><summary>What about school holidays?</summary><p>We run full-day camps on most school breaks, booked separately.</p></details>
+          <details><summary>Do you help with reading too?</summary><p>Every child reads for 15 minutes a day, and tutors help with reading homework.</p></details>
+          <details><summary>Is there a waitlist?</summary><p>Fridays fill first. Save a spot now and we'll confirm your days within a day.</p></details>
+        </div>
+        <form class="join-form" data-join-form>
+          <h3>Save a spot</h3>
+          <label>Parent's name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label>School
+            <select name="school" required><option value="">Choose</option><option>Maple Elementary</option><option>Lincoln Elementary</option><option>Oak Grove Elementary</option><option>Another school</option></select>
+          </label>
+          <label>Days and pickup<input id="join-plan" name="plan" placeholder="Use the planner above, or tell us"></label>
+          <button class="button" type="submit">Save my spot</button>
+          <p class="form-note" data-join-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="38" height="38"><span>Maple Street<small>After School</small></span></a>
+        <p>Licensed after-school care for grades K–6.<br>41 Maple Street, Fairview</p>
+      </div>
+      <div><h3>Visit</h3><p>Mon–Fri, 3:00–6:00 pm<br><a href="tel:+15550197730">(555) 019-7730</a></p></div>
+      <div><h3>Explore</h3><p><a href="#day">A day here</a><br><a href="#planner">Prices</a><br><a href="#safety">Safety</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Maple Street After School</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

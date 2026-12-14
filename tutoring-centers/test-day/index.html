@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apex Test Prep | SAT and ACT prep that raises scores</title>
+  <meta name="description" content="Test Day is a bold, dark theme for SAT and ACT prep, with a study plan builder and a countdown to the student's test date.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40">Apex Test Prep</a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#plan">Your plan</a>
+        <a href="#courses">Courses</a>
+        <a href="#results">Results</a>
+        <a href="#faq">FAQ</a>
+        <a class="button button-small" href="#enroll">Free practice test</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">SAT and ACT prep</p>
+          <h1>Walk in ready. <span class="accent">Walk out proud.</span></h1>
+          <p class="lead">Small-group courses and one-to-one coaching built around real practice tests, a plan for your test date, and coaches who scored in the top 2%.</p>
+          <div class="hero-actions">
+            <a class="button" href="#plan">Build my study plan</a>
+            <a class="button button-ghost" href="#enroll">Take a free practice test</a>
+          </div>
+          <div class="countdown" data-countdown aria-live="off">
+            <p class="countdown-label">Until your test on <span data-date></span></p>
+            <div class="tile"><strong data-days>0</strong><span>Days</span></div>
+            <div class="tile"><strong data-hours>0</strong><span>Hours</span></div>
+            <div class="tile"><strong data-minutes>0</strong><span>Minutes</span></div>
+          </div>
+        </div>
+        <img class="hero-art" src="assets/chart.svg" alt="" width="480" height="400">
+      </div>
+    </section>
+
+    <section class="proof" aria-label="Results">
+      <div class="container proof-grid">
+        <div><strong>+142</strong><span>average SAT gain, full course</span></div>
+        <div><strong>+4.1</strong><span>average ACT composite gain</span></div>
+        <div><strong>6 max</strong><span>students per group</span></div>
+        <div><strong>8</strong><span>full practice tests included</span></div>
+      </div>
+    </section>
+
+    <section id="plan">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Study plan</p>
+          <h2>How much prep do you need?</h2>
+          <p>Pick your test, your date and the score you're aiming for. You'll get weeks left, hours a week and a plan by phase.</p>
+        </div>
+        <div class="plan-card">
+          <form class="plan-form" data-plan aria-label="Study plan builder">
+            <fieldset class="seg">
+              <legend>Test</legend>
+              <label><input type="radio" name="test" value="sat" checked><span>SAT</span></label>
+              <label><input type="radio" name="test" value="act"><span>ACT</span></label>
+            </fieldset>
+            <label>Test date<input type="date" name="date" required></label>
+            <label>Latest practice score<input type="number" name="current" inputmode="numeric" required></label>
+            <label>Target score<input type="number" name="target" inputmode="numeric" required></label>
+          </form>
+          <div class="plan-output" data-plan-output aria-live="polite">
+            <div class="plan-stats">
+              <div><strong data-weeks>0</strong><span>weeks to go</span></div>
+              <div><strong data-hours>0</strong><span>hours a week</span></div>
+              <div><strong data-tests>0</strong><span>practice tests</span></div>
+            </div>
+            <ol class="phases" data-phases></ol>
+            <p data-summary></p>
+            <p class="plan-note">A rule of thumb from our past students, not a promise. Your free practice test makes the plan exact.</p>
+            <a class="button" href="#enroll">Start with a free practice test</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Courses</p>
+          <h2>Pick how you like to prep.</h2>
+        </div>
+        <div class="course-grid">
+          <article class="course"><h3>Practice Test Saturdays</h3><ul><li>Full, timed test in a real room</li><li>Score report by section</li><li>15-minute review with a coach</li></ul><p class="price">$49 <small>per test</small></p><a class="button button-ghost" href="#enroll">Book a test</a></article>
+          <article class="course featured"><span class="badge">Most popular</span><h3>Small-Group Course</h3><ul><li>8 weeks, twice a week</li><li>Up to 6 students</li><li>4 full practice tests</li><li>Homework with answer videos</li></ul><p class="price">$899 <small>full course</small></p><a class="button" href="#enroll">Enroll</a></article>
+          <article class="course"><h3>1:1 Coaching</h3><ul><li>Sessions around your schedule</li><li>Plan built from your tests</li><li>In person or online</li></ul><p class="price">$95 <small>per hour</small></p><a class="button button-ghost" href="#enroll">Ask about coaching</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="results">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Results</p>
+          <h2>Real students, real gains.</h2>
+        </div>
+        <div class="quotes">
+          <blockquote><p class="gain">+190</p><p>“The timing drills fixed my reading section. I finished with time to check.”</p><footer>Maya, SAT, 1220 → 1410</footer></blockquote>
+          <blockquote><p class="gain">+6</p><p>“Science used to scare me. Now it's my best section.”</p><footer>Jordan, ACT, 24 → 30</footer></blockquote>
+          <blockquote><p class="gain">+130</p><p>“My coach found the math topics I kept missing in week one.”</p><footer>Sam, SAT, 1180 → 1310</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container enroll-grid">
+        <div class="faq">
+          <p class="eyebrow">Questions</p>
+          <h2>Before you enroll.</h2>
+          <details><summary>SAT or ACT: which should I take?</summary><p>Take one free practice test of each. Most students do noticeably better on one, and that's the one to prep for.</p></details>
+          <details><summary>When should we start?</summary><p>Eight to twelve weeks before the test date works for most students.</p></details>
+          <details><summary>What if my score doesn't improve?</summary><p>Retake the group course free if your score doesn't go up after completing all homework and practice tests.</p></details>
+          <details><summary>Do you offer online classes?</summary><p>Yes. Every group course has a live online section with the same coaches.</p></details>
+        </div>
+        <form class="enroll-form" id="enroll" data-enroll-form>
+          <h3>Take a free practice test</h3>
+          <label>Student's first name<input name="name" autocomplete="given-name" required></label>
+          <label>Parent or student email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Test
+            <select name="test" required><option value="">Choose</option><option>SAT</option><option>ACT</option><option>Not sure yet</option></select>
+          </label>
+          <label>Grade
+            <select name="grade" required><option value="">Choose</option><option>9th</option><option>10th</option><option>11th</option><option>12th</option></select>
+          </label>
+          <button class="button" type="submit">Send me a test time</button>
+          <p class="form-note" data-enroll-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="34" height="34">Apex Test Prep</a>
+      <p>SAT is a trademark of the College Board. ACT is a trademark of ACT, Inc. Neither is affiliated with this site.</p>
+      <p>© <span data-year></span> Apex Test Prep · Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

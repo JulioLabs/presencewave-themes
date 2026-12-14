@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programs | Northfield Learning Center</title>
+  <meta name="description" content="Find the right tutoring program by grade, subject and goal.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="top-strip">
+    <div class="container">
+      <span>Fall term enrolling now: grades K–12, after school and Saturdays</span>
+      <a href="tel:+15550182240">Call (555) 018-2240</a>
+    </div>
+  </div>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Northfield<small>Learning Center</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="programs.html" aria-current="page">Programs</a>
+        <a href="programs.html?goal=test-prep">SAT and ACT</a>
+        <a href="about.html">About</a>
+        <a href="about.html#contact">Contact</a>
+        <a class="button button-small" href="index.html#assessment">Free assessment</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Program finder</p>
+        <h1>Find the right program for your child.</h1>
+        <p class="lead">Choose a grade, a subject and what you'd like to see change. Not sure? Book a free assessment and we'll recommend one.</p>
+      </div>
+    </section>
+
+    <section class="catalog">
+      <div class="container catalog-grid">
+        <form class="finder" data-finder aria-label="Filter programs">
+          <label>Grade
+            <select name="grade">
+              <option value="">Any grade</option>
+              <option value="k-2">K–2</option>
+              <option value="3-5">3–5</option>
+              <option value="6-8">6–8</option>
+              <option value="9-12">9–12</option>
+            </select>
+          </label>
+          <fieldset>
+            <legend>Subject</legend>
+            <div class="chips" data-subjects></div>
+          </fieldset>
+          <label>Goal
+            <select name="goal">
+              <option value="">Any goal</option>
+              <option value="catch-up">Catch up</option>
+              <option value="keep-up">Keep up</option>
+              <option value="get-ahead">Get ahead</option>
+              <option value="test-prep">Prepare for the SAT or ACT</option>
+            </select>
+          </label>
+          <button class="button button-outline button-wide" type="reset">Clear filters</button>
+        </form>
+        <div>
+          <p class="result-count" aria-live="polite" data-count></p>
+          <div class="program-grid program-grid-2" data-results></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="38" height="38"><span>Northfield<small>Learning Center</small></span></a>
+        <p>Tutoring and test prep for grades K–12.<br>214 Elm Street, Suite 3, Springfield</p>
+      </div>
+      <div><h3>Learn</h3><p><a href="programs.html">All programs</a><br><a href="programs.html?goal=test-prep">SAT and ACT prep</a><br><a href="index.html#assessment">Free assessment</a></p></div>
+      <div><h3>Center</h3><p><a href="about.html">About</a><br><a href="about.html#faq">FAQ</a><br><a href="about.html#contact">Contact</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Northfield Learning Center</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

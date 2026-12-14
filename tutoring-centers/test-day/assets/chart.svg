@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-label="">
+  <rect x="10" y="10" width="460" height="380" rx="24" fill="#182036" stroke="#2a3552" stroke-width="2"/>
+  <g stroke="#2a3552" stroke-width="2"><path d="M60 320h370M60 260h370M60 200h370M60 140h370M60 80h370"/></g>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#8b95b0"><text x="24" y="325">1000</text><text x="24" y="205">1200</text><text x="24" y="85">1400</text></g>
+  <path d="M70 300 130 286 190 250 250 232 310 186 370 150 420 104" fill="none" stroke="#ff7a1a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 300 130 286 190 250 250 232 310 186 370 150 420 104V320H70z" fill="#ff7a1a" opacity=".12"/>
+  <g fill="#0f1524" stroke="#ff7a1a" stroke-width="4"><circle cx="130" cy="286" r="8"/><circle cx="250" cy="232" r="8"/><circle cx="370" cy="150" r="8"/></g>
+  <circle cx="420" cy="104" r="14" fill="#9ecbff"/>
+  <rect x="300" y="40" width="130" height="40" rx="20" fill="#ff7a1a"/>
+  <text x="365" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#0f1524">+180 pts</text>
+  <g fill="#9ecbff" opacity=".8"><rect x="70" y="346" width="60" height="10" rx="5"/><rect x="190" y="346" width="60" height="10" rx="5"/><rect x="310" y="346" width="60" height="10" rx="5"/></g>
+</svg>

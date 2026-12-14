@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elena Ortiz | Math and physics tutor, in person and online</title>
+  <meta name="description" content="Study Hall is a calm, editorial theme for independent tutors, with a session finder that shows open weekly slots by subject, format and time.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Elena Ortiz<small>Math and physics tutor</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#approach">Approach</a>
+        <a href="#rates">Rates</a>
+        <a href="#times">Open times</a>
+        <a href="#reviews">Reviews</a>
+        <a class="button button-small" href="#request">Request a session</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Grades 7–12 and first-year college</p>
+          <h1>Math that finally <em>makes sense</em>, one session at a time.</h1>
+          <p class="lead">I'm Elena, a former high school physics teacher. I tutor algebra through calculus, physics and SAT math, at my study in Brookside or online.</p>
+          <div class="hero-actions">
+            <a class="button" href="#times">See open times</a>
+            <a class="button button-line" href="#request">Ask a question</a>
+          </div>
+          <ul class="creds">
+            <li><strong>9 years</strong><span>teaching high school</span></li>
+            <li><strong>300+</strong><span>students tutored</span></li>
+            <li><strong>M.S.</strong><span>physics education</span></li>
+          </ul>
+        </div>
+        <img class="hero-art" src="assets/notebook.svg" alt="" width="440" height="440">
+      </div>
+    </section>
+
+    <section id="approach">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Approach</p>
+          <h2>Understanding first, then practice.</h2>
+        </div>
+        <div class="approach-grid">
+          <article><p class="num">One</p><h3>Find the gap</h3><p>Most trouble starts a topic or two earlier. The first session finds it.</p></article>
+          <article><p class="num">Two</p><h3>Explain it simply</h3><p>Pictures, real examples and the why behind every formula.</p></article>
+          <article><p class="num">Three</p><h3>Practice with feedback</h3><p>Short problem sets between sessions, checked before we meet.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="rates">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Rates</p>
+          <h2>Simple, per session.</h2>
+        </div>
+        <table class="rates">
+          <thead><tr><th>Session</th><th>Who it's for</th><th>Price</th></tr></thead>
+          <tbody>
+            <tr><td>First session</td><td>A diagnostic and a plan, any subject</td><td>Free</td></tr>
+            <tr><td>Single session, 60 min</td><td>Homework help or test review</td><td>$80</td></tr>
+            <tr><td>Pack of 10, 60 min</td><td>Weekly support through a term</td><td>$720</td></tr>
+            <tr><td>SAT math, 8 sessions</td><td>Juniors and seniors before a test date</td><td>$600</td></tr>
+          </tbody>
+        </table>
+        <p class="rates-note">Online and in-person sessions cost the same. Cancel up to 24 hours before, free.</p>
+      </div>
+    </section>
+
+    <section class="finder-section" id="times">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Open times</p>
+          <h2>Find a session that fits your week.</h2>
+          <p>Choose a subject, in person or online, and a time of day.</p>
+        </div>
+        <div class="finder-grid">
+          <form class="finder" data-finder aria-label="Find an open session">
+            <label>Subject
+              <select name="subject">
+                <option value="">Any subject</option>
+                <option>Algebra</option>
+                <option>Geometry</option>
+                <option>Calculus</option>
+                <option>Physics</option>
+                <option>SAT math</option>
+              </select>
+            </label>
+            <fieldset>
+              <legend>Where</legend>
+              <div class="switch">
+                <label><input type="radio" name="format" value="in-person" checked><span>In person</span></label>
+                <label><input type="radio" name="format" value="online"><span>Online</span></label>
+              </div>
+            </fieldset>
+            <label>Time of day
+              <select name="time">
+                <option value="">Any time</option>
+                <option value="afternoon">After school</option>
+                <option value="evening">Evening</option>
+                <option value="weekend">Weekend</option>
+              </select>
+            </label>
+          </form>
+          <div>
+            <p class="slot-count" data-slot-count aria-live="polite"></p>
+            <div class="slot-list" data-slots></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Reviews</p>
+          <h2>From students and parents.</h2>
+        </div>
+        <div class="review-grid">
+          <blockquote><p>“Elena explained in twenty minutes what I'd been confused about all semester. I got an A on the final.”</p><footer>Priya, AP Physics student</footer></blockquote>
+          <blockquote><p>“Calm, patient and organized. Our son actually looks forward to math now.”</p><footer>Parent of a 9th grader, Algebra I</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="request">
+      <div class="container request-grid">
+        <div class="section-head">
+          <p class="eyebrow">Request a session</p>
+          <h2>Start with a free first session.</h2>
+          <p>Tell me the subject and a time that works. I'll reply within a day to confirm, and send a short note on what to bring.</p>
+        </div>
+        <form class="request-form" data-request-form>
+          <label>Your name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Subject
+            <select id="request-subject" name="subject" required><option value="">Choose</option><option>Algebra</option><option>Geometry</option><option>Calculus</option><option>Physics</option><option>SAT math</option></select>
+          </label>
+          <label>Grade
+            <select name="grade" required><option value="">Choose</option><option>7–8</option><option>9–10</option><option>11–12</option><option>College</option></select>
+          </label>
+          <label class="full">Preferred slot<input id="request-slot" name="slot" placeholder="Pick one above, or tell me what works"></label>
+          <label class="full">Anything I should know?<textarea name="message" rows="4"></textarea></label>
+          <button class="button full" type="submit">Request my free session</button>
+          <p class="form-note full" data-request-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="34" height="34"><span>Elena Ortiz<small>Math and physics tutor</small></span></a>
+      <p>Brookside study and online · <a href="mailto:hello@example.com">hello@example.com</a></p>
+      <p>© <span data-year></span> Elena Ortiz · Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

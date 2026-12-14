@@ -158,6 +158,18 @@ Themes for people who create and sell courses online: self-paced courses, live c
 | Open Notebook | Warm, newsletter-first creator homepage with a free lesson picker | [course-creators-open-notebook.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/course-creators-open-notebook.zip) |
 | Office Hours | Calm two-page site for tutors and coaches with a package builder | [course-creators-office-hours.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/course-creators-office-hours.zip) |
 
+## Tutoring and learning centers
+
+Themes for tutoring and learning centers: K–12 tutoring, early reading and math, SAT and ACT prep, after-school programs and independent tutors. [Browse the collection](tutoring-centers/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Chalkboard | Friendly multi-page learning center with a program finder by grade, subject and goal | [tutoring-centers-chalkboard.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/tutoring-centers-chalkboard.zip) |
+| Gold Star | Bright, playful early reading and math page with a check that suggests a starting group | [tutoring-centers-gold-star.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/tutoring-centers-gold-star.zip) |
+| Test Day | Bold, dark SAT and ACT prep page with a study plan builder and a test-day countdown | [tutoring-centers-test-day.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/tutoring-centers-test-day.zip) |
+| After Bell | Warm after-school program page with a week planner and the sibling discount | [tutoring-centers-after-bell.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/tutoring-centers-after-bell.zip) |
+| Study Hall | Calm, editorial page for independent tutors with a finder for open session times | [tutoring-centers-study-hall.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/tutoring-centers-study-hall.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.
