@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meridian Relocation | Office and commercial moves</title>
+  <meta name="description" content="Office Shift is a structured multi-page theme for office and commercial movers, with an office move planner that shows the phases and a timeline.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Meridian <small>Relocation</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#planner">Move planner</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a class="button button-small" href="contact.html">Request a site survey</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Office and commercial relocation</p>
+          <h1>Close on Friday. Open on Monday.</h1>
+          <p class="lead">We move offices, labs and clinics after hours, with a project manager, labeled floor plans and IT reconnected before your team logs in.</p>
+          <div class="hero-actions">
+            <a class="button" href="#planner">Plan my office move</a>
+            <a class="button button-outline" href="services.html">Our services</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/floorplan.svg" alt="" width="540" height="380"></div>
+      </div>
+    </section>
+
+    <section class="logos" aria-label="Clients">
+      <div class="container logo-row">
+        <span>Trusted by</span><b>Harbor Legal</b><b>Northgate Clinic</b><b>Fieldstone CPA</b><b>Brightline Labs</b><b>Civic Bank</b>
+      </div>
+    </section>
+
+    <section id="planner">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Office move planner</p>
+          <h2>How long will our move take?</h2>
+          <p>Answer four questions to see the phases, the timeline and how many nights the move itself takes.</p>
+        </div>
+        <div class="planner">
+          <form class="planner-form" data-planner>
+            <label>People moving <output data-staff-out>40</output>
+              <input type="range" name="staff" min="5" max="300" step="5" value="40">
+            </label>
+            <label>Where to
+              <select name="distance">
+                <option value="building">Within the same building</option>
+                <option value="town" selected>Across town</option>
+                <option value="region">To another city</option>
+              </select>
+            </label>
+            <fieldset>
+              <legend>Also include</legend>
+              <label class="check"><input type="checkbox" name="it" checked><span>IT disconnect and reconnect</span></label>
+              <label class="check"><input type="checkbox" name="furniture" checked><span>Furniture take-down and install</span></label>
+              <label class="check"><input type="checkbox" name="afterHours" checked><span>After hours and weekends only</span></label>
+            </fieldset>
+          </form>
+          <div class="plan" aria-live="polite">
+            <div class="plan-head">
+              <div><span>Start planning</span><strong data-lead>—</strong></div>
+              <div><span>Move nights</span><strong data-nights>—</strong></div>
+              <div><span>Crew</span><strong data-crew>—</strong></div>
+            </div>
+            <ol class="phases" data-phases></ol>
+            <a class="button button-wide" href="contact.html" data-use-plan>Request a site survey</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How we work</p>
+          <h2>One project manager. One plan.</h2>
+        </div>
+        <div class="process-grid">
+          <article><span>1</span><h3>Site survey</h3><p>We walk both spaces, count workstations and note the loading docks and elevators.</p></article>
+          <article><span>2</span><h3>Floor plan and labels</h3><p>Every desk, crate and monitor gets a color-coded label that matches the new floor plan.</p></article>
+          <article><span>3</span><h3>Move night</h3><p>Crews pack, move and place after hours, with the building's insurance and rules covered.</p></article>
+          <article><span>4</span><h3>Day-one support</h3><p>A crew stays on site the first morning to fix anything that's not where it should be.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <h2>Planning a move in the next six months?</h2>
+        <a class="button button-light" href="contact.html">Request a free site survey</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="34" height="34"><span>Meridian <small>Relocation</small></span></a>
+        <p>Office, lab and clinic moves.<br>USDOT 0000000 · Fully insured</p>
+      </div>
+      <div><h3>Company</h3><p><a href="services.html">Services</a><br><a href="index.html#planner">Move planner</a><br><a href="contact.html">Contact</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Meridian Relocation</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

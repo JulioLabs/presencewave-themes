@@ -170,6 +170,18 @@ Themes for tutoring and learning centers: K–12 tutoring, early reading and mat
 | After Bell | Warm after-school program page with a week planner and the sibling discount | [tutoring-centers-after-bell.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/tutoring-centers-after-bell.zip) |
 | Study Hall | Calm, editorial page for independent tutors with a finder for open session times | [tutoring-centers-study-hall.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/tutoring-centers-study-hall.zip) |
 
+## Moving companies
+
+Themes for local, long-distance, office and moving-and-storage companies. [Browse the collection](moving-companies/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Box & Dolly | Friendly multi-page theme for local movers with a move cost estimator | [moving-companies-box-and-dolly.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/moving-companies-box-and-dolly.zip) |
+| Long Haul | Bold, dark landing page for long-distance moves with a price range and delivery window | [moving-companies-long-haul.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/moving-companies-long-haul.zip) |
+| Small Load | Minimal landing page for small moves with an item checklist | [moving-companies-small-load.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/moving-companies-small-load.zip) |
+| Office Shift | Structured multi-page theme for office movers with a move planner | [moving-companies-office-shift.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/moving-companies-office-shift.zip) |
+| Safe Keep | Warm landing page for moving and storage with a storage size finder | [moving-companies-safe-keep.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/moving-companies-safe-keep.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.

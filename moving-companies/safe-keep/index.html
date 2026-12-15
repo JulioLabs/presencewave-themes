@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hearthstone Moving &amp; Storage | Move it, store it, get it back</title>
+  <meta name="description" content="Safe Keep is a warm one-page theme for moving and storage companies, with a storage size finder that suggests a unit size and a monthly price.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Hearthstone<small>Moving &amp; Storage</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#finder">Size finder</a>
+        <a href="#units">Units</a>
+        <a href="#faq">FAQ</a>
+        <a class="button button-small" href="#reserve">Reserve a unit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Moving and storage, one call</p>
+          <h1>Between homes? We'll keep your things safe.</h1>
+          <p class="lead">We pack and pick up, store everything in a clean, climate-controlled building, and deliver it to your new place when you're ready.</p>
+          <div class="hero-actions">
+            <a class="button" href="#finder">Find my unit size</a>
+            <a class="button button-outline" href="#reserve">Reserve a unit</a>
+          </div>
+          <p class="hero-note">First month free on move-and-store bookings.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/units.svg" alt="" width="520" height="380"></div>
+      </div>
+    </section>
+
+    <section class="finder-band" id="finder">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Storage size finder</p>
+          <h2>How much space do I need?</h2>
+          <p>Tell us what you're storing, and we'll suggest a unit and the monthly price.</p>
+        </div>
+        <div class="finder">
+          <form class="finder-form" data-finder>
+            <label>What are you storing?
+              <select name="rooms">
+                <option value="0">A few boxes and small items</option>
+                <option value="1">A studio or a single room</option>
+                <option value="2" selected>A 1-bedroom home</option>
+                <option value="3">A 2-bedroom home</option>
+                <option value="4">A 3-bedroom home</option>
+                <option value="5">A 4-bedroom home or more</option>
+              </select>
+            </label>
+            <fieldset>
+              <legend>Anything extra?</legend>
+              <label class="check"><input type="checkbox" name="extra" value="1"><span>Garage or basement items</span></label>
+              <label class="check"><input type="checkbox" name="extra" value="1"><span>Patio furniture or a grill</span></label>
+              <label class="check"><input type="checkbox" name="extra" value="1"><span>Washer, dryer or fridge</span></label>
+            </fieldset>
+            <label class="check"><input type="checkbox" name="climate" checked><span>Climate-controlled (best for wood, electronics and photos)</span></label>
+            <label class="check"><input type="checkbox" name="pickup" checked><span>Pick up and deliver it for me</span></label>
+          </form>
+          <div class="unit-card" aria-live="polite">
+            <p class="unit-label">We suggest</p>
+            <p class="unit-size" data-unit>10 × 10</p>
+            <p class="unit-fits" data-fits>About a 1-bedroom home</p>
+            <div class="unit-visual" data-visual aria-hidden="true"></div>
+            <p class="unit-price"><strong data-price>$149</strong> / month</p>
+            <p class="unit-extra" data-extra></p>
+            <a class="button button-wide" href="#reserve" data-use-unit>Reserve this size</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="units">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Units and prices</p>
+          <h2>Month to month. No long contracts.</h2>
+        </div>
+        <div class="unit-grid" data-unit-grid></div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container feature-grid">
+        <article><h3>Climate-controlled</h3><p>Kept between 55 and 80°F all year, so wood doesn't warp and electronics stay dry.</p></article>
+        <article><h3>Gated and watched</h3><p>Coded gate, cameras on every aisle and a manager on site every day.</p></article>
+        <article><h3>Packed by movers</h3><p>The crew that packs your home wraps and stacks your unit, so things come back as they went in.</p></article>
+        <article><h3>Delivered when ready</h3><p>Book delivery with two days' notice, or visit your unit any day from 6 am to 10 pm.</p></article>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container faq-grid">
+        <h2>Good questions.</h2>
+        <div>
+          <details open><summary>Can I visit my unit?</summary><p>Any day from 6 am to 10 pm with your gate code. Ground-floor units have drive-up access.</p></details>
+          <details><summary>What can't be stored?</summary><p>Food, plants, flammables like paint thinner and gasoline, and anything alive. We'll send the full list.</p></details>
+          <details><summary>Is my stuff insured?</summary><p>Storage protection is available from $12 a month, or use your own home or renter's insurance.</p></details>
+          <details><summary>How do I end my rental?</summary><p>Give us ten days' notice and we'll deliver your things or you can clear the unit yourself.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="reserve" id="reserve">
+      <div class="container reserve-inner">
+        <div>
+          <p class="eyebrow">Reserve</p>
+          <h2>Hold a unit for free.</h2>
+          <p>No card needed to reserve. We'll call to confirm the size, the move-in date and a pickup time if you want one.</p>
+        </div>
+        <form class="reserve-form" data-contact-form>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="full">Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Unit size
+            <select name="unit" data-unit-select required><option value="">Choose</option></select>
+          </label>
+          <label>Move-in date<input name="date" type="date" required></label>
+          <label class="check full"><input type="checkbox" name="pickup" data-pickup-check><span>Pick up my things from home</span></label>
+          <button class="button button-wide full" type="submit">Reserve my unit</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="34" height="34"><span>Hearthstone<small>Moving &amp; Storage</small></span></a>
+      <p>412 Depot Street, Fairview · <a href="tel:+15550146650">(555) 014-6650</a> · USDOT 0000000</p>
+      <p>© <span data-year></span> · Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

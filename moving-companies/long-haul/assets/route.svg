@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" fill="none">
+  <rect width="560" height="380" rx="20" fill="#141e2e"/>
+  <g stroke="#22314a" stroke-width="1">
+    <path d="M0 76h560M0 152h560M0 228h560M0 304h560M112 0v380M224 0v380M336 0v380M448 0v380"/>
+  </g>
+  <path d="M60 120c40-30 120-40 170-20s110 10 160-10 100-20 120 10v150c-30 20-80 40-130 30s-90 30-150 20-100-40-150-30-30-120-20-150z" fill="#1b2a40"/>
+  <path d="M96 236C170 150 240 250 320 168S438 120 474 104" stroke="#ff7a1a" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <circle cx="96" cy="236" r="12" fill="#ff7a1a"/><circle cx="96" cy="236" r="24" stroke="#ff7a1a" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="474" cy="104" r="12" fill="#f4efe6"/><circle cx="474" cy="104" r="24" stroke="#f4efe6" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="262" y="196" width="76" height="40" rx="6" fill="#f4efe6"/><rect x="338" y="206" width="26" height="30" rx="5" fill="#ff7a1a"/>
+  <circle cx="282" cy="240" r="8" fill="#0d1420"/><circle cx="348" cy="240" r="8" fill="#0d1420"/>
+  <text x="96" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9fb0c8">PICKUP</text>
+  <text x="474" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9fb0c8">DELIVERY</text>
+</svg>

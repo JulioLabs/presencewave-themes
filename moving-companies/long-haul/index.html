@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northbound Van Lines | Long-distance moves, done right</title>
+  <meta name="description" content="Long Haul is a bold, dark one-page theme for long-distance and interstate movers, with a move planner that shows a price range and a delivery window.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Northbound <b>Van Lines</b></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#planner">Plan my move</a>
+        <a href="#pricing">How pricing works</a>
+        <a href="#reviews">Reviews</a>
+        <a class="button button-small" href="#quote">Free quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Interstate moves in all 48 lower states</p>
+          <h1>Across the country.<br><span>Not across your nerves.</span></h1>
+          <p class="lead">One crew packs and loads, one driver stays with your things, and you get a guaranteed delivery window before we leave your driveway.</p>
+          <div class="hero-actions">
+            <a class="button" href="#planner">Plan my move</a>
+            <a class="button button-ghost" href="tel:+15550147720">Call (555) 014-7720</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/route.svg" alt="" width="560" height="380"></div>
+      </div>
+      <div class="container stats">
+        <div><strong>18,000+</strong><span>long-distance moves</span></div>
+        <div><strong>1 driver</strong><span>from pickup to delivery</span></div>
+        <div><strong>0</strong><span>warehouse transfers on direct moves</span></div>
+        <div><strong>4.8★</strong><span>from 2,300 reviews</span></div>
+      </div>
+    </section>
+
+    <section class="planner-band" id="planner">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Long-distance planner</p>
+          <h2>Where, when and how much.</h2>
+          <p>Enter both ZIP codes, your home size and the date. You'll see the distance, a price range and how long delivery takes.</p>
+        </div>
+        <div class="planner">
+          <form class="planner-form" data-planner>
+            <label>Moving from (ZIP)<input name="from" inputmode="numeric" maxlength="5" value="43215" required></label>
+            <label>Moving to (ZIP)<input name="to" inputmode="numeric" maxlength="5" value="80202" required></label>
+            <label>Home size
+              <select name="size">
+                <option value="2000">Studio</option>
+                <option value="3500">1 bedroom</option>
+                <option value="6000" selected>2 bedrooms</option>
+                <option value="9000">3 bedrooms</option>
+                <option value="12000">4+ bedrooms</option>
+              </select>
+            </label>
+            <label>Move date<input name="date" type="date" data-date></label>
+            <label class="toggle full"><input type="checkbox" name="packing"><span>Add full packing (about 25% more)</span></label>
+          </form>
+          <div class="planner-result" aria-live="polite">
+            <p class="route" data-route>Columbus area → Denver area</p>
+            <div class="result-grid">
+              <div><span>Distance</span><strong data-miles>—</strong></div>
+              <div><span>Estimate</span><strong data-price>—</strong></div>
+              <div><span>Delivery window</span><strong data-window>—</strong></div>
+              <div><span>Est. weight</span><strong data-weight>—</strong></div>
+            </div>
+            <p class="season" data-season></p>
+            <p class="fine">A planning estimate by ZIP region, not a quote. Interstate moves are priced by weight and distance; we confirm yours after a free video survey.</p>
+            <a class="button button-wide" href="#quote" data-use-plan>Get my exact quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How pricing works</p>
+          <h2>Three things set the price.</h2>
+        </div>
+        <div class="factor-grid">
+          <article><span>01</span><h3>Weight</h3><p>Your shipment is weighed on a certified scale before and after loading. You pay for what you ship, not a guess.</p></article>
+          <article><span>02</span><h3>Distance</h3><p>Measured door to door. Direct moves go straight there, with no stops at a warehouse along the way.</p></article>
+          <article><span>03</span><h3>Season</h3><p>May through September is peak season. Move in fall or winter and the same move costs less, with more dates open.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <div class="container review-grid">
+        <blockquote><p>“Ohio to Colorado in four days. The same driver who loaded us carried the couch up to the new place.”</p><footer>The Okafor family · 3 bedrooms</footer></blockquote>
+        <blockquote><p>“They gave us a window and hit the first day of it. Nothing missing, nothing broken.”</p><footer>Priya S. · 2 bedrooms</footer></blockquote>
+      </div>
+    </section>
+
+    <section class="quote" id="quote">
+      <div class="container quote-inner">
+        <div>
+          <p class="eyebrow">Free quote</p>
+          <h2>Get a binding quote.</h2>
+          <p>Book a free 20-minute video survey. Walk us through your home on your phone, and you'll get a binding quote the same day.</p>
+          <p class="license">USDOT 0000000 · MC 000000 · Fully insured interstate carrier</p>
+        </div>
+        <form class="quote-form" data-contact-form>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="full">Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>From ZIP<input name="fromZip" inputmode="numeric" maxlength="5" required></label>
+          <label>To ZIP<input name="toZip" inputmode="numeric" maxlength="5" required></label>
+          <label class="full">Notes<textarea name="notes" rows="3" data-plan-notes placeholder="Home size, move date, anything heavy"></textarea></label>
+          <button class="button button-wide full" type="submit">Book my video survey</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="34" height="34"><span>Northbound <b>Van Lines</b></span></a>
+      <p>© <span data-year></span> Northbound Van Lines · USDOT 0000000</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 380" fill="none">
+  <rect width="540" height="380" rx="16" fill="#eef3fb"/>
+  <rect x="30" y="30" width="480" height="320" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M200 30v120M200 200v150M330 30v90M330 170v80h180" stroke="#cbd5e1" stroke-width="3"/>
+  <g fill="#bfdbfe"><rect x="56" y="60" width="50" height="30" rx="3"/><rect x="122" y="60" width="50" height="30" rx="3"/><rect x="56" y="112" width="50" height="30" rx="3"/><rect x="122" y="112" width="50" height="30" rx="3"/><rect x="56" y="230" width="50" height="30" rx="3"/><rect x="122" y="230" width="50" height="30" rx="3"/><rect x="56" y="282" width="50" height="30" rx="3"/><rect x="122" y="282" width="50" height="30" rx="3"/></g>
+  <rect x="226" y="60" width="80" height="50" rx="25" fill="#dbeafe" stroke="#93c5fd" stroke-width="2"/>
+  <g fill="#2563eb"><rect x="360" y="60" width="40" height="40" rx="4"/><rect x="420" y="60" width="40" height="40" rx="4"/></g>
+  <rect x="230" y="200" width="70" height="56" rx="4" fill="#f59e0b"/><path d="M230 220h70M265 200v20" stroke="#b45309" stroke-width="3"/>
+  <rect x="360" y="270" width="120" height="56" rx="4" fill="#1e293b"/>
+  <text x="420" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">MOVE NIGHT</text>
+  <path d="M290 300c20 0 40-10 60-10" stroke="#2563eb" stroke-width="3" stroke-dasharray="4 8" stroke-linecap="round"/>
+  <circle cx="265" cy="300" r="8" fill="#2563eb"/>
+</svg>

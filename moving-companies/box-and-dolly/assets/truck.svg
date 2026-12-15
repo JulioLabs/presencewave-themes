@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" fill="none">
+  <rect x="20" y="40" width="480" height="300" rx="36" fill="#fff4dc"/>
+  <circle cx="420" cy="92" r="34" fill="#ffc53d"/>
+  <path d="M40 300h440" stroke="#e7d5b4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M40 318h120M220 318h80M360 318h100" stroke="#e7d5b4" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <rect x="70" y="138" width="230" height="150" rx="10" fill="#14605a"/>
+  <rect x="88" y="156" width="194" height="40" rx="6" fill="#1b7a72"/>
+  <text x="185" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#ffc53d">MOVING</text>
+  <path d="M300 178h66c8 0 15 4 19 11l29 44c3 4 4 9 4 14v41H300z" fill="#1b7a72"/>
+  <path d="M318 194h46l26 40h-72z" fill="#cfe9e6"/>
+  <rect x="404" y="262" width="20" height="14" rx="3" fill="#ffc53d"/>
+  <circle cx="132" cy="292" r="26" fill="#1b2430"/><circle cx="132" cy="292" r="10" fill="#e7d5b4"/>
+  <circle cx="360" cy="292" r="26" fill="#1b2430"/><circle cx="360" cy="292" r="10" fill="#e7d5b4"/>
+  <rect x="96" y="216" width="58" height="50" rx="4" fill="#d9a066"/><path d="M96 232h58M125 216v16" stroke="#b9824a" stroke-width="3"/>
+  <rect x="160" y="228" width="46" height="38" rx="4" fill="#e8b47c"/><path d="M160 241h46M183 228v13" stroke="#b9824a" stroke-width="3"/>
+  <rect x="212" y="204" width="62" height="62" rx="4" fill="#d9a066"/><path d="M212 222h62M243 204v18" stroke="#b9824a" stroke-width="3"/>
+  <rect x="436" y="196" width="44" height="40" rx="4" fill="#d9a066"/><path d="M436 210h44M458 196v14" stroke="#b9824a" stroke-width="3"/>
+  <rect x="442" y="236" width="34" height="34" rx="4" fill="#e8b47c"/>
+  <path d="M484 196v80h-12" stroke="#14605a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="470" cy="282" r="7" fill="#14605a"/>
+</svg>
