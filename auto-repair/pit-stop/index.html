@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fast Lane Lube &amp; Tire | Oil changes in 15 minutes, no appointment</title>
+  <meta name="description" content="Pit Stop is a bright theme for quick lube and tire shops, with a next-service calculator and a live wait time.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Fast Lane<small>Lube &amp; Tire</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#menu">Prices</a>
+        <a href="#next">Next service</a>
+        <a href="#tires">Tires</a>
+        <a href="#deals">Deals</a>
+        <a class="button button-small" href="#reserve">Save my spot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag">No appointment needed</p>
+          <h1>Oil changed in 15 minutes. <span>Stay in your car.</span></h1>
+          <p class="lead">Drive in, stay seated, drive out. Oil, filters, wipers, batteries and tires, with prices on the board and no pressure to buy more.</p>
+          <div class="hero-actions">
+            <a class="button" href="#reserve">Save my spot</a>
+            <a class="button button-light" href="#next">When's my next oil change?</a>
+          </div>
+        </div>
+        <aside class="wait-card" aria-live="polite">
+          <p class="wait-label">Wait right now</p>
+          <p class="wait-time" data-wait>~10 min</p>
+          <p class="wait-status" data-open>Open until 7 pm</p>
+          <ul class="wait-hours">
+            <li><span>Mon–Fri</span><span>7–7</span></li>
+            <li><span>Saturday</span><span>8–6</span></li>
+            <li><span>Sunday</span><span>10–4</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <div class="checker" aria-hidden="true"></div>
+
+    <section id="menu">
+      <div class="container">
+        <div class="section-head">
+          <h2>The price board.</h2>
+          <p>What you see is what you pay, plus tax. No shop fees.</p>
+        </div>
+        <div class="menu-board">
+          <div class="menu-col">
+            <h3>Oil changes</h3>
+            <p class="menu-row"><span>Conventional</span><span class="dots"></span><strong>$39.99</strong></p>
+            <p class="menu-row"><span>Synthetic blend</span><span class="dots"></span><strong>$54.99</strong></p>
+            <p class="menu-row"><span>Full synthetic</span><span class="dots"></span><strong>$79.99</strong></p>
+            <p class="menu-row"><span>High mileage add-on</span><span class="dots"></span><strong>+$8</strong></p>
+            <p class="menu-foot">Up to 5 quarts, new filter, 18-point check.</p>
+          </div>
+          <div class="menu-col">
+            <h3>Quick fixes</h3>
+            <p class="menu-row"><span>Wiper blades (pair)</span><span class="dots"></span><strong>$29.99</strong></p>
+            <p class="menu-row"><span>Engine air filter</span><span class="dots"></span><strong>$24.99</strong></p>
+            <p class="menu-row"><span>Cabin air filter</span><span class="dots"></span><strong>$34.99</strong></p>
+            <p class="menu-row"><span>Battery test</span><span class="dots"></span><strong>Free</strong></p>
+            <p class="menu-foot">Fitted while your oil drains.</p>
+          </div>
+          <div class="menu-col">
+            <h3>Tires</h3>
+            <p class="menu-row"><span>Rotation</span><span class="dots"></span><strong>$19.99</strong></p>
+            <p class="menu-row"><span>Flat repair</span><span class="dots"></span><strong>$24.99</strong></p>
+            <p class="menu-row"><span>Mount and balance (4)</span><span class="dots"></span><strong>$89.99</strong></p>
+            <p class="menu-row"><span>Pressure check</span><span class="dots"></span><strong>Free</strong></p>
+            <p class="menu-foot">Tires in stock for most cars.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="next-band" id="next">
+      <div class="container next-grid">
+        <div>
+          <h2>When's my next oil change?</h2>
+          <p>Enter today's mileage and what's on your last sticker. We'll work out the next change by miles and by date, whichever comes first.</p>
+          <form class="next-form" data-next>
+            <label>Mileage today<input name="now" inputmode="numeric" value="48200" required></label>
+            <label>Mileage at last change<input name="last" inputmode="numeric" value="44100" required></label>
+            <label>Date of last change<input name="date" type="date" required data-last-date></label>
+            <label>Oil type
+              <select name="oil" data-oils></select>
+            </label>
+          </form>
+        </div>
+        <aside class="next-card" aria-live="polite">
+          <p class="next-status" data-status>Coming up</p>
+          <div class="next-facts">
+            <p><strong data-due-miles>51,600</strong>miles</p>
+            <p><strong data-due-date>Mar 3</strong>or by this date</p>
+          </div>
+          <div class="meter" aria-hidden="true"><span data-meter></span></div>
+          <p class="next-note" data-left>3,400 miles left</p>
+          <a class="button button-wide" href="#reserve">Save my spot</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="tires" class="tires">
+      <div class="container tire-grid">
+        <div class="tire-art" aria-hidden="true"><img src="assets/tire.svg" alt="" width="360" height="360"></div>
+        <div>
+          <h2>Tires without the runaround.</h2>
+          <p>Tell us your size (it's on the tire's sidewall, like 225/65R17) and we'll have three options ready: budget, best value and premium, installed the same day.</p>
+          <ul class="check-list">
+            <li>Free rotation for the life of tires bought here</li>
+            <li>Road hazard cover on every new set</li>
+            <li>Seasonal swaps and storage</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="deals" id="deals">
+      <div class="container">
+        <div class="section-head"><h2>This month's deals.</h2></div>
+        <div class="coupon-grid">
+          <article class="coupon"><p class="coupon-off">$10 off</p><p>Any full synthetic oil change.</p><p class="coupon-code">Show this page · Ends this month</p></article>
+          <article class="coupon"><p class="coupon-off">Free</p><p>Wiper blades with any oil change over $50.</p><p class="coupon-code">Show this page · Ends this month</p></article>
+          <article class="coupon"><p class="coupon-off">$40 off</p><p>A set of four tires, installed.</p><p class="coupon-code">Show this page · Ends this month</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reserve" id="reserve">
+      <div class="container reserve-grid">
+        <div>
+          <h2>Save your spot in line.</h2>
+          <p>Walk-ins are always welcome. Send this and we'll hold the next bay for you for 15 minutes from the time you choose.</p>
+          <p class="address">2290 Route 9, Springfield · <a href="tel:+15550192255">(555) 019-2255</a></p>
+        </div>
+        <form class="reserve-form" data-contact-form>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label>Vehicle<input name="vehicle" placeholder="2017 Jeep Cherokee" required></label>
+          <label>Arriving at<input name="time" type="time" required></label>
+          <label class="full">Service
+            <select name="service">
+              <option>Oil change</option><option>Tire rotation</option><option>Flat repair</option><option>New tires</option><option>Something else</option>
+            </select>
+          </label>
+          <button class="button button-wide full" type="submit">Save my spot</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Fast Lane<small>Lube &amp; Tire</small></span></a>
+        <p>Quick oil changes and tires, no appointment needed.<br>2290 Route 9, Springfield</p>
+      </div>
+      <div><h3>Service</h3><p><a href="#menu">Price board</a><br><a href="#next">Next oil change</a><br><a href="#tires">Tires</a></p></div>
+      <div><h3>Visit</h3><p><a href="tel:+15550192255">(555) 019-2255</a><br><a href="#deals">Deals</a><br><a href="#reserve">Save my spot</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Fast Lane Lube &amp; Tire</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

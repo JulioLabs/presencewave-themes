@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 380" fill="none">
+  <defs>
+    <linearGradient id="body" x1="60" y1="140" x2="500" y2="260"><stop stop-color="#2a3a52"/><stop offset="0.55" stop-color="#1b2236"/><stop offset="1" stop-color="#2c2448"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5ce1e6"/><stop offset="1" stop-color="#b79cff"/></linearGradient>
+    <linearGradient id="glass" x1="200" y1="110" x2="380" y2="190"><stop stop-color="#5ce1e6" stop-opacity="0.55"/><stop offset="1" stop-color="#b79cff" stop-opacity="0.35"/></linearGradient>
+  </defs>
+  <ellipse cx="280" cy="300" rx="250" ry="26" fill="#5ce1e6" opacity="0.08"/>
+  <!-- studio light bars -->
+  <rect x="120" y="30" width="320" height="8" rx="4" fill="url(#glow)" opacity="0.8"/>
+  <rect x="170" y="52" width="220" height="5" rx="2.5" fill="url(#glow)" opacity="0.45"/>
+  <!-- car body -->
+  <path d="M52 246c0-20 12-34 32-38l70-14 58-52c12-11 28-17 44-17h96c20 0 38 8 52 22l40 42 42 8c18 3 30 18 30 36v20c0 8-6 14-14 14H66c-8 0-14-6-14-14z" fill="url(#body)"/>
+  <path d="M222 154c9-8 20-12 32-12h40v50H170zM310 142h34c14 0 27 6 36 16l30 34H310z" fill="url(#glass)"/>
+  <!-- reflections -->
+  <path d="M90 222c70-10 160-14 270-10 60 2 100 8 120 14" stroke="url(#glow)" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+  <path d="M120 238c90-6 190-6 300 2" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+  <path d="M236 132l-26 70M262 132l-26 70" stroke="#ffffff" stroke-width="2" opacity="0.18"/>
+  <rect x="470" y="226" width="26" height="8" rx="4" fill="#b79cff"/>
+  <rect x="66" y="226" width="22" height="8" rx="4" fill="#5ce1e6"/>
+  <!-- wheels -->
+  <circle cx="150" cy="282" r="38" fill="#0b0d12"/><circle cx="150" cy="282" r="22" fill="#262c3a"/><circle cx="150" cy="282" r="22" stroke="url(#glow)" stroke-width="2"/>
+  <circle cx="418" cy="282" r="38" fill="#0b0d12"/><circle cx="418" cy="282" r="22" fill="#262c3a"/><circle cx="418" cy="282" r="22" stroke="url(#glow)" stroke-width="2"/>
+  <!-- sparkles -->
+  <path d="M470 110l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#5ce1e6"/>
+  <path d="M96 130l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#b79cff"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 400" fill="none">
+  <rect x="20" y="30" width="500" height="340" rx="40" fill="#d8ecff"/>
+  <circle cx="440" cy="92" r="36" fill="#ffd166"/>
+  <path d="M60 312h420" stroke="#b7d4ef" stroke-width="5" stroke-linecap="round"/>
+  <!-- van -->
+  <path d="M86 150c0-14 11-26 26-26h196c10 0 19 5 24 13l40 62 52 14c14 4 24 17 24 31v46H86z" fill="#ffffff"/>
+  <path d="M86 236h346" stroke="#12a594" stroke-width="22"/>
+  <path d="M330 146l34 54h-66v-54z" fill="#bfe3f7"/>
+  <rect x="110" y="148" width="74" height="52" rx="10" fill="#bfe3f7"/>
+  <rect x="198" y="148" width="74" height="52" rx="10" fill="#bfe3f7"/>
+  <rect x="438" y="252" width="18" height="12" rx="4" fill="#ffd166"/>
+  <circle cx="160" cy="292" r="32" fill="#213040"/><circle cx="160" cy="292" r="12" fill="#e1f7f3"/>
+  <circle cx="378" cy="292" r="32" fill="#213040"/><circle cx="378" cy="292" r="12" fill="#e1f7f3"/>
+  <!-- bubbles -->
+  <circle cx="150" cy="96" r="16" stroke="#12a594" stroke-width="5"/>
+  <circle cx="190" cy="70" r="10" stroke="#12a594" stroke-width="4"/>
+  <circle cx="118" cy="66" r="7" fill="#12a594"/>
+  <circle cx="226" cy="98" r="6" stroke="#ff8a65" stroke-width="3"/>
+  <!-- hose -->
+  <path d="M432 236c30 0 40 20 40 40s-10 36 10 36h18" stroke="#ff8a65" stroke-width="8" stroke-linecap="round"/>
+</svg>

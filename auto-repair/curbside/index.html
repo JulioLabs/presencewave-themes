@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sudsy Mobile Detailing | We come to you</title>
+  <meta name="description" content="Curbside is a friendly theme for mobile car detailers, with a ZIP code service-area check that shows the travel fee and open days.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Sudsy</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#how">How it works</a>
+        <a href="#packages">Packages</a>
+        <a href="#area">Service area</a>
+        <a class="button button-small" href="#book">Book a visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="pill">Mobile detailing · Driveways and office lots</p>
+          <h1>A spotless car, <span>right where you parked it.</span></h1>
+          <p class="lead">We bring the water, the power and the know-how to your home or work. You carry on with your day; we text you when it's done.</p>
+          <form class="hero-check" data-zip-form>
+            <label for="hero-zip">Do we come to you?</label>
+            <div class="zip-row">
+              <input id="hero-zip" name="zip" inputmode="numeric" maxlength="5" placeholder="Your ZIP code" autocomplete="postal-code" required>
+              <button class="button" type="submit">Check my ZIP</button>
+            </div>
+          </form>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/van.svg" alt="" width="540" height="400"></div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container">
+        <div class="section-head center">
+          <h2>Three steps. Zero trips.</h2>
+        </div>
+        <div class="steps">
+          <article><span class="step-num">1</span><h3>Pick a day</h3><p>Check your ZIP, choose a package and an open day that week.</p></article>
+          <article><span class="step-num">2</span><h3>We roll up</h3><p>Our van has its own water tank and power. All we need is a parking space.</p></article>
+          <article><span class="step-num">3</span><h3>You get a text</h3><p>Photos of the finished car and a link to pay. Keys go back where you left them.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="packages-band" id="packages">
+      <div class="container">
+        <div class="section-head center">
+          <h2>Simple packages.</h2>
+          <p>Prices for a car or small SUV. Large SUVs and trucks add $20.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package"><h3>Quick Shine</h3><p class="price">$69</p><ul><li>Hand wash and dry</li><li>Wheels and tires</li><li>Windows inside and out</li><li>Quick vacuum</li></ul><p class="time">About 1 hour</p></article>
+          <article class="package popular"><p class="ribbon">Favorite</p><h3>Inside &amp; Out</h3><p class="price">$179</p><ul><li>Everything in Quick Shine</li><li>Deep vacuum and seat shampoo</li><li>Dash, doors and vents</li><li>Spray wax</li></ul><p class="time">About 3 hours</p></article>
+          <article class="package"><h3>Fresh Start</h3><p class="price">$279</p><ul><li>Everything in Inside &amp; Out</li><li>Clay bar and hand wax</li><li>Pet hair and stain removal</li><li>Odor treatment</li></ul><p class="time">About 5 hours</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="area">
+      <div class="container area-grid">
+        <div>
+          <h2>Where we go.</h2>
+          <p>Free visits in town, a small travel fee further out. Enter your ZIP to see the fee and the days we're near you this week.</p>
+          <form class="area-form" data-zip-form>
+            <label for="area-zip">ZIP code</label>
+            <div class="zip-row">
+              <input id="area-zip" name="zip" inputmode="numeric" maxlength="5" placeholder="e.g. 62704" autocomplete="postal-code" required>
+              <button class="button" type="submit">Check</button>
+            </div>
+          </form>
+        </div>
+        <aside class="area-card" aria-live="polite" data-area-result>
+          <p class="area-title">Enter your ZIP</p>
+          <p class="area-text">We'll show the travel fee and this week's open days.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="needs">
+      <div class="container needs-grid">
+        <h2>What we need from you.</h2>
+        <ul>
+          <li><strong>A parking spot</strong> with room to open the doors.</li>
+          <li><strong>The keys</strong> or an unlocked car for interiors.</li>
+          <li><strong>Permission</strong> if it's a shared or office lot.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="container review-grid">
+        <blockquote><p>“They detailed my car in the office lot while I was in meetings. Felt like magic.”</p><footer>— Nina R.</footer></blockquote>
+        <blockquote><p>“Fresh Start got out a year of dog hair. The car smells like nothing, which is perfect.”</p><footer>— Marcus D.</footer></blockquote>
+      </div>
+    </section>
+
+    <section class="book" id="book">
+      <div class="container book-grid">
+        <div>
+          <h2>Book a visit.</h2>
+          <p>Tell us where the car will be and pick a package. We confirm your time window by text.</p>
+        </div>
+        <form class="book-form" data-contact-form>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="full">Address where the car will be<input name="address" autocomplete="street-address" required></label>
+          <label>ZIP<input name="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" required data-book-zip></label>
+          <label>Day<input name="day" required data-book-day placeholder="Check your ZIP first"></label>
+          <label class="full">Package
+            <select name="package">
+              <option>Quick Shine</option><option selected>Inside &amp; Out</option><option>Fresh Start</option>
+            </select>
+          </label>
+          <button class="button button-wide full" type="submit">Book my visit</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Sudsy</span></a>
+        <p>Mobile car detailing for homes and offices around Springfield.</p>
+      </div>
+      <div><h3>Detailing</h3><p><a href="#packages">Packages</a><br><a href="#area">Service area</a><br><a href="#book">Book a visit</a></p></div>
+      <div><h3>Say hi</h3><p><a href="tel:+15550173310">(555) 017-3310</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Sudsy Mobile Detailing</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

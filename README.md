@@ -182,6 +182,18 @@ Themes for local, long-distance, office and moving-and-storage companies. [Brows
 | Office Shift | Structured multi-page theme for office movers with a move planner | [moving-companies-office-shift.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/moving-companies-office-shift.zip) |
 | Safe Keep | Warm landing page for moving and storage with a storage size finder | [moving-companies-safe-keep.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/moving-companies-safe-keep.zip) |
 
+## Auto repair and detailing
+
+Themes for independent repair shops, detailing studios, quick lube and tire shops, mobile detailers, and collision and body shops. [Browse the collection](auto-repair/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Torque | Bold, industrial multi-page theme for repair shops with a repair estimator | [auto-repair-torque.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/auto-repair-torque.zip) |
+| Gloss Lab | Sleek, dark landing page for detailing studios with a detail package builder | [auto-repair-gloss-lab.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/auto-repair-gloss-lab.zip) |
+| Pit Stop | Bright landing page for quick lube and tire shops with a next oil change calculator | [auto-repair-pit-stop.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/auto-repair-pit-stop.zip) |
+| Curbside | Friendly landing page for mobile detailers with a ZIP code service-area check | [auto-repair-curbside.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/auto-repair-curbside.zip) |
+| Panel & Paint | Calm multi-page theme for collision and body shops with a claim guide | [auto-repair-panel-and-paint.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/auto-repair-panel-and-paint.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.

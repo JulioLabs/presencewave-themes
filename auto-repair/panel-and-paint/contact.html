@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact and free estimates | Harbor Collision</title>
+  <meta name="description" content="Request a free collision repair estimate with photos, see our hours and find the shop.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Harbor Collision<small>Body &amp; paint</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#guide">After an accident</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="tel:+15550168840">(555) 016-8840</a>
+        <a class="button button-small" href="contact.html#estimate">Free estimate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>Free estimates, in person or by photo.</h1>
+        <p class="lead">Drive in during opening hours, or send a few photos and we'll reply within a few hours with a first estimate.</p>
+      </div>
+    </section>
+
+    <section id="estimate">
+      <div class="container contact-grid">
+        <div>
+          <h2>Visit the shop.</h2>
+          <p>740 Dockside Avenue, Springfield<br><a href="tel:+15550168840">(555) 016-8840</a></p>
+          <ul class="hours-list">
+            <li><span>Monday–Friday</span><strong>7:30–5:30</strong></li>
+            <li><span>Saturday</span><strong>9:00–1:00</strong></li>
+            <li><span>Sunday</span><strong>Closed</strong></li>
+          </ul>
+          <p>Towing after hours? Use our key drop by the office door.</p>
+          <div class="map-card" aria-hidden="true"><span>740 Dockside Ave</span></div>
+        </div>
+        <form class="contact-form" data-contact-form>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="full">Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Vehicle<input name="vehicle" placeholder="2019 Mazda CX-5" required></label>
+          <label>Insurer (if any)<input name="insurer" placeholder="Or self-pay"></label>
+          <label class="full">What happened?<textarea name="notes" rows="3" placeholder="Rear bumper and trunk, hit while parked…" data-guide-notes></textarea></label>
+          <label class="full">Photos of the damage<input name="photos" type="file" accept="image/*" multiple></label>
+          <button class="button button-navy button-wide full" type="submit">Send for an estimate</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="38" height="38"><span>Harbor Collision<small>Body &amp; paint</small></span></a>
+        <p>Collision repair, paint and glass for all makes.<br>740 Dockside Avenue, Springfield · Licence 0000000</p>
+      </div>
+      <div><h3>Repairs</h3><p><a href="index.html#guide">After an accident</a><br><a href="services.html">Services</a><br><a href="services.html#insurance">Insurance</a></p></div>
+      <div><h3>Shop</h3><p><a href="contact.html#estimate">Free estimate</a><br><a href="contact.html">Hours and directions</a><br><a href="services.html#faq">FAQ</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Harbor Collision</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

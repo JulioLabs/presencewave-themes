@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mirrorline Detail Studio | Detailing, paint correction and ceramic coating</title>
+  <meta name="description" content="Gloss Lab is a sleek dark theme for car detailing studios, with a detail package builder that shows the price and time.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Mirrorline</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#packages">Packages</a>
+        <a href="#builder">Build a detail</a>
+        <a href="#care">Care plans</a>
+        <a href="#reviews">Reviews</a>
+        <a class="button button-small" href="#book">Book a detail</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Detail studio · By appointment</p>
+          <h1>Showroom finish. <span class="shine">Every time.</span></h1>
+          <p class="lead">Hand washes, interior resets, paint correction and ceramic coatings, done indoors under studio lights by detailers who take their time.</p>
+          <div class="hero-actions">
+            <a class="button" href="#builder">Build my detail</a>
+            <a class="button button-ghost" href="#packages">See packages</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/gloss-car.svg" alt="" width="560" height="380"></div>
+      </div>
+      <div class="container proof-row">
+        <p><strong>1,900+</strong> cars detailed</p>
+        <p><strong>5.0</strong> average rating</p>
+        <p><strong>Indoor</strong> heated studio</p>
+        <p><strong>Pickup</strong> within 10 miles</p>
+      </div>
+    </section>
+
+    <section id="packages">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Packages</p>
+          <h2>Pick a starting point.</h2>
+        </div>
+        <div class="package-grid">
+          <article class="package"><h3>Wash &amp; Seal</h3><p>Foam pre-wash, hand wash, wheels and tires, glass, and a spray sealant that lasts about three months.</p><p class="package-price">from $89 <span>· 1.5 hrs</span></p></article>
+          <article class="package"><h3>Interior Reset</h3><p>Vacuum, steam on seats and carpets, leather clean and condition, vents, door jambs and a fresh smell that isn't perfume.</p><p class="package-price">from $179 <span>· 3 hrs</span></p></article>
+          <article class="package featured"><p class="badge">Most booked</p><h3>Full Detail</h3><p>Interior Reset plus a clay bar, a one-step polish and a 6-month sealant. Looks new inside and out.</p><p class="package-price">from $329 <span>· 6 hrs</span></p></article>
+          <article class="package"><h3>Correction &amp; Coat</h3><p>Two-stage paint correction to take out swirls, then a 3-year ceramic coating. Two days in the studio.</p><p class="package-price">from $1,190 <span>· 2 days</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="builder-band" id="builder">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Detail builder</p>
+          <h2>Build your detail.</h2>
+          <p>Choose the size, the package and any extras. The price and the time update as you go.</p>
+        </div>
+        <div class="builder">
+          <form class="builder-form" data-builder>
+            <fieldset><legend>Vehicle size</legend><div class="options" data-sizes></div></fieldset>
+            <fieldset><legend>Package</legend><div class="options options-wide" data-packages></div></fieldset>
+            <fieldset><legend>Extras</legend><div class="extras" data-extras></div></fieldset>
+          </form>
+          <aside class="summary" aria-live="polite">
+            <p class="summary-label">Your detail</p>
+            <p class="summary-price" data-price>$0</p>
+            <p class="summary-time" data-time>0 hours</p>
+            <ul class="summary-list" data-lines></ul>
+            <p class="summary-note">Prices are for a car in normal condition. Heavy pet hair, sand or stains can add time; we'll tell you before we start.</p>
+            <a class="button button-wide" href="#book" data-use-build>Book this detail</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="care">
+      <div class="container care-grid">
+        <div>
+          <p class="eyebrow">Care plans</p>
+          <h2>Keep it looking like day one.</h2>
+          <p>After a full detail or a coating, a monthly maintenance wash keeps the finish clean without undoing the work. Cancel any time.</p>
+        </div>
+        <div class="plans">
+          <article><h3>Monthly</h3><p class="plan-price">$69<span>/month</span></p><p>One maintenance wash, interior wipe-down and a sealant top-up.</p></article>
+          <article><h3>Twice monthly</h3><p class="plan-price">$119<span>/month</span></p><p>Two maintenance washes, a quick interior each visit and priority booking.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Reviews</p>
+          <h2>Clients, not customers.</h2>
+        </div>
+        <div class="review-grid">
+          <blockquote><p>“Swirls I'd had for five years, gone. The coating makes washing it almost fun.”</p><footer>Andre K. · Correction &amp; Coat</footer></blockquote>
+          <blockquote><p>“Two kids, one dog and a lot of goldfish crackers. They got it back to new.”</p><footer>Lauren B. · Interior Reset</footer></blockquote>
+          <blockquote><p>“Booked online, they picked it up from my office and brought it back spotless by five.”</p><footer>Chris T. · Full Detail</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="book" id="book">
+      <div class="container book-grid">
+        <div>
+          <p class="eyebrow">Book a detail</p>
+          <h2>Reserve a studio day.</h2>
+          <p>Send your car and the detail you'd like. We confirm by text with a drop-off time, or arrange pickup within 10 miles.</p>
+        </div>
+        <form class="book-form" data-contact-form>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="full">Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Vehicle<input name="vehicle" placeholder="2021 Tesla Model Y" required></label>
+          <label>Preferred date<input name="date" type="date" required></label>
+          <label class="full">Your detail<textarea name="notes" rows="3" placeholder="Full Detail, pet hair…" data-build-notes></textarea></label>
+          <button class="button button-wide full" type="submit">Request my booking</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="36" height="36"><span>Mirrorline</span></a>
+        <p>Detailing, paint correction and ceramic coatings.<br>88 Harbor Lane, Unit 4, Springfield · Tue–Sat by appointment</p>
+      </div>
+      <div><h3>Studio</h3><p><a href="#packages">Packages</a><br><a href="#builder">Detail builder</a><br><a href="#care">Care plans</a></p></div>
+      <div><h3>Contact</h3><p><a href="tel:+15550186640">(555) 018-6640</a><br><a href="mailto:studio@example.com">studio@example.com</a><br><a href="#book">Book a detail</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Mirrorline Detail Studio</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

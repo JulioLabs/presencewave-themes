@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benchmark Auto Repair | Honest repairs, straight answers</title>
+  <meta name="description" content="Torque is a bold multi-page theme for independent auto repair shops, with a repair estimator and a service appointment form.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <div class="top-bar">
+    <div class="container">
+      <p>Open <strong>Mon–Fri 7:30–6</strong> · Sat 8–2</p>
+      <p>412 Foundry Street, Springfield</p>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Benchmark<small>Auto Repair</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="services.html">Services</a>
+        <a href="index.html#estimate">Estimate</a>
+        <a href="about.html">About</a>
+        <a href="tel:+15550147720">(555) 014-7720</a>
+        <a class="button button-small" href="index.html#book">Book service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Independent shop since 2009</p>
+          <h1>Honest repairs. <span>Straight answers.</span></h1>
+          <p class="lead">Maintenance, brakes, diagnostics and tires for most makes and models. We call before we fix anything, show you the old parts and stand behind the work.</p>
+          <div class="hero-actions">
+            <a class="button" href="#estimate">Estimate my repair</a>
+            <a class="button button-outline" href="#book">Book a service</a>
+          </div>
+          <ul class="hero-proof">
+            <li>ASE-certified technicians</li>
+            <li>24-month / 24,000-mile warranty</li>
+            <li>Free courtesy inspection</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/lift.svg" alt="" width="540" height="420">
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="At a glance">
+      <div class="container stat-grid">
+        <div><strong>4.9 ★</strong><span>from 820+ reviews</span></div>
+        <div><strong>Same day</strong><span>for most oil and brake jobs</span></div>
+        <div><strong>8 bays</strong><span>and a free shuttle</span></div>
+        <div><strong>24 / 24</strong><span>months / miles warranty</span></div>
+      </div>
+    </section>
+
+    <section id="estimate">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Repair estimator</p>
+          <h2>What will it cost?</h2>
+          <p>Pick your vehicle and what it needs. You'll see a price range, how long it takes and when to drop it off.</p>
+        </div>
+        <div class="estimator">
+          <form class="estimator-form" data-estimator>
+            <fieldset>
+              <legend>Your vehicle</legend>
+              <div class="chips" data-vehicles></div>
+            </fieldset>
+            <fieldset>
+              <legend>What does it need?</legend>
+              <div class="service-picks" data-services></div>
+            </fieldset>
+          </form>
+          <aside class="estimate-card" aria-live="polite">
+            <p class="estimate-label">Your estimate</p>
+            <p class="estimate-price" data-price>$0</p>
+            <ul class="estimate-facts">
+              <li><strong data-time>1 hour</strong>in the shop</li>
+              <li><strong data-dropoff>Wait</strong>drop-off</li>
+            </ul>
+            <p class="estimate-note">An estimate, not a quote: parts and labor for a typical car of that type. We confirm the price after a look at your vehicle, and we call before any extra work.</p>
+            <a class="button button-wide" href="#book" data-use-estimate>Book with this estimate</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-band">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <p class="eyebrow">Services</p>
+            <h2>Everything your car needs.</h2>
+          </div>
+          <a class="text-link" href="services.html">All services and prices →</a>
+        </div>
+        <div class="service-grid">
+          <article class="service-card"><span class="icon">01</span><h3>Maintenance</h3><p>Oil changes, filters, fluids and factory-scheduled service that keeps your warranty intact.</p><p class="service-price">Oil change from $59</p></article>
+          <article class="service-card"><span class="icon">02</span><h3>Brakes</h3><p>Pads, rotors and fluid, with a free brake check and the measurements written down for you.</p><p class="service-price">Pads from $189 per axle</p></article>
+          <article class="service-card"><span class="icon">03</span><h3>Diagnostics</h3><p>Check engine lights, noises and warning lamps, traced to the cause before we replace anything.</p><p class="service-price">Diagnosis $129</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Reviews</p>
+          <h2>Drivers who stopped worrying.</h2>
+        </div>
+        <div class="review-grid">
+          <blockquote><p>“They told me my brakes had another 10,000 miles in them. Who does that? I'm a customer for life.”</p><footer>Maria G., 2016 Honda Civic</footer></blockquote>
+          <blockquote><p>“The estimate on the site was within $20 of the bill, and they texted photos of the worn parts.”</p><footer>Devon L., 2019 Ford F-150</footer></blockquote>
+          <blockquote><p>“Dropped it off at 7:30, picked it up after work. Clear invoice, no upsell.”</p><footer>Priya S., 2020 Toyota RAV4</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="book">
+      <div class="container booking-inner">
+        <div>
+          <p class="eyebrow">Book a service</p>
+          <h2>Pick a day. We'll do the rest.</h2>
+          <p>Send your car and what it needs. We confirm the time by text, usually within the hour during opening times.</p>
+          <ul class="check-list">
+            <li>Free shuttle within 5 miles</li>
+            <li>Loaner cars for longer repairs</li>
+            <li>Text updates with photos</li>
+          </ul>
+        </div>
+        <form class="booking-form" data-contact-form>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="full">Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Year, make, model<input name="vehicle" placeholder="2018 Subaru Outback" required></label>
+          <label>Mileage<input name="mileage" inputmode="numeric" placeholder="64,000"></label>
+          <label>Preferred day<input name="date" type="date" required></label>
+          <label>Drop-off
+            <select name="dropoff">
+              <option>Drop off in the morning</option>
+              <option>Wait while it's done</option>
+              <option>Night drop box</option>
+            </select>
+          </label>
+          <label class="full">What does it need?<textarea name="notes" rows="3" placeholder="Oil change, a squeak when braking…" data-estimate-notes></textarea></label>
+          <button class="button button-dark button-wide full" type="submit">Request my appointment</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="38" height="38"><span>Benchmark<small>Auto Repair</small></span></a>
+        <p>Independent repair for most makes and models.<br>412 Foundry Street, Springfield · Licence 0000000</p>
+      </div>
+      <div><h3>Service</h3><p><a href="services.html">Services and prices</a><br><a href="index.html#estimate">Repair estimator</a><br><a href="index.html#book">Book a service</a></p></div>
+      <div><h3>Shop</h3><p><a href="about.html">About</a><br><a href="about.html#faq">FAQ</a><br><a href="about.html#contact">Contact and hours</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Benchmark Auto Repair</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
