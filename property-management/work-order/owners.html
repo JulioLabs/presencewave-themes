@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For owners | Fourplex &amp; Co.</title>
+  <meta name="description" content="Maintenance-led management for buildings of 2 to 40 units.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="emergency"><div class="container"><p><strong>No heat, flooding or a door that won't lock?</strong> Call, day or night.</p><a href="tel:+15550158800">(555) 015-8800</a></div></div>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Fourplex &amp; Co.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#fix">Report a repair</a>
+        <a href="residents.html">Resident guide</a>
+        <a href="owners.html" aria-current="page">Owners</a>
+        <a class="button button-small" href="index.html#request">Open a ticket</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero"><div class="container"><h1>Buildings last longer when someone checks.</h1><p>Management for owners of 2 to 40 units, built around maintenance.</p></div></section>
+    <section>
+      <div class="container">
+        <h2>The building calendar.</h2>
+        <p class="sub">Every building gets one. You get the notes and photos after each visit.</p>
+        <div class="calendar">
+          <div><b>Spring</b><p>Roof, gutters, air conditioning, outdoor lights</p></div>
+          <div><b>Summer</b><p>Paint, steps and railings, windows, pest check</p></div>
+          <div><b>Fall</b><p>Heating service, weather strips, smoke and CO alarms</p></div>
+          <div><b>Winter</b><p>Pipes, salt and snow, hallways, next year's budget</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="doors">
+      <div class="container price-grid">
+        <div><h2>What it costs.</h2><p>One fee per occupied unit, and repairs at cost with the invoice attached.</p></div>
+        <ul><li><span>Monthly, per occupied unit</span><b>$95</b></li><li><span>New lease, per unit</span><b>$350</b></li><li><span>Seasonal checks</span><b>Included</b></li><li><span>Markup on repairs</span><b>None</b></li></ul>
+      </div>
+    </section>
+    <section class="request" id="walkthrough">
+      <div class="container request-grid">
+        <div><h2>Book a building walk.</h2><p>An hour on site with our maintenance lead. You get a list of what needs doing now, this year and later, whether you hire us or not.</p></div>
+        <form class="form" data-contact-form="We'll call within one business day to set the visit.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="full">Building address<input name="address" autocomplete="street-address" required></label>
+          <label>Units<input name="units" type="number" min="2" max="40" inputmode="numeric" required></label>
+          <label>Built around<input name="year" inputmode="numeric" placeholder="1965"></label>
+          <button class="button full" type="submit">Book the walk</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Fourplex &amp; Co.</span></a><p>Small apartment buildings, properly maintained.<br>310 Foundry Road, Springfield · Licence 0000000</p></div>
+      <p><a href="index.html#fix">Report a repair</a><br><a href="residents.html">Resident guide</a><br><a href="owners.html">Owners</a></p>
+      <p>© <span data-year></span> Fourplex &amp; Co.<br>Equal Housing Opportunity<br>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

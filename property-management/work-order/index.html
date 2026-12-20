@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fourplex &amp; Co. | Report a repair</title>
+  <meta name="description" content="Work Order is a maintenance-first theme for property managers, with a repair triage that says how fast help comes and what to do now.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="emergency"><div class="container"><p><strong>No heat, flooding or a door that won't lock?</strong> Call, day or night.</p><a href="tel:+15550158800">(555) 015-8800</a></div></div>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Fourplex &amp; Co.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#fix">Report a repair</a>
+        <a href="residents.html">Resident guide</a>
+        <a href="owners.html">Owners</a>
+        <a class="button button-small" href="index.html#request">Open a ticket</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="fix">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>What broke?</h1>
+          <p>Pick the room and the problem. You'll see how fast we come, what to do in the meantime and what to tell us.</p>
+        </div>
+        <div class="triage">
+          <form data-triage>
+            <fieldset class="rooms"><legend>1. Where is it?</legend><div data-rooms></div></fieldset>
+            <fieldset class="problems"><legend>2. What's happening?</legend><div data-problems></div></fieldset>
+          </form>
+          <article class="ticket" data-ticket aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="request" id="request">
+      <div class="container request-grid">
+        <div>
+          <h2>Send the ticket.</h2>
+          <p>Your room and problem are filled in. Add your address and when we can come.</p>
+          <ol class="track">
+            <li><strong>Received</strong> You get a text with a ticket number.</li>
+            <li><strong>Scheduled</strong> A name and a two-hour window.</li>
+            <li><strong>Fixed</strong> We ask you before we close it.</li>
+          </ol>
+        </div>
+        <form class="form" data-contact-form="Your ticket is in. Watch for our text.">
+          <label class="full">Problem<input name="problem" data-problem-field required></label>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Mobile<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="full">Address and unit<input name="address" autocomplete="street-address" required></label>
+          <label>Best time<select name="time"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>After 5</option></select></label>
+          <label>If you're out<select name="entry"><option>Come in, text me first</option><option>Wait for me</option></select></label>
+          <button class="button full" type="submit">Open my ticket</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>How we did last month.</h2>
+        <p class="sub">We post this every month, good or bad.</p>
+        <div class="board">
+          <div><b>87</b><p>tickets opened</p></div>
+          <div><b>84</b><p>fixed, and confirmed by the resident</p></div>
+          <div><b>38 min</b><p>average to reach an emergency</p></div>
+          <div><b>2.1 days</b><p>average for everything else</p></div>
+        </div>
+        <p class="small">Example numbers. Use your own, or take this section out.</p>
+      </div>
+    </section>
+
+    <section class="doors">
+      <div class="container doors-grid">
+        <a href="residents.html"><h2>You live here</h2><p>Rent, keys, trash days, moving out and the things worth knowing before you need them.</p><span>Open the resident guide</span></a>
+        <a href="owners.html"><h2>You own here</h2><p>We manage buildings of 2 to 40 units. Fewer surprise repairs, because someone checks first.</p><span>See what we do for owners</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Fourplex &amp; Co.</span></a><p>Small apartment buildings, properly maintained.<br>310 Foundry Road, Springfield · Licence 0000000</p></div>
+      <p><a href="index.html#fix">Report a repair</a><br><a href="residents.html">Resident guide</a><br><a href="owners.html">Owners</a></p>
+      <p>© <span data-year></span> Fourplex &amp; Co.<br>Equal Housing Opportunity<br>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

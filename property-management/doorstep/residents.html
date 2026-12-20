@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For residents | Latchkey Property Management</title>
+  <meta name="description" content="Repair requests, emergencies and answers for residents.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Latchkey<small>Property Management</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#homes">Homes for rent</a>
+        <a href="owners.html">Owners</a>
+        <a href="residents.html" aria-current="page">Residents</a>
+        <a href="tel:+15550140186">(555) 014-0186</a>
+        <a class="button button-small" href="index.html#tour">Request a tour</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">For residents</p>
+        <h1>Living here should be the easy part.</h1>
+        <p class="lead">Repairs, rent, moving out: the things people ask us most, in one place.</p>
+        <a class="button button-light" href="#repair">Request a repair</a>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="alert"><strong>Emergency?</strong> Fire or gas smell: leave and call 911 first. Flooding, no heat in winter or a home that won't lock: call <a href="tel:+15550140186">(555) 014-0186</a>, day or night.</div>
+        <div class="form-grid" id="repair">
+          <div>
+            <p class="eyebrow">Repair request</p>
+            <h2>Tell us what's wrong.</h2>
+            <p>We reply within one business day with a time. Photos help: reply to our text with them.</p>
+            <ul class="check-list"><li>We text before we come</li><li>You choose whether you're home</li><li>We check it's fixed before we close it</li></ul>
+          </div>
+          <form class="card-form" data-contact-form="We have your request and will reply within one business day.">
+            <label>Name<input name="name" autocomplete="name" required></label>
+            <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+            <label class="full">Address and unit<input name="address" autocomplete="street-address" required></label>
+            <label>Where<select name="room"><option>Kitchen</option><option>Bathroom</option><option>Heating or cooling</option><option>Doors, locks or windows</option><option>Outside</option><option>Somewhere else</option></select></label>
+            <label>May we enter if you're out?<select name="entry"><option>Yes, text me first</option><option>No, I want to be there</option></select></label>
+            <label class="full">What's happening?<textarea name="notes" rows="3" required></textarea></label>
+            <button class="button full" type="submit">Send my request</button>
+            <p class="form-note full" data-contact-note aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="steps-band" id="criteria">
+      <div class="container faq-grid">
+        <div><p class="eyebrow">Good to know</p><h2>Questions people ask.</h2></div>
+        <div class="faq">
+          <details open><summary>What do you look at in an application?</summary><p>Income of about three times the rent, rental history and a credit and background check, judged by the same written criteria for every applicant. Ask us for a copy before you apply.</p></details>
+          <details><summary>How do I pay rent?</summary><p>Online, by check or at our office. Rent is due on the 1st; your lease lists the grace period and any late fee.</p></details>
+          <details><summary>Can I have a pet?</summary><p>Most homes welcome cats and dogs. Each listing says which. Assistance animals are not pets, and no pet fee applies.</p></details>
+          <details><summary>How do I get my deposit back?</summary><p>Give notice as your lease says, then walk through the home with us. You get an itemized list and the balance within the time your state allows.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="38" height="38"><span>Latchkey<small>Property Management</small></span></a>
+        <p>Homes, duplexes and small buildings, managed by people who live nearby.<br>26 Garden Street, Springfield · Licence 0000000</p>
+      </div>
+      <div><h3>Renting</h3><p><a href="index.html#homes">Homes for rent</a><br><a href="index.html#tour">Request a tour</a><br><a href="residents.html">For residents</a></p></div>
+      <div><h3>Owning</h3><p><a href="owners.html">What we do</a><br><a href="owners.html#plans">Plans and fees</a><br><a href="owners.html#contact">Free rent review</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Latchkey Property Management · Equal Housing Opportunity</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

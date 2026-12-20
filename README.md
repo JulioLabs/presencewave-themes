@@ -194,6 +194,18 @@ Themes for independent repair shops, detailing studios, quick lube and tire shop
 | Curbside | Friendly landing page for mobile detailers with a ZIP code service-area check | [auto-repair-curbside.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/auto-repair-curbside.zip) |
 | Panel & Paint | Calm multi-page theme for collision and body shops with a claim guide | [auto-repair-panel-and-paint.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/auto-repair-panel-and-paint.zip) |
 
+## Property management
+
+Themes for residential rental managers, owner-focused managers, apartment buildings, small multifamily managers, and HOA and condo managers. [Browse the collection](property-management/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Doorstep | Warm, friendly multi-page theme for residential managers with a home finder that shows the cost to move in | [property-management-doorstep.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/property-management-doorstep.zip) |
+| Net Rent | Numbers-first landing page for managers who win rental owners, with an owner statement | [property-management-net-rent.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/property-management-net-rent.zip) |
+| Maple Court | Elegant landing page for one apartment building where visitors pick a lit window | [property-management-maple-court.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/property-management-maple-court.zip) |
+| Work Order | Practical, maintenance-first multi-page theme with a repair triage | [property-management-work-order.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/property-management-work-order.zip) |
+| Common Area | Calm landing page for HOA and condo managers with a "Who takes care of it?" guide | [property-management-common-area.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/property-management-common-area.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Latchkey Property Management | Homes for rent in Springfield</title>
+  <meta name="description" content="Doorstep is a warm multi-page theme for residential property managers, with a home finder that shows the full cost to move in.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="42" height="42"><span>Latchkey<small>Property Management</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#homes">Homes for rent</a>
+        <a href="owners.html">Owners</a>
+        <a href="residents.html">Residents</a>
+        <a href="tel:+15550140186">(555) 014-0186</a>
+        <a class="button button-small" href="index.html#tour">Request a tour</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Homes for rent in Springfield</p>
+          <h1>Come home to somewhere that's looked after.</h1>
+          <p class="lead">We rent and care for houses, duplexes and small apartment buildings. Clear costs before you tour, a real person when something breaks.</p>
+          <div class="hero-actions">
+            <a class="button" href="#homes">Find a home</a>
+            <a class="button button-outline" href="owners.html">I own a rental</a>
+          </div>
+          <ul class="hero-proof">
+            <li><strong>140+</strong> homes managed</li>
+            <li><strong>1 day</strong> typical repair reply</li>
+            <li><strong>4.8 ★</strong> from residents</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/street.svg" alt="" width="600" height="480"></div>
+      </div>
+    </section>
+
+    <section id="homes">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Home finder</p>
+          <h2>What's open, and what it costs to move in.</h2>
+          <p>Choose what you need. Every home shows the full cost to move in, so there are no surprises after the tour.</p>
+        </div>
+        <form class="finder" data-finder>
+          <label>Bedrooms
+            <select name="beds"><option value="0">Any</option><option value="1">1 or more</option><option value="2">2 or more</option><option value="3">3 or more</option></select>
+          </label>
+          <label>Rent up to
+            <select name="rent"><option value="9999">Any</option><option value="1200">$1,200</option><option value="1600">$1,600</option><option value="2000">$2,000</option><option value="2400">$2,400</option></select>
+          </label>
+          <label>Move in by
+            <select name="month" data-months></select>
+          </label>
+          <label>Pets
+            <select name="pets"><option value="none">No pets</option><option value="cat">Cat</option><option value="dog">Dog</option></select>
+          </label>
+        </form>
+        <p class="finder-count" data-count aria-live="polite"></p>
+        <div class="home-grid" data-homes></div>
+        <p class="fine-print">Rents and dates are examples. Assistance animals are not pets: no pet fees or limits apply. The same <a href="residents.html#criteria">rental criteria</a> apply to everyone.</p>
+      </div>
+    </section>
+
+    <section class="steps-band">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">How renting works</p><h2>From tour to keys in about a week.</h2></div>
+        <ol class="step-grid">
+          <li><h3>Tour</h3><p>See the home in person or by video. Evenings and Saturdays too.</p></li>
+          <li><h3>Apply</h3><p>One form, one $45 fee per adult, and the criteria in writing before you pay it.</p></li>
+          <li><h3>Sign</h3><p>Read the lease at your own pace, ask questions, sign online or with us.</p></li>
+          <li><h3>Move in</h3><p>We walk through the home together and write down its condition.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="split-band">
+      <div class="container split-grid">
+        <article class="side-card side-owner">
+          <p class="eyebrow">For owners</p>
+          <h2>Your rental, without the phone calls.</h2>
+          <p>Pricing, tours, screening, rent, repairs and a clear statement every month.</p>
+          <a class="button button-light" href="owners.html">See how it works</a>
+        </article>
+        <article class="side-card side-resident">
+          <p class="eyebrow">For residents</p>
+          <h2>Something broken? Tell us here.</h2>
+          <p>Send a repair request in a minute, any time. For emergencies, call us day or night.</p>
+          <a class="button" href="residents.html#repair">Request a repair</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Reviews</p><h2>From both sides of the door.</h2></div>
+        <div class="review-grid">
+          <blockquote><p>“The water heater quit on a Sunday. Someone called back in ten minutes and it was fixed on Monday.”</p><footer>Tessa W., resident</footer></blockquote>
+          <blockquote><p>“They told me the full move-in cost before I even booked the tour. Nobody else did.”</p><footer>Andre P., resident</footer></blockquote>
+          <blockquote><p>“My duplex was rented in 16 days, and the monthly statement is one page I can actually read.”</p><footer>Helen K., owner</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="tour" id="tour">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Request a tour</p>
+          <h2>Pick a home. Pick a time.</h2>
+          <p>We reply the same day, with the address, parking and who you'll meet.</p>
+          <ul class="check-list"><li>In person or by video</li><li>No fee to tour</li><li>Criteria and full costs in writing first</li></ul>
+        </div>
+        <form class="card-form" data-contact-form="We'll reply today to set the time.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="full">Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="full">Which home?<select name="home" data-home-select required></select></label>
+          <label>Day<input name="date" type="date" required></label>
+          <label>Time<select name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+          <button class="button full" type="submit">Request my tour</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="38" height="38"><span>Latchkey<small>Property Management</small></span></a>
+        <p>Homes, duplexes and small buildings, managed by people who live nearby.<br>26 Garden Street, Springfield · Licence 0000000</p>
+      </div>
+      <div><h3>Renting</h3><p><a href="index.html#homes">Homes for rent</a><br><a href="index.html#tour">Request a tour</a><br><a href="residents.html">For residents</a></p></div>
+      <div><h3>Owning</h3><p><a href="owners.html">What we do</a><br><a href="owners.html#plans">Plans and fees</a><br><a href="owners.html#contact">Free rent review</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Latchkey Property Management · Equal Housing Opportunity</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

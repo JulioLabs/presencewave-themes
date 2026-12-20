@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plumb Line Rentals | Know what your rental really earns</title>
+  <meta name="description" content="Net Rent is a numbers-first theme for property managers, with an owner statement that shows what a rental earns after every cost.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="36" height="36"><span>Plumb Line Rentals</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#numbers">Your numbers</a>
+        <a href="#plans">Plans</a>
+        <a href="#month">A month with us</a>
+        <a href="#faq">FAQ</a>
+        <a class="button button-small" href="#review">Free rent review</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Know what your rental really earns.</h1>
+        <div class="hero-side">
+          <p>We manage houses, condos and small buildings for owners who like to see the numbers. Start with yours: move the sliders and read the statement.</p>
+          <a class="button" href="#review">Get a free rent review</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="numbers" id="numbers">
+      <div class="container numbers-grid">
+        <form class="controls" data-calculator>
+          <label>Monthly rent <output data-out="rent"></output><input type="range" name="rent" min="800" max="4000" step="25" value="1850"></label>
+          <label>Empty weeks a year <output data-out="empty"></output><input type="range" name="empty" min="0" max="12" step="1" value="3"></label>
+          <label>Repairs a year <output data-out="repairs"></output><input type="range" name="repairs" min="0" max="6000" step="100" value="1400"></label>
+          <label>Taxes and insurance a year <output data-out="fixed"></output><input type="range" name="fixed" min="0" max="12000" step="100" value="4200"></label>
+          <fieldset>
+            <legend>Plan</legend>
+            <div class="plan-picks" data-plan-picks></div>
+          </fieldset>
+        </form>
+        <div class="statement" aria-live="polite">
+          <div class="statement-head"><p>Owner statement</p><p>Year, estimated</p></div>
+          <table>
+            <tbody data-statement></tbody>
+            <tfoot><tr><th scope="row">Left for you</th><td data-net></td></tr></tfoot>
+          </table>
+          <p class="statement-month"><span data-net-month></span> a month on average, before any mortgage and income tax.</p>
+          <div class="bar" data-bar aria-hidden="true"></div>
+          <p class="statement-note" data-compare></p>
+        </div>
+      </div>
+      <p class="container small">An estimate from the numbers you enter, not a promise of income. Fees are examples.</p>
+    </section>
+
+    <section id="plans">
+      <div class="container">
+        <div class="head"><h2>Three plans, every fee on one line.</h2></div>
+        <div class="table-wrap">
+          <table class="plans">
+            <thead><tr><th scope="col">What's included</th><th scope="col">Lease only</th><th scope="col">Manage</th><th scope="col">Manage plus</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Price</th><td data-label="Lease only">60% of one month</td><td data-label="Manage">8% of rent</td><td data-label="Manage plus">10% of rent</td></tr>
+              <tr><th scope="row">Listing, tours, screening</th><td data-label="Lease only">Yes</td><td data-label="Manage">$400 per lease</td><td data-label="Manage plus">Included</td></tr>
+              <tr><th scope="row">Rent collection and repairs</th><td data-label="Lease only">You</td><td data-label="Manage">Yes</td><td data-label="Manage plus">Yes</td></tr>
+              <tr><th scope="row">Walk-throughs</th><td data-label="Lease only">At move-in</td><td data-label="Manage">One a year</td><td data-label="Manage plus">Two a year</td></tr>
+              <tr><th scope="row">Markup on repairs</th><td data-label="Lease only">None</td><td data-label="Manage">None</td><td data-label="Manage plus">None</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="month" id="month">
+      <div class="container">
+        <div class="head"><h2>A month with us, by date.</h2><p>The same calendar every month, so you always know where the rent is.</p></div>
+        <ol class="dates">
+          <li><span>1st</span><p><strong>Rent is due.</strong> Most residents pay online, automatically.</p></li>
+          <li><span>5th</span><p><strong>We follow up.</strong> A call first, then the steps in the lease.</p></li>
+          <li><span>10th</span><p><strong>You're paid.</strong> Money in your account and a one-page statement in your inbox.</p></li>
+          <li><span>20th</span><p><strong>We look ahead.</strong> Renewals, seasonal checks and any repair that needs your yes.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="container"><blockquote><p>“My last manager sent a PDF I needed an accountant to read. This is one page, and it matches my bank account.”</p><footer>Ramon D., owner of two duplexes</footer></blockquote></div>
+    </section>
+
+    <section id="faq">
+      <div class="container faq-grid">
+        <h2>Asked by owners.</h2>
+        <div class="faq">
+          <details open><summary>Do I pay while it's empty?</summary><p>No. The management fee is a share of the rent we collect. No rent, no fee.</p></details>
+          <details><summary>Who approves repairs?</summary><p>You set a limit. Below it we fix and report; above it we call you with a price first. Emergencies are made safe right away.</p></details>
+          <details><summary>How do you choose residents?</summary><p>Written criteria for income, rental history and credit, the same for every applicant, in line with fair housing law.</p></details>
+          <details><summary>Can I leave?</summary><p>Yes, with 30 days' notice. We hand over the lease, deposit records and keys.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="review" id="review">
+      <div class="container review-grid">
+        <div>
+          <h2>What should it rent for?</h2>
+          <p>Send the address. In two business days you get a rent range, three recent rentals nearby and what we'd fix first.</p>
+          <p class="carried" data-carried hidden></p>
+        </div>
+        <form class="review-form" data-contact-form="Your rent review will arrive within two business days.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="full">Property address<input name="address" autocomplete="street-address" required></label>
+          <label>Bedrooms<select name="beds"><option>1</option><option>2</option><option selected>3</option><option>4 or more</option></select></label>
+          <label>Status<select name="status"><option>Rented</option><option>Empty</option><option>Not a rental yet</option></select></label>
+          <input type="hidden" name="numbers" data-numbers>
+          <button class="button full" type="submit">Send me the review</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="34" height="34"><span>Plumb Line Rentals</span></a><p>Property management for rental owners.<br>48 Mercer Street, Springfield · Licence 0000000</p></div>
+      <p><a href="tel:+15550171120">(555) 017-1120</a><br><a href="mailto:hello@example.com">hello@example.com</a></p>
+      <p>© <span data-year></span> Plumb Line Rentals<br>Equal Housing Opportunity<br>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

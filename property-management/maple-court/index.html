@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maple Court | Apartments on Maple Street</title>
+  <meta name="description" content="Maple Court is an elegant theme for an apartment building, where visitors pick an open apartment from its front windows.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Maple Court</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#apartments">Apartments</a>
+        <a href="#building">The building</a>
+        <a href="#costs">Costs</a>
+        <a href="#around">Around here</a>
+        <a class="button button-small" href="#visit">Plan a visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="apartments">
+      <div class="container">
+        <div class="hero-head">
+          <h1>Pick your window.</h1>
+          <p>Twenty-four apartments behind a brick front on Maple Street. The lit windows are open. Tap one to see inside.</p>
+        </div>
+        <div class="picker">
+          <div class="facade">
+            <div class="facade-roof" aria-hidden="true"></div>
+            <div class="windows" data-windows role="group" aria-label="Apartments by floor"></div>
+            <div class="facade-door" aria-hidden="true"><i></i><b>MAPLE COURT</b><i></i></div>
+          </div>
+          <div class="unit" data-unit aria-live="polite"></div>
+        </div>
+        <form class="filters" data-filters>
+          <fieldset><legend>Show</legend>
+            <label><input type="radio" name="type" value="all" checked><span>All open</span></label>
+            <label><input type="radio" name="type" value="studio"><span>Studio</span></label>
+            <label><input type="radio" name="type" value="one"><span>One bedroom</span></label>
+            <label><input type="radio" name="type" value="two"><span>Two bedrooms</span></label>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+
+    <section id="building">
+      <div class="container building-grid">
+        <div>
+          <h2>An old building that works like a new one.</h2>
+          <p class="lead">Built in 1928, rewired, replumbed and insulated in 2021. The tall windows and oak floors stayed.</p>
+        </div>
+        <dl class="amenities">
+          <div><dt>In every apartment</dt><dd>Dishwasher, air conditioning, oak floors, a deep kitchen sink</dd></div>
+          <div><dt>Downstairs</dt><dd>Laundry room, bike storage, parcel lockers, storage cages</dd></div>
+          <div><dt>Out back</dt><dd>A shared garden with a long table, and 14 parking spaces</dd></div>
+          <div><dt>On site</dt><dd>A building manager, weekdays, and a number that's answered at night</dd></div>
+          <div><dt>Getting around inside</dt><dd>Elevator to every floor, step-free entrance on Second Avenue</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="costs" id="costs">
+      <div class="container costs-grid">
+        <h2>What it costs. All of it.</h2>
+        <table>
+          <tbody>
+            <tr><th scope="row">Application, per adult</th><td>$40, once</td></tr>
+            <tr><th scope="row">Deposit</th><td>One month's rent, refundable</td></tr>
+            <tr><th scope="row">Water, trash and heat</th><td>Included</td></tr>
+            <tr><th scope="row">Electricity</th><td>Yours, usually $45 to $80 a month</td></tr>
+            <tr><th scope="row">Parking</th><td>$75 a month, if you want it</td></tr>
+            <tr><th scope="row">Cat or dog</th><td>$30 a month, two at most</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Assistance animals are not pets and have no charge. Rental criteria are in writing, the same for everyone: ask for them before you apply.</p>
+      </div>
+    </section>
+
+    <section id="around">
+      <div class="container">
+        <h2>Out the front door.</h2>
+        <ol class="walk">
+          <li><span>1 min</span>Number 12 bus stop</li>
+          <li><span>3 min</span>Corner grocery, open until 10</li>
+          <li><span>6 min</span>Riverside Park and the trail</li>
+          <li><span>9 min</span>Public library</li>
+          <li><span>14 min</span>Central station</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="container visit-grid">
+        <div>
+          <h2>Come and stand in it.</h2>
+          <p>A visit takes 20 minutes. See the apartment, the laundry room and the garden, and ask anything.</p>
+          <p class="visit-unit" data-visit-unit></p>
+        </div>
+        <form class="visit-form" data-contact-form="We'll write back today with a time.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+          <label>Day<input name="date" type="date" required></label>
+          <label class="full">Anything we should know?<textarea name="notes" rows="2" placeholder="Move-in date, parking, a video visit instead"></textarea></label>
+          <input type="hidden" name="apartment" data-unit-field>
+          <button class="button button-cream full" type="submit">Plan my visit</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Maple Court</span></a><p>90 Maple Street, Springfield<br><a href="tel:+15550163340">(555) 016-3340</a></p></div>
+      <p>Leasing office<br>Tuesday to Friday, 10 to 6<br>Saturday, 10 to 4</p>
+      <p>© <span data-year></span> Maple Court<br>Equal Housing Opportunity<br>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
