@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wren Lake Yoga Retreat | Weekend and five-day retreats</title>
+  <meta name="description" content="Still Water is a calm multi-page theme for yoga retreats, with a retreat finder that shows the price per person and places left.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Wren Lake<small>Yoga Retreat</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="retreats.html">Retreats</a>
+        <a href="stay.html">Stay and food</a>
+        <a href="index.html#day">A retreat day</a>
+        <a class="button button-small" href="index.html#book">Hold my place</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Yoga retreats by the lake</p>
+          <h1>Slow down for a weekend. Come back lighter.</h1>
+          <p class="lead">Small groups, two classes a day, good food and quiet rooms on the water. All levels welcome, nothing to prove.</p>
+          <div class="hero-actions">
+            <a class="button" href="#finder">Find a retreat</a>
+            <a class="button button-outline" href="#day">See a retreat day</a>
+          </div>
+          <ul class="hero-proof">
+            <li><strong>12</strong> guests at most</li>
+            <li><strong>All</strong> levels welcome</li>
+            <li><strong>4.9 ★</strong> from past guests</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/lake.svg" alt="" width="600" height="460"></div>
+      </div>
+    </section>
+
+    <section class="finder-band" id="finder">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Retreat finder</p>
+          <h2>Which retreat fits your calendar?</h2>
+          <p>Pick a month, a length and what you'd like more of. Each retreat shows the price per person for your room and how many places are left.</p>
+        </div>
+        <form class="finder" data-finder>
+          <label>When
+            <select name="month" data-months></select>
+          </label>
+          <label>How long
+            <select name="length"><option value="any">Any length</option><option value="2">Weekend</option><option value="5">Five days</option><option value="7">A week</option></select>
+          </label>
+          <label>More of
+            <select name="focus"><option value="any">Anything</option><option value="yoga">Yoga</option><option value="rest">Rest and sleep</option><option value="hike">Hiking</option><option value="silence">Silence</option></select>
+          </label>
+          <label>Room
+            <select name="room"><option value="shared">Shared room</option><option value="private">Private room</option></select>
+          </label>
+        </form>
+        <p class="finder-count" data-count aria-live="polite"></p>
+        <div class="retreat-grid" data-retreats></div>
+        <p class="fine-print">Dates and prices are examples. Prices include the room, all meals and every class.</p>
+      </div>
+    </section>
+
+    <section id="day">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">A retreat day</p><h2>Unhurried, with room to do nothing.</h2><p>Every class is optional. Some guests join everything; some sleep in and walk the lake.</p></div>
+        <ol class="day-grid">
+          <li><time>7:30</time><h3>Morning practice</h3><p>Slow flow and breathing in the lake room, with tea first.</p></li>
+          <li><time>9:00</time><h3>Long breakfast</h3><p>Warm, seasonal and vegetarian, at one big table.</p></li>
+          <li><time>11:00</time><h3>Free time</h3><p>Walk, swim, read, nap. A guided hike on some days.</p></li>
+          <li><time>17:00</time><h3>Evening practice</h3><p>Gentle yoga and rest, then dinner and an early night.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Past guests</p><h2>What people take home.</h2></div>
+        <div class="review-grid">
+          <blockquote><p>“I hadn't slept that well in a year. The morning class was the best part of my week.”</p><footer>Dana R., weekend retreat</footer></blockquote>
+          <blockquote><p>“First retreat, first time doing yoga in years, and I never felt behind.”</p><footer>Marcus L., five-day retreat</footer></blockquote>
+          <blockquote><p>“Small, quiet and the food was wonderful. We've booked again for the fall.”</p><footer>Priya and Sam, private room</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="book">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Hold my place</p>
+          <h2>Tell us which retreat, and we'll hold it for two days.</h2>
+          <p>We reply within a day with the details and how to pay the deposit. Nothing is charged until you confirm.</p>
+          <ul class="check-list"><li>No payment to hold a place</li><li>Free changes up to 30 days before</li><li>Tell your teacher about injuries in person, not here</li></ul>
+        </div>
+        <form class="card-form" data-contact-form="We'll email you within a day.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="full">Which retreat?<select name="retreat" data-retreat-select required></select></label>
+          <label>Room<select name="room"><option>Shared room</option><option>Private room</option></select></label>
+          <label>Guests<select name="guests"><option>1</option><option>2</option></select></label>
+          <label class="full">Food we should know about<input name="diet" placeholder="Vegan, gluten-free, allergies"></label>
+          <button class="button full" type="submit">Hold my place</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Wren Lake<small>Yoga Retreat</small></span></a>
+        <p>Small yoga and rest retreats in a lake house, two hours from the city.<br>14 Lakeshore Road, Cedar Valley · (555) 017-2290</p>
+      </div>
+      <div><h3>Retreats</h3><p><a href="retreats.html">Dates and prices</a><br><a href="index.html#book">Hold my place</a><br><a href="retreats.html#faq">Questions</a></p></div>
+      <div><h3>Your stay</h3><p><a href="stay.html">Rooms</a><br><a href="stay.html#food">Food</a><br><a href="stay.html#contact">Contact us</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Wren Lake Yoga Retreat</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

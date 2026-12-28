@@ -206,6 +206,18 @@ Themes for residential rental managers, owner-focused managers, apartment buildi
 | Work Order | Practical, maintenance-first multi-page theme with a repair triage | [property-management-work-order.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/property-management-work-order.zip) |
 | Common Area | Calm landing page for HOA and condo managers with a "Who takes care of it?" guide | [property-management-common-area.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/property-management-common-area.zip) |
 
+## Yoga and wellness retreats
+
+Themes for retreat houses, yoga studios that run retreats, nature and wellness retreats, teacher trainings and spa retreats. [Browse the collection](yoga-retreats/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Still Water | Calm multi-page theme for retreat houses with a retreat finder that shows the price per person and places left | [yoga-retreats-still-water.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/yoga-retreats-still-water.zip) |
+| Sun Salute | Bright landing page for studios that run weekend retreats, with a quiz that recommends a retreat | [yoga-retreats-sun-salute.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/yoga-retreats-sun-salute.zip) |
+| Forest Hour | Earthy landing page for nature and wellness retreats with a day-by-day schedule | [yoga-retreats-forest-hour.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/yoga-retreats-forest-hour.zip) |
+| Teacher Path | Crisp landing page for 200-hour teacher trainings with a payment plan calculator | [yoga-retreats-teacher-path.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/yoga-retreats-teacher-path.zip) |
+| Long Exhale | Quiet, luxurious multi-page theme for spa retreats with a room picker and stay price | [yoga-retreats-long-exhale.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/yoga-retreats-long-exhale.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Understory | A four-day forest wellness retreat</title>
+  <meta name="description" content="Forest Hour is an earthy one-page theme for nature and wellness retreats, with a day-by-day schedule visitors can step through.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Understory<small>Forest retreat</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#schedule">The four days</a>
+        <a href="#included">What's included</a>
+        <a class="button button-small" href="#apply">Request a place</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Four days in the old forest</p>
+        <h1>Walk slowly. Breathe deeply. Sleep under the trees.</h1>
+        <p class="lead">A small wellness retreat of forest walks, gentle yoga, cold water and quiet evenings by the fire. No phones at the table, no rush anywhere.</p>
+        <div class="hero-actions">
+          <a class="button" href="#schedule">See the four days</a>
+          <a class="button button-line" href="#apply">Request a place</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><img src="assets/forest.svg" alt="" width="1200" height="360"></div>
+    </section>
+
+    <div class="facts">
+      <div class="container">
+        <ul><li><strong>4 days</strong>Thursday to Sunday</li><li><strong>10 guests</strong>at most</li><li><strong>3 hours</strong>outside, every day</li><li><strong>All levels</strong>no experience needed</li></ul>
+      </div>
+    </div>
+
+    <section class="schedule" id="schedule">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Day by day</p><h2>What the four days hold.</h2><p>Pick a day to see it hour by hour. Everything is an invitation; rest whenever you like.</p></div>
+        <div class="day-tabs" role="tablist" data-day-tabs></div>
+        <div class="day-panel" role="tabpanel" data-day-panel aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="included">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">What's included</p><h2>Bring boots. We bring the rest.</h2></div>
+        <div class="include-grid">
+          <article><h3>A cabin room</h3><p>Private or shared, with a wood stove and a window on the trees.</p></article>
+          <article><h3>Every meal</h3><p>Plant-based and seasonal, with foraged herbs when there are some.</p></article>
+          <article><h3>Guided walks</h3><p>Slow forest walks of two to three hours, with stops to sit and listen.</p></article>
+          <article><h3>Daily yoga</h3><p>Gentle morning practice and evening rest, for every body and level.</p></article>
+          <article><h3>Sauna and stream</h3><p>A wood-fired sauna and a cold stream to step into, if you want to.</p></article>
+          <article><h3>Quiet evenings</h3><p>Fire, tea and an early night. Phones stay in your room.</p></article>
+        </div>
+        <div class="price-row">
+          <p><strong>$1,180</strong> per person, shared cabin</p>
+          <p>$1,480 in a private cabin · everything above included</p>
+          <a class="button button-dark" href="#apply">Request a place</a>
+        </div>
+        <p class="fine-print">Prices and dates are examples.</p>
+      </div>
+    </section>
+
+    <section class="quote">
+      <div class="container">
+        <blockquote><p>“By the second day I'd stopped reaching for my phone. By the fourth I didn't want to go home.”</p><footer>Rosa, September retreat</footer></blockquote>
+      </div>
+    </section>
+
+    <section id="apply">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Request a place</p>
+          <h2>Tell us a little, and we'll call you back.</h2>
+          <p>We keep groups small, so we talk to every guest before they book. Expect a call within two days.</p>
+          <p class="fine-print">Please don't include health details here. Tell your guide in person.</p>
+        </div>
+        <form class="card-form" data-contact-form="We'll call within two days.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="full">Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Which retreat?<select name="month" data-month-select></select></label>
+          <label>Cabin<select name="cabin"><option>Shared</option><option>Private</option></select></label>
+          <label class="full">Why now? (optional)<textarea name="why" rows="3"></textarea></label>
+          <button class="button button-dark full" type="submit">Request my place</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Understory<small>Forest retreat</small></span></a>
+        <p>Small forest retreats on 80 acres of old woodland.<br>Ridge Road, Alder Falls · (555) 012-5518</p>
+      </div>
+      <div><h3>Retreat</h3><p><a href="#schedule">The four days</a><br><a href="#included">What's included</a></p></div>
+      <div><h3>Visit</h3><p><a href="#apply">Request a place</a><br><a href="tel:+15550125518">Call us</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Understory Forest Retreat</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

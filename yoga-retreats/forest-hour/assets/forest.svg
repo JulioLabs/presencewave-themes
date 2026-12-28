@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none" preserveAspectRatio="xMidYMax slice">
+  <path d="M0 220 120 130l90 60 140-110 130 100 120-80 150 110 110-70 150 90 190-60v370H0z" fill="#2c4f3c"/>
+  <g fill="#142a1f">
+    <path d="M90 360 140 170l50 190z"/><path d="M230 360l40-150 40 150z"/><path d="M380 360 440 140l60 220z"/>
+    <path d="M560 360l36-130 36 130z"/><path d="M700 360 760 150l60 210z"/><path d="M860 360l44-160 44 160z"/>
+    <path d="M1000 360l56-200 56 200z"/><path d="M1130 360l34-120 34 120z"/>
+  </g>
+  <circle cx="980" cy="80" r="34" fill="#d9a441" opacity=".85"/>
+</svg>

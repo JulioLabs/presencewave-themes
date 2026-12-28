@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rooms and rates | Saltmarsh House</title>
+  <meta name="description" content="Choose a room at Saltmarsh House and see the price for your stay.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Saltmarsh House<small>Spa retreat</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#rituals">The retreat</a>
+        <a href="rooms.html" aria-current="page">Rooms</a>
+        <a class="button button-small" href="rooms.html#enquire">Enquire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Rooms and rates</p>
+        <h1>Choose your room.</h1>
+        <p class="lead">Every stay includes yoga twice a day, the bathhouse, one treatment a day and all your meals.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container room-picker">
+        <form class="room-options" data-rooms>
+          <label><input type="radio" name="room" value="garden" checked><span class="room-name">Garden room</span><span class="room-rate">from $340 a night</span><span class="room-desc">A calm room on the garden side, a queen bed and a deep bath.</span></label>
+          <label><input type="radio" name="room" value="sea"><span class="room-name">Sea room</span><span class="room-rate">from $420 a night</span><span class="room-desc">Wide windows on the water and a window seat made for reading.</span></label>
+          <label><input type="radio" name="room" value="suite"><span class="room-name">Marsh suite</span><span class="room-rate">from $560 a night</span><span class="room-desc">A sitting room, a terrace over the marsh and an outdoor bath.</span></label>
+        </form>
+        <aside class="stay-panel" data-stay>
+          <div class="row">
+            <label>Nights<select name="nights"><option value="2">2 nights</option><option value="3" selected>3 nights</option><option value="5">5 nights</option></select></label>
+            <label>Guests<select name="guests"><option value="1">1 guest</option><option value="2" selected>2 guests</option></select></label>
+          </div>
+          <div class="stay-total" data-total aria-live="polite"></div>
+          <a class="button" href="#enquire" data-request>Request this room</a>
+        </aside>
+      </div>
+      <div class="container"><p class="fine-print">Rates are examples. A second guest in the room adds $160 a night for meals, yoga and the bathhouse.</p></div>
+    </section>
+
+    <section class="enquire" id="enquire">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Enquire</p>
+          <h2>Tell us when you'd like to come.</h2>
+          <p>We'll reply within a day with what's free and hold it for 48 hours. Nothing is charged until you confirm.</p>
+          <p class="fine-print">Please tell us about injuries or pregnancy in person on arrival, not in this form.</p>
+        </div>
+        <form class="card-form" data-contact-form="We'll reply within a day.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="full">Room<input name="stay" data-stay-summary readonly></label>
+          <label>Arriving<input name="arrive" type="date" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+          <label class="full">Anything we should know?<textarea name="notes" rows="3"></textarea></label>
+          <button class="button full" type="submit">Send my enquiry</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Saltmarsh House<small>Spa retreat</small></span></a>
+        <p>Nine rooms, a bathhouse and the sea.<br>2 Harbour Walk, Marsh End · (555) 016-3374</p>
+      </div>
+      <div><h3>Stay</h3><p><a href="rooms.html">Rooms and rates</a><br><a href="rooms.html#enquire">Enquire</a></p></div>
+      <div><h3>Retreat</h3><p><a href="index.html#rituals">Each day</a><br><a href="tel:+15550163374">Call us</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Saltmarsh House</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

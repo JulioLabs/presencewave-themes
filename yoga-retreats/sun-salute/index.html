@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golden Hour Yoga | Weekend retreats from the studio</title>
+  <meta name="description" content="Sun Salute is a bright one-page theme for yoga studios that run weekend retreats, with a three-question quiz that recommends a retreat.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="42" height="42">Golden Hour Yoga</a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#quiz">Find your retreat</a>
+        <a href="#retreats">Retreats</a>
+        <a href="#reviews">Reviews</a>
+        <a class="button button-small" href="#book">Save my spot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Weekend retreats from the studio</p>
+          <h1>Your practice, one sunny weekend away.</h1>
+          <p class="lead">Golden Hour takes small groups from the studio to the coast, the hills and the desert. Bring your mat; we'll handle everything else.</p>
+          <div class="hero-actions">
+            <a class="button" href="#quiz">Which retreat fits me?</a>
+            <a class="button button-ghost" href="#retreats">See the dates</a>
+          </div>
+          <ul class="hero-tags"><li>Friday to Sunday</li><li>16 guests at most</li><li>Studio members save 10%</li></ul>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/sunrise.svg" alt="" width="560" height="520"></div>
+      </div>
+    </section>
+
+    <section class="quiz-band" id="quiz">
+      <div class="container quiz-grid">
+        <div>
+          <p class="eyebrow">Three quick questions</p>
+          <h2>Which retreat fits you?</h2>
+          <form class="quiz" data-quiz>
+            <fieldset>
+              <legend>What do you want most?</legend>
+              <div class="choices">
+                <label><input type="radio" name="goal" value="rest" checked>To rest</label>
+                <label><input type="radio" name="goal" value="practice">To practise more</label>
+                <label><input type="radio" name="goal" value="adventure">A little adventure</label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>How long have you been practising?</legend>
+              <div class="choices">
+                <label><input type="radio" name="level" value="new" checked>New or returning</label>
+                <label><input type="radio" name="level" value="regular">A year or so</label>
+                <label><input type="radio" name="level" value="strong">Many years</label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Your energy right now?</legend>
+              <div class="choices">
+                <label><input type="radio" name="energy" value="low" checked>Running on empty</label>
+                <label><input type="radio" name="energy" value="mid">Somewhere in between</label>
+                <label><input type="radio" name="energy" value="high">Ready to move</label>
+              </div>
+            </fieldset>
+          </form>
+        </div>
+        <div class="result" data-result aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="retreats">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Upcoming retreats</p><h2>Three weekends, three moods.</h2></div>
+        <div class="retreat-grid" data-retreat-list></div>
+        <ul class="include-list"><li>Two nights, shared or private room</li><li>Four classes and a sunrise session</li><li>All meals, cooked for you</li><li>Travel from the studio</li></ul>
+        <p class="fine-print">Dates and prices are examples, per person in a shared room.</p>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="container">
+        <div class="section-head center"><p class="eyebrow">From the mat</p><h2>Studio regulars, a weekend later.</h2></div>
+        <div class="review-strip">
+          <blockquote><p>“I came for the beach and stayed for the sunrise class. Already on the list for the next one.”</p><footer>Jess, member since 2021</footer></blockquote>
+          <blockquote><p>“Exactly the right amount of yoga, food and doing nothing.”</p><footer>Omar, first retreat</footer></blockquote>
+          <blockquote><p>“Knowing the teachers from the studio made it easy to come alone.”</p><footer>Claire, Desert Light weekend</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="book" id="book">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Save my spot</p>
+          <h2>Pick a weekend, we'll do the rest.</h2>
+          <p>We'll hold your spot for three days and send the details. Pay the deposit at the studio or online.</p>
+          <p class="fine-print">Have an injury? Tell your teacher at the studio before the retreat, not in this form.</p>
+        </div>
+        <form class="card-form" data-contact-form="We'll email the details within a day.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="full">Which weekend?<select name="retreat" data-retreat-select required></select></label>
+          <label>Room<select name="room"><option>Shared</option><option>Private</option></select></label>
+          <label>Studio member?<select name="member"><option>Yes</option><option>Not yet</option></select></label>
+          <button class="button full" type="submit">Save my spot</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40">Golden Hour Yoga</a>
+        <p>Daily classes on Market Street and small weekend retreats a few hours away.<br>210 Market Street, Riverton · (555) 014-7731</p>
+      </div>
+      <div><h3>Retreats</h3><p><a href="#quiz">Find your retreat</a><br><a href="#retreats">Dates</a><br><a href="#book">Save my spot</a></p></div>
+      <div><h3>Studio</h3><p><a href="#reviews">Reviews</a><br><a href="tel:+15550147731">Call us</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Golden Hour Yoga</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
