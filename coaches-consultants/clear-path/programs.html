@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programs | Alder Leadership Coaching</title>
+  <meta name="description" content="Coaching programs, prices and what each one includes.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Alder<small>Leadership Coaching</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="programs.html" aria-current="page">Programs</a>
+        <a href="about.html">About</a>
+        <a href="index.html#how">How it works</a>
+        <a class="button button-small" href="index.html#call">Book a free call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Programs</p>
+        <h1>Programs, prices and what's included.</h1>
+        <p class="lead">Every program starts with a free call and includes notes after each session and email in between.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="program-grid" data-program-list></div>
+        <p class="fine-print">Prices are examples. Companies can pay by invoice.</p>
+      </div>
+    </section>
+
+    <section class="faq-grid-band" id="faq">
+      <div class="container faq-grid">
+        <div><p class="eyebrow">Questions</p><h2>Before you book.</h2></div>
+        <div class="faq">
+          <details open><summary>Is this therapy?</summary><p>No. Coaching is about work: your team, your decisions, your next step. If something bigger comes up, I'll help you find the right person.</p></details>
+          <details><summary>Can my company pay?</summary><p>Yes. Many clients use a training budget. I send an invoice and a short summary your manager can sign off.</p></details>
+          <details><summary>What if I need to move a session?</summary><p>Move it up to a day before at no cost. Life with a team is busy; we'll find another time.</p></details>
+          <details><summary>Is what I share kept private?</summary><p>Yes. Even when your company pays, what we talk about stays between us.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="call">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Free 30-minute call</p>
+          <h2>Tell me what's going on, and I'll send you a time.</h2>
+          <p>We talk about where you are and what you want to change. If coaching isn't the right fit, I'll say so and point you somewhere better.</p>
+          <ul class="check-list"><li>No cost and no sales pitch</li><li>On video or by phone</li><li>Coaching isn't therapy: please leave health details out of this form</li></ul>
+        </div>
+        <form class="card-form" data-contact-form="I'll email you a few times within a day.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Your role<input name="role" placeholder="Team lead, director, founder"></label>
+          <label>People you manage<select name="team"><option>None yet</option><option>1–5</option><option>6–15</option><option>16 or more</option></select></label>
+          <label class="full">Program<select name="program" data-program-select></select></label>
+          <label class="full">What's on your mind?<textarea name="message" placeholder="A new team, a hard conversation, the next step in your career"></textarea></label>
+          <button class="button full" type="submit">Book my free call</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Alder<small>Leadership Coaching</small></span></a>
+        <p>Coaching for new and growing managers, on video or in person.<br>210 Mill Street, Suite 4, Riverton · (555) 014-3380</p>
+      </div>
+      <div><h3>Coaching</h3><p><a href="programs.html">Programs and prices</a><br><a href="index.html#finder">Program finder</a><br><a href="programs.html#faq">Questions</a></p></div>
+      <div><h3>Get in touch</h3><p><a href="index.html#call">Book a free call</a><br><a href="about.html">About Jordan</a><br><a href="about.html#contact">Contact</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Alder Leadership Coaching</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

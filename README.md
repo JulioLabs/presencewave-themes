@@ -218,6 +218,18 @@ Themes for retreat houses, yoga studios that run retreats, nature and wellness r
 | Teacher Path | Crisp landing page for 200-hour teacher trainings with a payment plan calculator | [yoga-retreats-teacher-path.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/yoga-retreats-teacher-path.zip) |
 | Long Exhale | Quiet, luxurious multi-page theme for spa retreats with a room picker and stay price | [yoga-retreats-long-exhale.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/yoga-retreats-long-exhale.zip) |
 
+## Coaches and consultants
+
+Themes for leadership coaches, career and life coaches, small-business consultants, career change coaches and executive coaches. [Browse the collection](coaches-consultants/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Clear Path | Calm multi-page theme for leadership coaches with a program finder that shows sessions, length and price | [coaches-consultants-clear-path.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/coaches-consultants-clear-path.zip) |
+| Spark Session | Bright landing page for career and life coaches with a free guide sign-up and a discovery call picker | [coaches-consultants-spark-session.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/coaches-consultants-spark-session.zip) |
+| Ledger Line | Crisp multi-page theme for small-business consultants with a project estimator | [coaches-consultants-ledger-line.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/coaches-consultants-ledger-line.zip) |
+| Next Chapter | Soft landing page for career change coaches with a readiness check and score | [coaches-consultants-next-chapter.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/coaches-consultants-next-chapter.zip) |
+| Boardroom | Dark, polished landing page for executive coaches with a package builder and prices | [coaches-consultants-boardroom.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/coaches-consultants-boardroom.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.
