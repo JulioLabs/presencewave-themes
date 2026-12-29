@@ -230,6 +230,18 @@ Themes for leadership coaches, career and life coaches, small-business consultan
 | Next Chapter | Soft landing page for career change coaches with a readiness check and score | [coaches-consultants-next-chapter.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/coaches-consultants-next-chapter.zip) |
 | Boardroom | Dark, polished landing page for executive coaches with a package builder and prices | [coaches-consultants-boardroom.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/coaches-consultants-boardroom.zip) |
 
+## Breweries and wineries
+
+Themes for craft breweries and taprooms, wineries and tasting rooms, brewpubs, wine clubs and small-batch breweries and cideries. [Browse the collection](breweries-wineries/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Hop Yard | Bright multi-page theme for craft breweries and taprooms with a filterable tap list and a flight builder | [breweries-wineries-hop-yard.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/breweries-wineries-hop-yard.zip) |
+| Cellar Door | Elegant multi-page theme for wineries with a tasting request builder and prices | [breweries-wineries-cellar-door.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/breweries-wineries-cellar-door.zip) |
+| Barrel House | Dark, rustic landing page for brewpubs with a private event estimate and deposit | [breweries-wineries-barrel-house.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/breweries-wineries-barrel-house.zip) |
+| Vine Club | Soft landing page for wine clubs with a club picker, prices and perks | [breweries-wineries-vine-club.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/breweries-wineries-vine-club.zip) |
+| Can Release | Loud landing page for small-batch breweries with a release countdown and pre-orders | [breweries-wineries-can-release.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/breweries-wineries-can-release.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.

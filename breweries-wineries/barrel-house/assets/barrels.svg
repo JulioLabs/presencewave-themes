@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Barrels stacked in a warm, low-lit room">
+  <rect width="600" height="420" rx="16" fill="#2a221d"/>
+  <path d="M0 320h600v100H0z" fill="#221b17"/>
+  <g fill="#f2b46b" opacity="0.9"><circle cx="110" cy="60" r="10"/><circle cx="300" cy="50" r="10"/><circle cx="490" cy="60" r="10"/></g>
+  <g stroke="#6b4a2f" stroke-width="2"><path d="M110 0v50M300 0v40M490 0v50"/></g>
+  <g fill="none" stroke="#f2b46b" opacity="0.12" stroke-width="60"><circle cx="110" cy="60" r="40"/><circle cx="300" cy="50" r="40"/><circle cx="490" cy="60" r="40"/></g>
+  <g stroke="#1c1714" stroke-width="3">
+    <g transform="translate(70 200)"><ellipse cx="80" cy="60" rx="80" ry="62" fill="#8a5a36"/><ellipse cx="80" cy="60" rx="52" ry="40" fill="#a26b40"/><path d="M28 60h104M80 20v80" stroke="#6b4a2f"/><ellipse cx="80" cy="60" rx="80" ry="62" fill="none" stroke="#c8743a" stroke-width="5"/></g>
+    <g transform="translate(230 200)"><ellipse cx="80" cy="60" rx="80" ry="62" fill="#8a5a36"/><ellipse cx="80" cy="60" rx="52" ry="40" fill="#a26b40"/><path d="M28 60h104M80 20v80" stroke="#6b4a2f"/><ellipse cx="80" cy="60" rx="80" ry="62" fill="none" stroke="#c8743a" stroke-width="5"/></g>
+    <g transform="translate(390 200)"><ellipse cx="80" cy="60" rx="80" ry="62" fill="#8a5a36"/><ellipse cx="80" cy="60" rx="52" ry="40" fill="#a26b40"/><path d="M28 60h104M80 20v80" stroke="#6b4a2f"/><ellipse cx="80" cy="60" rx="80" ry="62" fill="none" stroke="#c8743a" stroke-width="5"/></g>
+    <g transform="translate(150 92)"><ellipse cx="80" cy="60" rx="80" ry="62" fill="#7a4e2f"/><ellipse cx="80" cy="60" rx="52" ry="40" fill="#946238"/><path d="M28 60h104M80 20v80" stroke="#6b4a2f"/><ellipse cx="80" cy="60" rx="80" ry="62" fill="none" stroke="#c8743a" stroke-width="5"/></g>
+    <g transform="translate(310 92)"><ellipse cx="80" cy="60" rx="80" ry="62" fill="#7a4e2f"/><ellipse cx="80" cy="60" rx="52" ry="40" fill="#946238"/><path d="M28 60h104M80 20v80" stroke="#6b4a2f"/><ellipse cx="80" cy="60" rx="80" ry="62" fill="none" stroke="#c8743a" stroke-width="5"/></g>
+  </g>
+</svg>

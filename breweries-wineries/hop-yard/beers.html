@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our beers | Tall Pines Brewing Co.</title>
+  <meta name="description" content="Every beer on tap at Tall Pines Brewing Co., with styles, strength and cans to go.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="age-gate" data-age-gate hidden role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-card">
+      <img src="assets/mark.svg" alt="" width="56" height="56">
+      <h2 id="age-title">Are you 21 or older?</h2>
+      <p>You need to be of legal drinking age to visit this site.</p>
+      <div class="age-actions"><button class="button" type="button" data-age-yes>Yes, I'm 21+</button><button class="button button-outline" type="button" data-age-no>Not yet</button></div>
+      <p class="age-note" data-age-note aria-live="polite"></p>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Tall Pines<small>Brewing Co.</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="beers.html" aria-current="page">Our beers</a>
+        <a href="events.html">Events</a>
+        <a href="index.html#visit">Visit</a>
+        <a class="button button-small" href="events.html#party">Book a party</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Our beers</p>
+        <h1>Brewed here, poured fresh.</h1>
+        <p class="lead">Six year-round beers and a rotating handful of seasonals and experiments. Ask for a taste of anything before you order.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Year-round and seasonal</p><h2>Everything on the board.</h2></div>
+        <div class="beer-grid" data-beer-list></div>
+        <p class="fine-print">Pints are 16 oz unless noted; stronger beers come in 10 oz pours. Ask the bar about gluten and allergens.</p>
+      </div>
+    </section>
+
+    <section class="taps-band" id="cans">
+      <div class="container visit-grid">
+        <div>
+          <p class="eyebrow">Cans to go</p>
+          <h2>Take a four-pack home.</h2>
+          <p>Hazy Pines, Foundry Lager and the current seasonal come in 16 oz cans from the fridge by the door. Crowlers of any tap are filled to order.</p>
+          <ul class="check-list"><li>Four-packs from $16</li><li>32 oz crowlers from $12</li><li>21+ with a valid ID to buy</li></ul>
+        </div>
+        <div class="visit-card">
+          <h3>Can release days</h3>
+          <p>New cans land on Saturdays at 11. The Tap Sheet tells you which beer, how many per person and when, every Thursday.</p>
+          <a class="button" href="index.html#visit">Join the Tap Sheet</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Tall Pines<small>Brewing Co.</small></span></a>
+        <p>Small-batch beer brewed in Riverton.<br>48 Foundry Lane · (555) 012-4470</p>
+      </div>
+      <div><h3>Drink</h3><p><a href="index.html#taps">On tap now</a><br><a href="beers.html">Our beers</a><br><a href="beers.html#cans">Cans to go</a></p></div>
+      <div><h3>Visit</h3><p><a href="events.html">Events</a><br><a href="events.html#party">Private parties</a><br><a href="index.html#visit">Hours and directions</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Tall Pines Brewing Co. · 21+ with ID · Please drink responsibly.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+/* Brand: change these to restyle the whole theme */
+:root {
+  --wine: #5b1f2e;
+  --wine-dark: #401520;
+  --gold: #c9a45c;
+  --gold-dark: #8f6f2e;
+  --parchment: #f6efe4;
+  --blush: #efe1db;
+  --ink: #2a1c1f;
+  --text: #4a3b3d;
+  --muted: #74656a;
+  --paper: #fcf9f4;
+  --white: #ffffff;
+  --line: #e6dcd2;
+  --radius: 4px;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Jost", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--text); font-family: var(--font-body); font-size: 17px; line-height: 1.7; }
+body.gated { overflow: hidden; }
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+p { margin: 0 0 16px; }
+.container { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 16px; top: 16px; z-index: 100; background: var(--ink); color: var(--white); padding: 10px 14px; }
+.full { grid-column: 1 / -1; }
+h1, h2, h3 { font-family: var(--font-display); color: var(--ink); line-height: 1.08; margin: 0 0 16px; font-weight: 600; text-wrap: balance; }
+h1 { font-size: clamp(46px, 6vw, 78px); }
+h1 em { color: var(--wine); }
+h2 { font-size: clamp(34px, 4vw, 52px); }
+h3 { font-size: 27px; }
+section { padding: 96px 0; }
+.eyebrow { font-weight: 500; font-size: 13px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 16px; }
+.lead { font-size: 19px; max-width: 540px; }
+.section-head { max-width: 680px; margin-bottom: 40px; }
+.fine-print { margin: 24px 0 0; font-size: 15px; color: var(--muted); }
+.fine-print a { display: inline-block; padding: 10px 0; }
+
+/* Buttons */
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 28px; border: 1px solid var(--wine); border-radius: var(--radius); background: var(--wine); color: var(--white); font: 500 15px var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: background 0.2s, color 0.2s; }
+.button:hover { background: var(--wine-dark); border-color: var(--wine-dark); }
+.button-small { min-height: 44px; padding: 8px 18px; font-size: 13px; }
+.button-outline { background: transparent; color: var(--wine); }
+.button-outline:hover { color: var(--white); }
+.button-gold { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.button-gold:hover { background: #b8914a; border-color: #b8914a; }
+:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 3px; }
+
+/* Age check */
+.age-gate { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 20px; background: rgba(42, 28, 31, 0.9); }
+.age-gate[hidden] { display: none; }
+.age-card { width: min(460px, 100%); padding: 40px 30px; background: var(--paper); text-align: center; border-top: 4px solid var(--gold); }
+.age-card img { margin: 0 auto 18px; }
+.age-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 22px; }
+.age-note { min-height: 1.6em; margin: 16px 0 0; color: var(--wine); }
+
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 20; background: rgba(252, 249, 244, 0.97); border-bottom: 1px solid var(--line); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 84px; gap: 20px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font: 600 28px/1 var(--font-display); color: var(--ink); }
+.brand small { display: block; margin-top: 4px; font: 500 12px/1.4 var(--font-body); letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+.primary-nav { display: flex; align-items: center; gap: 28px; }
+.primary-nav a:not(.button) { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-size: 15px; letter-spacing: 0.06em; }
+.primary-nav a:not(.button):hover, .primary-nav a[aria-current="page"] { color: var(--wine); }
+.menu-toggle { display: none; width: 46px; height: 46px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); cursor: pointer; }
+.menu-toggle span { display: block; width: 20px; height: 1.5px; margin: 5px auto; background: var(--ink); }
+
+/* Hero */
+.hero { padding: 72px 0 96px; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 60px; align-items: center; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+.page-hero { background: var(--wine); color: #ead7d6; padding: 80px 0; }
+.page-hero h1 { color: var(--white); }
+.page-hero .eyebrow { color: var(--gold); }
+
+/* Tasting builder */
+.tasting-band { background: var(--parchment); }
+.tasting-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.builder { display: grid; gap: 24px; padding: 30px; background: var(--white); border: 1px solid var(--line); }
+.builder fieldset { border: 0; margin: 0; padding: 0; }
+.builder legend, .party { font-weight: 500; letter-spacing: 0.06em; color: var(--ink); margin-bottom: 10px; }
+.party select { max-width: 160px; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.choice { position: relative; display: inline-flex; align-items: center; min-height: 46px; padding: 10px 14px; border: 1px solid #d8c9bb; border-radius: var(--radius); font-size: 15px; cursor: pointer; }
+.choice input, .tasting input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.choice:has(input:checked) { background: var(--wine); border-color: var(--wine); color: var(--white); }
+.choice:has(input:focus-visible), .tasting:has(input:focus-visible) { outline: 2px solid var(--gold-dark); outline-offset: 2px; }
+.tastings { display: grid; gap: 10px; }
+.tasting { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 16px; padding: 16px 18px; border: 1px solid #d8c9bb; border-radius: var(--radius); cursor: pointer; }
+.tasting:has(input:checked) { border-color: var(--wine); box-shadow: inset 4px 0 0 var(--wine); background: #fbf4f1; }
+.tasting-name { font: 600 22px/1.2 var(--font-display); color: var(--ink); }
+.tasting-price { font: 600 22px/1.2 var(--font-display); color: var(--wine); }
+.tasting-price small { font: 400 13px var(--font-body); color: var(--muted); }
+.tasting-about { grid-column: 1 / -1; font-size: 15px; color: var(--muted); }
+.summary { position: sticky; top: 110px; padding: 32px; background: var(--wine); color: #ead7d6; }
+.summary h3 { color: var(--white); font-size: 34px; }
+.summary-tag { font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+.summary-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 20px 0; padding: 18px 0; border-top: 1px solid #7a3a48; border-bottom: 1px solid #7a3a48; }
+.summary-facts dt { font-size: 13px; color: #c9a9ab; }
+.summary-facts dd { margin: 0; font: 600 23px/1.2 var(--font-display); color: var(--white); }
+
+/* Club, reviews, wines */
+.club-band { background: var(--wine-dark); color: #dfc9c9; }
+.club-band h2 { color: var(--white); }
+.club-band .eyebrow { color: var(--gold); }
+.club-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.club-facts { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; padding: 0; margin: 0; background: #6a2f3c; }
+.club-facts li { padding: 26px; background: var(--wine-dark); font-size: 15px; }
+.club-facts strong { display: block; font: 600 38px/1.1 var(--font-display); color: var(--gold); }
+.review-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; }
+.review-grid blockquote { margin: 0; padding-top: 22px; border-top: 1px solid var(--gold); }
+.review-grid p { font: 500 italic 24px/1.4 var(--font-display); color: var(--ink); }
+.review-grid footer { font-size: 14px; color: var(--muted); }
+.filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 30px; }
+.filter button { min-height: 44px; padding: 8px 18px; border: 1px solid #d8c9bb; border-radius: var(--radius); background: var(--white); color: var(--ink); font: 500 15px var(--font-body); cursor: pointer; }
+.filter button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--white); }
+.wine-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.wine { padding: 28px; background: var(--white); border: 1px solid var(--line); border-top: 5px solid var(--wine); }
+.wine-white { border-top-color: #d9c27a; }
+.wine-rose { border-top-color: #e3a3a0; }
+.wine-sparkling { border-top-color: var(--gold); }
+.wine-meta { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 8px; }
+.wine-price { margin: 0; font: 600 26px var(--font-display); color: var(--wine); }
+.wine-price small { font: 400 14px var(--font-body); color: var(--muted); }
+
+/* Visit and forms */
+.visit-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.hours { display: grid; gap: 8px; margin: 0 0 22px; }
+.hours div { display: flex; justify-content: space-between; max-width: 380px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.hours dt { color: var(--ink); font-weight: 500; }
+.hours dd { margin: 0; }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { padding: 16px 0; font: 600 22px var(--font-display); color: var(--ink); cursor: pointer; }
+.request-band { background: var(--blush); }
+.form-grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 56px; align-items: start; }
+.card-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-content: start; padding: 32px; background: var(--white); }
+label { display: grid; gap: 7px; align-content: start; font-weight: 500; font-size: 15px; color: var(--ink); }
+input, select, textarea { width: 100%; min-height: 50px; padding: 11px 14px; border: 1px solid #d8c9bb; border-radius: var(--radius); background: var(--white); color: var(--ink); font: 400 16px var(--font-body); }
+input[readonly] { background: var(--parchment); }
+textarea { min-height: 110px; resize: vertical; }
+.form-note { min-height: 1.6em; margin: 0; color: var(--wine); }
+
+/* Footer */
+.site-footer { background: var(--ink); color: #c4b5b5; padding: 64px 0 28px; }
+.footer-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) repeat(2, minmax(0, 1fr)); gap: 40px; }
+.footer-grid .brand { color: var(--white); margin-bottom: 14px; }
+.footer-grid .brand small { color: #c4b5b5; }
+.footer-grid .brand img { background: var(--paper); border-radius: 50%; }
+.footer-grid > div > h3 { color: var(--white); font-size: 22px; }
+.footer-grid p a { display: inline-block; min-width: 44px; padding: 6px 0; }
+.footer-bottom { display: flex; justify-content: space-between; gap: 16px; margin-top: 36px; padding-top: 22px; border-top: 1px solid #4a383b; font-size: 14px; }
+.footer-bottom p { margin: 0; }
+
+@media (max-width: 1000px) {
+  .hero-grid, .form-grid, .tasting-grid, .club-grid, .visit-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .summary { position: static; }
+  .wine-grid, .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  .menu-toggle { display: block; }
+  .primary-nav { display: none; position: absolute; top: 84px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: 12px 20px 22px; background: var(--paper); border-bottom: 1px solid var(--line); }
+  .primary-nav.open { display: flex; }
+  .primary-nav .button { margin-top: 10px; }
+}
+@media (max-width: 640px) {
+  section { padding: 64px 0; }
+  .hero { padding: 40px 0 60px; }
+  .wine-grid, .review-grid, .card-form, .footer-grid { grid-template-columns: minmax(0, 1fr); }
+  .builder, .summary, .card-form { padding: 20px; }
+  .brand { font-size: 24px; white-space: nowrap; }
+  .wide-only { display: none; }
+  .brand small { letter-spacing: 0.08em; }
+  .footer-bottom { flex-direction: column; }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" role="img" aria-label="Three bold beer cans with lightning bolts">
+  <rect width="560" height="460" fill="#111111"/>
+  <g stroke="#2a2a2a" stroke-width="2"><path d="M0 60h560M0 140h560M0 220h560M0 300h560M0 380h560"/></g>
+  <g stroke="#111111" stroke-width="4" stroke-linejoin="round">
+    <g transform="translate(70 110) rotate(-8 70 140)"><rect width="140" height="260" rx="18" fill="#ffe14d"/><rect y="0" width="140" height="22" rx="10" fill="#d8d8d8"/><path d="M76 70l-30 56h24l-10 50 34-62H70z" fill="#111111"/></g>
+    <g transform="translate(210 80)"><rect width="140" height="280" rx="18" fill="#ff4f8b"/><rect y="0" width="140" height="22" rx="10" fill="#d8d8d8"/><circle cx="70" cy="140" r="44" fill="#ffffff"/><circle cx="70" cy="140" r="26" fill="none" stroke="#111111" stroke-width="6"/><circle cx="70" cy="140" r="9" fill="#ff4f8b"/></g>
+    <g transform="translate(350 110) rotate(8 70 140)"><rect width="140" height="260" rx="18" fill="#7af0c8"/><rect y="0" width="140" height="22" rx="10" fill="#d8d8d8"/><path d="M30 120c20-30 60-30 80 0s-60 30-80 60" fill="none" stroke="#111111" stroke-width="8" stroke-linecap="round"/></g>
+  </g>
+  <g fill="#ffe14d"><path d="M40 40l10 20-20-4z"/><path d="M510 60l8 18-18-2z"/><path d="M500 400l12 16-20 0z"/></g>
+</svg>

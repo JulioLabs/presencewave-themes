@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit | Larkfield Vineyards</title>
+  <meta name="description" content="Hours, directions, groups and the wine club at the Larkfield tasting room.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="age-gate" data-age-gate hidden role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-card">
+      <img src="assets/mark.svg" alt="" width="56" height="56">
+      <h2 id="age-title">Welcome. Are you 21 or older?</h2>
+      <p>You need to be of legal drinking age to visit this site.</p>
+      <div class="age-actions"><button class="button" type="button" data-age-yes>Yes, I'm 21+</button><button class="button button-outline" type="button" data-age-no>Not yet</button></div>
+      <p class="age-note" data-age-note aria-live="polite"></p>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Larkfield<small>Vineyards<span class="wide-only"> &amp; Tasting Room</span></small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="wines.html">Our wines</a>
+        <a href="visit.html" aria-current="page">Visit</a>
+        <a href="index.html#club">Wine club</a>
+        <a class="button button-small" href="index.html#tasting">Plan a tasting</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Visit</p>
+        <h1>Twenty minutes from town, a world away.</h1>
+        <p class="lead">Seated tastings on the terrace or by the fire, and a picnic lawn for after.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container visit-grid">
+        <div>
+          <h2>Hours</h2>
+          <dl class="hours">
+            <div><dt>Thursday–Friday</dt><dd>12pm–6pm</dd></div>
+            <div><dt>Saturday</dt><dd>11am–7pm</dd></div>
+            <div><dt>Sunday</dt><dd>11am–5pm</dd></div>
+          </dl>
+          <p>1120 Larkfield Road, Oak Valley · (555) 016-2290<br>The last tasting starts an hour before we close.</p>
+        </div>
+        <div class="faq">
+          <h2>Good to know</h2>
+          <details open><summary>Do I need a booking?</summary><p>Walk-ins are welcome when there's room, but weekends fill up. A request gets you a table.</p></details>
+          <details><summary>Can I bring children or dogs?</summary><p>Yes to both on the lawn. Only guests 21 and over can taste, and we check ID.</p></details>
+          <details><summary>Is there food?</summary><p>Cheese and charcuterie boards from $18, or bring a picnic for the lawn.</p></details>
+          <details><summary>How do I get home?</summary><p>Please plan a driver or a ride. We're happy to call a local taxi for you.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="request-band" id="groups">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Groups and events</p>
+          <h2>Birthdays, team outings and small weddings.</h2>
+          <p>The barrel room seats 40 and the terrace 80. Tell us what you're planning and we'll send dates and a quote.</p>
+        </div>
+        <form class="card-form" data-contact-form="We'll send dates and a quote within two days.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Date<input name="date" type="date"></label>
+          <label>Guests<input name="guests" type="number" min="9" max="80" value="12"></label>
+          <label class="full">What are you planning?<textarea name="message" placeholder="A birthday tasting, a team outing, a rehearsal dinner"></textarea></label>
+          <button class="button full" type="submit">Send my request</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="club-band" id="club">
+      <div class="container club-grid">
+        <div>
+          <p class="eyebrow">The Larkfield Club</p>
+          <h2>Ask us about joining on your next visit.</h2>
+          <p>Or email the tasting room and we'll send the details. No joining fee; pause or leave any time.</p>
+        </div>
+        <ul class="club-facts">
+          <li><strong>3 or 6</strong>bottles a shipment</li>
+          <li><strong>15%</strong>off every bottle</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Larkfield<small>Vineyards<span class="wide-only"> &amp; Tasting Room</span></small></span></a>
+        <p>Estate wines from the hills above Oak Valley.<br>1120 Larkfield Road, Oak Valley · (555) 016-2290</p>
+      </div>
+      <div><h3>Wines</h3><p><a href="wines.html">All wines</a><br><a href="index.html#club">Wine club</a><br><a href="wines.html#notes">Tasting notes</a></p></div>
+      <div><h3>Visit</h3><p><a href="index.html#tasting">Plan a tasting</a><br><a href="visit.html">Hours and directions</a><br><a href="visit.html#groups">Groups and events</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Larkfield Vineyards · 21+ with ID · Please drink responsibly.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

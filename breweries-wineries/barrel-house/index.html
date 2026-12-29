@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Copper Barrel Brewpub | House beer, wood-fired food and private parties in Millbrook</title>
+  <meta name="description" content="Barrel House is a dark, rustic one-page theme for brewpubs, with a private event estimate that shows a price range and the deposit.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="age-gate" data-age-gate hidden role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-card">
+      <img src="assets/mark.svg" alt="" width="56" height="56">
+      <h2 id="age-title">Pull up a stool. Are you 21 or older?</h2>
+      <p>You need to be of legal drinking age to visit this site.</p>
+      <div class="age-actions"><button class="button" type="button" data-age-yes>Yes, I'm 21+</button><button class="button button-ghost" type="button" data-age-no>Not yet</button></div>
+      <p class="age-note" data-age-note aria-live="polite"></p>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Copper Barrel<small>Brewpub · Millbrook</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#menu">Menu</a>
+        <a href="#events">Parties</a>
+        <a href="#visit">Visit</a>
+        <a class="button button-small" href="#estimate">Plan a party</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Brewed in the back, cooked in the fire</p>
+          <h1>House beer. Wood-fired food. A long table for your crowd.</h1>
+          <p class="lead">Eight house beers, a kitchen built around a wood oven and a barrel room that seats sixty. Walk in for dinner, or book the room for your party.</p>
+          <div class="hero-actions">
+            <a class="button" href="#estimate">Price a party</a>
+            <a class="button button-ghost" href="#menu">See the menu</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/barrels.svg" alt="" width="600" height="420"></div>
+      </div>
+    </section>
+
+    <section class="menu-band" id="menu">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Tonight</p><h2>Something to eat, something to pour.</h2></div>
+        <div class="menu-grid">
+          <div>
+            <h3>From the oven</h3>
+            <ul class="menu-list">
+              <li><span>Smoked brisket flatbread</span><span>$16</span></li>
+              <li><span>Wood-fired wings, stout glaze</span><span>$14</span></li>
+              <li><span>Mushroom and fontina pizza</span><span>$17</span></li>
+              <li><span>Pretzel with beer cheese</span><span>$11</span></li>
+              <li><span>Charred carrots, hot honey</span><span>$9</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>On tap</h3>
+            <ul class="menu-list">
+              <li><span>Millbrook Amber <small>5.2%</small></span><span>$7</span></li>
+              <li><span>Barrel Room Red <small>6.0%</small></span><span>$8</span></li>
+              <li><span>Kettle Smoke Porter <small>5.8%</small></span><span>$7</span></li>
+              <li><span>Old Mill Lager <small>4.6%</small></span><span>$6</span></li>
+              <li><span>Bourbon Barrel Stout <small>10.5%, 10 oz</small></span><span>$10</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="fine-print">Prices and dishes are examples. Tell your server about allergies.</p>
+      </div>
+    </section>
+
+    <section class="estimate-band" id="estimate">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Private parties</p>
+          <h2>What would your party cost?</h2>
+          <p>Choose a room, the food and how long you'd like it. You'll see a price range and the deposit that holds the date.</p>
+        </div>
+        <div class="estimate-grid">
+          <form class="estimator" data-estimator>
+            <label>How many guests?<input name="guests" type="number" min="10" max="150" step="5" value="30" inputmode="numeric"></label>
+            <fieldset><legend>Room</legend><div class="options" data-rooms></div></fieldset>
+            <fieldset><legend>Food</legend><div class="options" data-foods></div></fieldset>
+            <fieldset><legend>How long?</legend><div class="choices">
+              <label class="choice"><input type="radio" name="hours" value="2">2 hours</label>
+              <label class="choice"><input type="radio" name="hours" value="3" checked>3 hours</label>
+              <label class="choice"><input type="radio" name="hours" value="4">4 hours</label>
+            </div></fieldset>
+          </form>
+          <div class="estimate" data-estimate aria-live="polite"></div>
+        </div>
+        <p class="fine-print">Prices are examples, before tax and gratuity. Drinks are ordered from the bar on the night; the range includes two drinks a guest. Guests drinking alcohol must be 21+ with ID.</p>
+      </div>
+    </section>
+
+    <section class="request-band" id="events">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Hold the date</p>
+          <h2>Send us your party.</h2>
+          <p>Your estimate is filled in. We'll reply within a day with the dates we have and a final quote.</p>
+          <ul class="check-list"><li>Birthdays, rehearsal dinners and work parties</li><li>Your own bartender and a beer list for the night</li><li>A deposit holds the date; it comes off the bill</li></ul>
+        </div>
+        <form class="card-form" data-contact-form="We'll reply within a day with dates and a quote.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+          <label>Date<input name="date" type="date"></label>
+          <label class="full">Your estimate<input name="estimate" data-estimate-summary readonly></label>
+          <label class="full">Tell us about it<textarea name="message" placeholder="The occasion, a time, any dietary needs"></textarea></label>
+          <button class="button full" type="submit">Send my party request</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container visit-grid">
+        <div>
+          <p class="eyebrow">Visit</p>
+          <h2>On the corner of Mill and Fifth.</h2>
+          <p>200 Mill Street, Millbrook · (555) 013-8810<br>Street parking, and a lot behind the pub after 5.</p>
+        </div>
+        <dl class="hours">
+          <div><dt>Monday</dt><dd>Closed</dd></div>
+          <div><dt>Tue–Thu</dt><dd>4pm–10pm</dd></div>
+          <div><dt>Fri–Sat</dt><dd>12pm–midnight</dd></div>
+          <div><dt>Sunday</dt><dd>12pm–9pm</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Copper Barrel<small>Brewpub · Millbrook</small></span></a>
+      <p>© <span data-year></span> Copper Barrel Brewpub · 21+ with ID · Please drink responsibly.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

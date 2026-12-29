@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-label="A wooden crate of wine bottles with a ribbon">
+  <rect width="560" height="440" rx="200" fill="#efe0e4"/>
+  <circle cx="420" cy="110" r="46" fill="#f8d9a8"/>
+  <g stroke="#3d2a33" stroke-width="3" stroke-linejoin="round">
+    <path d="M150 120h34v40c14 10 18 24 18 40v130h-70V200c0-16 4-30 18-40z" fill="#7b3f61"/>
+    <path d="M226 100h34v50c14 10 18 24 18 40v140h-70V190c0-16 4-30 18-40z" fill="#c7d6b8"/>
+    <path d="M302 120h34v40c14 10 18 24 18 40v130h-70V200c0-16 4-30 18-40z" fill="#e8a7a0"/>
+    <path d="M378 130h34v40c14 10 18 24 18 40v120h-70V210c0-16 4-30 18-40z" fill="#5b2a45"/>
+    <rect x="110" y="260" width="340" height="110" rx="8" fill="#c9a27a"/>
+    <path d="M110 300h340M110 336h340" stroke="#a37d58"/>
+  </g>
+  <g fill="#fbf6f2" stroke="#3d2a33" stroke-width="2"><rect x="144" y="236" width="46" height="30" rx="4"/><rect x="220" y="226" width="46" height="30" rx="4"/><rect x="296" y="236" width="46" height="30" rx="4"/><rect x="372" y="244" width="46" height="30" rx="4"/></g>
+  <g stroke="#3d2a33" stroke-width="2.5"><rect x="230" y="306" width="100" height="40" rx="6" fill="#fbf6f2"/><path d="M246 320h68M246 332h44" stroke="#7b3f61"/></g>
+</svg>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Willow Bend Wine Club | Small-lot wines, chosen for you</title>
+  <meta name="description" content="Vine Club is a soft one-page theme for winery wine clubs, with a club picker that shows the price per shipment and per year, with member perks.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="age-gate" data-age-gate hidden role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-card">
+      <img src="assets/mark.svg" alt="" width="56" height="56">
+      <h2 id="age-title">Before you come in: are you 21 or older?</h2>
+      <p>You need to be of legal drinking age to visit this site.</p>
+      <div class="age-actions"><button class="button" type="button" data-age-yes>Yes, I'm 21+</button><button class="button button-outline" type="button" data-age-no>Not yet</button></div>
+      <p class="age-note" data-age-note aria-live="polite"></p>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Willow Bend<small>Wine Club</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#how">How it works</a>
+        <a href="#perks">Perks</a>
+        <a href="#questions">Questions</a>
+        <a class="button button-small" href="#picker">Build my club</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">The Willow Bend Wine Club</p>
+          <h1>Our best small lots, set aside for you.</h1>
+          <p class="lead">Every few months our winemaker packs a box of wines we only make a few barrels of, with notes on each and what to cook with them. You choose the size, the mix and how often.</p>
+          <div class="hero-actions">
+            <a class="button" href="#picker">Build my club</a>
+            <a class="button button-outline" href="#perks">See the perks</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/crate.svg" alt="" width="560" height="440"></div>
+      </div>
+    </section>
+
+    <section class="steps" id="how">
+      <div class="container">
+        <ol class="step-grid">
+          <li><h3>Choose your box</h3><p>Three, six or twelve bottles, red, white or a mix.</p></li>
+          <li><h3>We pack it</h3><p>Small lots and library wines, with tasting notes and recipes.</p></li>
+          <li><h3>Pick up or ship</h3><p>Collect it at a members' pickup party, or have it shipped where your state allows.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="picker-band" id="picker">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Build your club</p>
+          <h2>Your box, your price.</h2>
+          <p>Bigger boxes get a bigger discount. You'll see the price of each shipment, the year, and the perks that come with it.</p>
+        </div>
+        <div class="picker-grid">
+          <form class="picker" data-picker>
+            <fieldset><legend>Bottles in each box</legend><div class="choices">
+              <label class="choice"><input type="radio" name="bottles" value="3">3 bottles</label>
+              <label class="choice"><input type="radio" name="bottles" value="6" checked>6 bottles</label>
+              <label class="choice"><input type="radio" name="bottles" value="12">12 bottles</label>
+            </div></fieldset>
+            <fieldset><legend>The mix</legend><div class="choices">
+              <label class="choice"><input type="radio" name="mix" value="red">All red</label>
+              <label class="choice"><input type="radio" name="mix" value="white">White and rosé</label>
+              <label class="choice"><input type="radio" name="mix" value="mixed" checked>A bit of everything</label>
+            </div></fieldset>
+            <fieldset><legend>How often</legend><div class="choices">
+              <label class="choice"><input type="radio" name="often" value="6">Every 2 months</label>
+              <label class="choice"><input type="radio" name="often" value="4" checked>4 times a year</label>
+              <label class="choice"><input type="radio" name="often" value="2">Twice a year</label>
+            </div></fieldset>
+          </form>
+          <div class="result" data-result aria-live="polite"></div>
+        </div>
+        <p class="fine-print">Prices are examples, before tax and shipping. You can pause, change or leave the club between shipments. Members must be 21+; an adult signs for every delivery.</p>
+      </div>
+    </section>
+
+    <section class="perks" id="perks">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Member perks</p><h2>More than a box of wine.</h2></div>
+        <div class="perk-grid">
+          <article><h3>Free tastings</h3><p>For you and a guest, every visit to the tasting room.</p></article>
+          <article><h3>Pickup parties</h3><p>Collect your box with food, music and the new releases poured.</p></article>
+          <article><h3>Members first</h3><p>Small lots and library wines before anyone else, at member prices.</p></article>
+          <article><h3>Off every bottle</h3><p>Your club discount on every bottle you buy, all year.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="join-band" id="join">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Join</p>
+          <h2>Ask to join, and we'll set it up with you.</h2>
+          <p>Your choices are filled in. We'll email you within two days to confirm the box, where it goes and how you'd like to pay. Nothing is charged until you confirm.</p>
+        </div>
+        <form class="card-form" data-contact-form="We'll email you within two days to set up your club.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="full">Your club<input name="club" data-club-summary readonly></label>
+          <label class="full">Pickup or shipping<select name="delivery"><option>Pick up at the tasting room</option><option>Ship to my address</option></select></label>
+          <label class="full">Anything we should know?<textarea name="message" placeholder="Wines you love, wines you don't, a gift for someone"></textarea></label>
+          <button class="button full" type="submit">Ask to join</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="questions">
+      <div class="container faq-grid">
+        <div><p class="eyebrow">Questions</p><h2>Good to know.</h2></div>
+        <div class="faq">
+          <details open><summary>Can I skip a shipment?</summary><p>Yes. Tell us a week before it's packed and we'll hold it, or swap a wine you don't like.</p></details>
+          <details><summary>Do you ship to my state?</summary><p>Only to states where we're allowed to, and an adult 21 or older has to sign. Ask us and we'll check.</p></details>
+          <details><summary>Can I give it as a gift?</summary><p>Yes, for one shipment or a whole year. Put the name of the person in the note.</p></details>
+          <details><summary>How do I leave?</summary><p>Email us before the next shipment. There's no fee and no minimum.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Willow Bend<small>Wine Club</small></span></a>
+      <p>Willow Bend Winery · 77 Orchard Hill Road, Cedar Falls · (555) 019-6620</p>
+      <p>© <span data-year></span> · 21+ · Please drink responsibly · Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" role="img" aria-label="Rows of vines on rolling hills at sunset">
+  <rect width="600" height="460" rx="6" fill="#f3e6d4"/>
+  <circle cx="420" cy="150" r="70" fill="#e7c48a"/>
+  <path d="M0 250c120-60 240-60 340-20s180 30 260-10v240H0z" fill="#c9b08a"/>
+  <path d="M0 300c140-50 300-40 420 0s130 10 180-10v170H0z" fill="#8c6a4f"/>
+  <path d="M0 350c160-40 320-30 600 10v100H0z" fill="#5b1f2e"/>
+  <g stroke="#f3e6d4" stroke-width="2" opacity="0.55" fill="none">
+    <path d="M40 460c40-60 90-100 160-120M140 460c40-60 100-100 180-118M260 460c30-60 90-98 170-112M380 460c20-56 80-92 160-104"/>
+  </g>
+  <g stroke="#5b1f2e" stroke-width="2" fill="none" opacity="0.6"><path d="M60 296c40-18 90-26 140-24M180 286c50-14 100-16 150-8M320 290c40-6 80-2 120 8"/></g>
+  <path d="M470 80l2-30M478 82l14-24" stroke="#b08a43" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+</svg>

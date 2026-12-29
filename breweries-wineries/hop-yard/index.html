@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tall Pines Brewing Co. | Fresh beer and a taproom in Riverton</title>
+  <meta name="description" content="Hop Yard is a bright multi-page theme for craft breweries and taprooms, with a filterable tap list and a flight builder that shows the flight and its price.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="age-gate" data-age-gate hidden role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-card">
+      <img src="assets/mark.svg" alt="" width="56" height="56">
+      <h2 id="age-title">Are you 21 or older?</h2>
+      <p>You need to be of legal drinking age to visit this site.</p>
+      <div class="age-actions"><button class="button" type="button" data-age-yes>Yes, I'm 21+</button><button class="button button-outline" type="button" data-age-no>Not yet</button></div>
+      <p class="age-note" data-age-note aria-live="polite"></p>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Tall Pines<small>Brewing Co.</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="beers.html">Our beers</a>
+        <a href="events.html">Events</a>
+        <a href="index.html#visit">Visit</a>
+        <a class="button button-small" href="events.html#party">Book a party</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Brewery and taproom</p>
+          <h1>Fresh beer, brewed twenty steps from your table.</h1>
+          <p class="lead">Twelve taps, a big patio, food trucks most nights and trivia on Tuesdays. Dogs and families welcome until 8.</p>
+          <div class="hero-actions">
+            <a class="button" href="#taps">See what's on tap</a>
+            <a class="button button-outline" href="events.html">This week's events</a>
+          </div>
+          <ul class="hero-proof">
+            <li><strong>12</strong> beers on tap</li>
+            <li><strong>Open</strong> Wed–Sun from 3pm</li>
+            <li><strong>4.8 ★</strong> on reviews</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/taproom.svg" alt="" width="600" height="480"></div>
+      </div>
+    </section>
+
+    <section class="taps-band" id="taps">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">On tap now</p>
+          <h2>Pick a style, then build a flight.</h2>
+          <p>Filter the tap list, tap “Add to flight” on up to four beers, and see your flight and its price. Order it at the bar.</p>
+        </div>
+        <div class="tap-tools">
+          <div class="filter" role="group" aria-label="Style" data-filter="style">
+            <button type="button" aria-pressed="true" data-value="all">All</button>
+            <button type="button" aria-pressed="false" data-value="hoppy">Hoppy</button>
+            <button type="button" aria-pressed="false" data-value="crisp">Crisp</button>
+            <button type="button" aria-pressed="false" data-value="sour">Sour and fruity</button>
+            <button type="button" aria-pressed="false" data-value="dark">Dark</button>
+          </div>
+          <div class="filter" role="group" aria-label="Strength" data-filter="strength">
+            <button type="button" aria-pressed="true" data-value="all">Any strength</button>
+            <button type="button" aria-pressed="false" data-value="light">Under 5%</button>
+            <button type="button" aria-pressed="false" data-value="mid">5–7%</button>
+            <button type="button" aria-pressed="false" data-value="strong">Over 7%</button>
+          </div>
+        </div>
+        <div class="taps-grid">
+          <div class="tap-list" data-tap-list aria-live="polite"></div>
+          <aside class="flight" data-flight aria-live="polite"></aside>
+        </div>
+        <p class="fine-print">Prices and beers are examples. 21+ with a valid ID. Please drink responsibly.</p>
+      </div>
+    </section>
+
+    <section id="events">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">This week</p><h2>Something on most nights.</h2></div>
+        <div class="event-grid">
+          <article class="event"><p class="event-date"><strong>Tue</strong> 7pm</p><h3>Taproom trivia</h3><p>Teams of up to six. Winners drink free for the next round.</p></article>
+          <article class="event"><p class="event-date"><strong>Thu</strong> 5pm</p><h3>Food truck night</h3><p>Tacos from Casa Verde and a new pale ale on the first tap.</p></article>
+          <article class="event"><p class="event-date"><strong>Sat</strong> 11am</p><h3>Can release</h3><p>Four-packs of Hazy Pines, two per person, until they're gone.</p></article>
+        </div>
+        <a class="text-link" href="events.html">All events and private parties →</a>
+      </div>
+    </section>
+
+    <section class="visit-band" id="visit">
+      <div class="container visit-grid">
+        <div>
+          <p class="eyebrow">Visit</p>
+          <h2>Come thirsty, stay for the patio.</h2>
+          <dl class="hours">
+            <div><dt>Wed–Thu</dt><dd>3pm–10pm</dd></div>
+            <div><dt>Fri–Sat</dt><dd>12pm–11pm</dd></div>
+            <div><dt>Sun</dt><dd>12pm–8pm</dd></div>
+          </dl>
+          <p>48 Foundry Lane, Riverton · (555) 012-4470<br>Free parking behind the brewery and a bike rack by the door.</p>
+        </div>
+        <div class="visit-card">
+          <h3>Join the Tap Sheet</h3>
+          <p>New beers, can releases and events, every Thursday.</p>
+          <form class="inline-form" data-contact-form="You're on the list. See you Thursday.">
+            <label class="visually-hidden" for="news-email">Email</label>
+            <input id="news-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <button class="button" type="submit">Sign me up</button>
+            <p class="form-note" data-contact-note aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Tall Pines<small>Brewing Co.</small></span></a>
+        <p>Small-batch beer brewed in Riverton.<br>48 Foundry Lane · (555) 012-4470</p>
+      </div>
+      <div><h3>Drink</h3><p><a href="index.html#taps">On tap now</a><br><a href="beers.html">Our beers</a><br><a href="beers.html#cans">Cans to go</a></p></div>
+      <div><h3>Visit</h3><p><a href="events.html">Events</a><br><a href="events.html#party">Private parties</a><br><a href="index.html#visit">Hours and directions</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Tall Pines Brewing Co. · 21+ with ID · Please drink responsibly.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events and private parties | Tall Pines Brewing Co.</title>
+  <meta name="description" content="Trivia, food truck nights, can releases and private parties at the Tall Pines taproom.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="age-gate" data-age-gate hidden role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-card">
+      <img src="assets/mark.svg" alt="" width="56" height="56">
+      <h2 id="age-title">Are you 21 or older?</h2>
+      <p>You need to be of legal drinking age to visit this site.</p>
+      <div class="age-actions"><button class="button" type="button" data-age-yes>Yes, I'm 21+</button><button class="button button-outline" type="button" data-age-no>Not yet</button></div>
+      <p class="age-note" data-age-note aria-live="polite"></p>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Tall Pines<small>Brewing Co.</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="beers.html">Our beers</a>
+        <a href="events.html" aria-current="page">Events</a>
+        <a href="index.html#visit">Visit</a>
+        <a class="button button-small" href="#party">Book a party</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Events</p>
+        <h1>Trivia, trucks and new cans.</h1>
+        <p class="lead">The same few things every week, so you always know what's on, plus a party room you can book.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Every week</p><h2>The regular calendar.</h2></div>
+        <div class="event-grid">
+          <article class="event"><p class="event-date"><strong>Tue</strong> 7pm</p><h3>Taproom trivia</h3><p>Teams of up to six, three rounds, prizes from the bar. Free to play.</p></article>
+          <article class="event"><p class="event-date"><strong>Wed</strong> 6pm</p><h3>Run club</h3><p>A 5k loop from the patio at an easy pace, then a pint for anyone who wants one.</p></article>
+          <article class="event"><p class="event-date"><strong>Thu</strong> 5pm</p><h3>Food truck night</h3><p>A different truck every week. The Tap Sheet says who's coming.</p></article>
+          <article class="event"><p class="event-date"><strong>Fri</strong> 8pm</p><h3>Live music</h3><p>Local bands on the patio, inside when it rains. No cover.</p></article>
+          <article class="event"><p class="event-date"><strong>Sat</strong> 11am</p><h3>Can releases</h3><p>New cans most Saturdays, with a limit per person so everyone gets some.</p></article>
+          <article class="event"><p class="event-date"><strong>Sun</strong> 12pm</p><h3>Pints and pups</h3><p>Water bowls, treats from the bar and a shady corner of the patio.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="party">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Private parties</p>
+          <h2>Book the back room for your group.</h2>
+          <p>Birthdays, work parties, rehearsal dinners and leaving dos for 15 to 60 people. Tell us the date and the size of the group, and we'll reply within a day with what's free and what it costs.</p>
+          <ul class="check-list"><li>Your own bar and a beer list for the night</li><li>Food from our truck partners, or bring your own caterer</li><li>Guests drinking alcohol must be 21+ with ID</li></ul>
+        </div>
+        <form class="card-form" data-contact-form="We'll email you within a day with dates and prices.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Date<input name="date" type="date"></label>
+          <label>Guests<select name="guests"><option>15–25</option><option>26–40</option><option>41–60</option></select></label>
+          <label class="full">Kind of party<select name="kind"><option>Birthday</option><option>Work party</option><option>Rehearsal dinner</option><option>Something else</option></select></label>
+          <label class="full">Anything else?<textarea name="message" placeholder="Times, food, a keg of something special"></textarea></label>
+          <button class="button full" type="submit">Send my request</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Tall Pines<small>Brewing Co.</small></span></a>
+        <p>Small-batch beer brewed in Riverton.<br>48 Foundry Lane · (555) 012-4470</p>
+      </div>
+      <div><h3>Drink</h3><p><a href="index.html#taps">On tap now</a><br><a href="beers.html">Our beers</a><br><a href="beers.html#cans">Cans to go</a></p></div>
+      <div><h3>Visit</h3><p><a href="events.html">Events</a><br><a href="events.html#party">Private parties</a><br><a href="index.html#visit">Hours and directions</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Tall Pines Brewing Co. · 21+ with ID · Please drink responsibly.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

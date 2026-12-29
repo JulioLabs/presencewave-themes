@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Static Fuzz Brewing | New cans every other Saturday</title>
+  <meta name="description" content="Can Release is a loud one-page theme for small-batch breweries and cideries, with a release countdown and a pre-order request with a per-person limit and a pickup window.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div class="age-gate" data-age-gate hidden role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-card">
+      <img src="assets/mark.svg" alt="" width="56" height="56">
+      <h2 id="age-title">21 or older?</h2>
+      <p>You need to be of legal drinking age to visit this site.</p>
+      <div class="age-actions"><button class="button" type="button" data-age-yes>Yes, I'm 21+</button><button class="button button-ghost" type="button" data-age-no>Not yet</button></div>
+      <p class="age-note" data-age-note aria-live="polite"></p>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="marquee"><span>Next drop Saturday 11am · Two four-packs per person · Pay at pickup · ID checked at the door · Next drop Saturday 11am · Two four-packs per person · Pay at pickup · ID checked at the door ·</span></div></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Static Fuzz</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#drop">The drop</a>
+        <a href="#how">How it works</a>
+        <a href="#taproom">Taproom</a>
+        <a class="button button-small" href="#preorder">Pre-order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Small-batch brewery · Eastport</p>
+          <h1>Loud beer. Tiny batches. Gone by Sunday.</h1>
+          <p class="lead">We brew 600 cans at a time and release them every other Saturday. Reserve yours, pick them up, done.</p>
+          <div class="countdown" data-countdown aria-live="off">
+            <div><strong data-cd="days">0</strong><span>days</span></div>
+            <div><strong data-cd="hours">0</strong><span>hours</span></div>
+            <div><strong data-cd="minutes">0</strong><span>minutes</span></div>
+            <div><strong data-cd="seconds">0</strong><span>seconds</span></div>
+          </div>
+          <p class="countdown-label" data-countdown-label></p>
+          <div class="hero-actions">
+            <a class="button" href="#preorder">Reserve my cans</a>
+            <a class="button button-ghost" href="#drop">See the drop</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/cans.svg" alt="" width="560" height="460"></div>
+      </div>
+    </section>
+
+    <section class="drop-band" id="drop">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">This drop</p><h2>Three beers. Pick your packs.</h2>
+          <p>Choose how many four-packs of each, up to the limit, and a pickup window. You'll see the total. It's a request: we confirm by email, and you pay when you pick up.</p></div>
+        <div class="drop-grid">
+          <form class="drop" data-preorder></form>
+          <aside class="cart" data-cart aria-live="polite"></aside>
+        </div>
+        <p class="fine-print">Prices and beers are examples. 21+ with a valid ID at pickup; one order per person.</p>
+      </div>
+    </section>
+
+    <section class="request-band" id="preorder">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Reserve</p>
+          <h2>Hold my cans.</h2>
+          <p>Your packs and pickup window are filled in. We'll email you a confirmation, and your cans wait on the shelf with your name on them until close on Sunday.</p>
+        </div>
+        <form class="card-form" data-contact-form="Check your email for your confirmation.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="full">Your order<textarea name="order" data-order-summary readonly></textarea></label>
+          <label class="full check"><input type="checkbox" name="age" required> I'm 21 or older and will bring a valid ID</label>
+          <button class="button full" type="submit">Reserve my cans</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">How it works</p><h2>No queue round the block.</h2></div>
+        <ol class="step-grid">
+          <li><h3>Reserve</h3><p>Pre-orders open on Monday for Saturday's drop, until the cans are gone.</p></li>
+          <li><h3>Get your confirmation</h3><p>We email you your order and pickup window.</p></li>
+          <li><h3>Pick up and pay</h3><p>Bring your ID. Card or cash at the counter, in and out.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="taproom" id="taproom">
+      <div class="container visit-grid">
+        <div>
+          <p class="eyebrow">Taproom</p>
+          <h2>Or drink it fresh, right here.</h2>
+          <p>14 Dock Street, Eastport · (555) 017-3390<br>Thursday and Friday 4–10, Saturday 11–10, Sunday 12–6.</p>
+        </div>
+        <ul class="tag-list"><li>8 taps</li><li>Cider on 2</li><li>Pinball</li><li>Dogs welcome</li><li>Vinyl Sundays</li></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Static Fuzz</span></a>
+      <p>© <span data-year></span> Static Fuzz Brewing · 21+ with ID · Please drink responsibly.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="A taproom with brewing tanks and string lights">
+  <rect width="600" height="480" rx="28" fill="#e9f1e4"/>
+  <path d="M0 330h600v150H0z" fill="#d7e5cf"/>
+  <path d="M40 92c90 34 170 34 260 0s170-34 260 0" stroke="#1f2d24" stroke-width="2" fill="none"/>
+  <g fill="#f0a032"><circle cx="80" cy="104" r="7"/><circle cx="140" cy="116" r="7"/><circle cx="200" cy="120" r="7"/><circle cx="260" cy="110" r="7"/><circle cx="340" cy="104" r="7"/><circle cx="400" cy="114" r="7"/><circle cx="460" cy="118" r="7"/><circle cx="520" cy="106" r="7"/></g>
+  <g fill="#c9d6c4" stroke="#1f2d24" stroke-width="3">
+    <rect x="62" y="160" width="96" height="190" rx="46"/><rect x="178" y="140" width="96" height="210" rx="46"/>
+  </g>
+  <g stroke="#1f2d24" stroke-width="3"><path d="M80 350v40M140 350v40M196 350v40M256 350v40"/></g>
+  <g fill="#fffaf0" stroke="#1f2d24" stroke-width="3"><circle cx="110" cy="214" r="12"/><circle cx="226" cy="196" r="12"/></g><g stroke="#2f6b3a" stroke-width="3" stroke-linecap="round"><path d="M110 214l6-6M226 196l6-6"/></g>
+  <rect x="306" y="250" width="250" height="26" rx="8" fill="#2f6b3a"/>
+  <rect x="318" y="276" width="226" height="114" fill="#1f2d24"/>
+  <g fill="#f0a032"><rect x="342" y="196" width="10" height="54" rx="4"/><rect x="382" y="196" width="10" height="54" rx="4"/><rect x="422" y="196" width="10" height="54" rx="4"/><rect x="462" y="196" width="10" height="54" rx="4"/><rect x="502" y="196" width="10" height="54" rx="4"/></g>
+  <rect x="330" y="182" width="196" height="16" rx="8" fill="#1f2d24"/>
+  <g>
+    <path d="M352 300h44l-6 70h-32z" fill="#f6c25b" stroke="#1f2d24" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M350 300c4-14 44-14 48 0" fill="#fffaf0" stroke="#1f2d24" stroke-width="3"/>
+    <path d="M424 300h44l-6 70h-32z" fill="#b5501f" stroke="#1f2d24" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M422 300c4-14 44-14 48 0" fill="#fffaf0" stroke="#1f2d24" stroke-width="3"/>
+  </g>
+  <path d="M484 300h32l-4 70h-24z" fill="#e7d9a8" stroke="#1f2d24" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M482 300c3-12 33-12 36 0" fill="#fffaf0" stroke="#1f2d24" stroke-width="3"/>
+</svg>
