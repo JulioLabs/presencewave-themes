@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Willow Lane Animal Rescue | Foster, adopt and help in Oak Hollow</title>
+  <meta name="description" content="Second Chance is a soft, playful single-page theme for animal rescues, with a foster match quiz that suggests the right kind of foster and carries it into the foster form.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#content"><img src="assets/mark.svg" alt="" width="42" height="42">Willow Lane Rescue</a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#pets">Adopt</a>
+        <a href="#match">Foster</a>
+        <a href="#help">Help</a>
+        <a class="button button-small" href="#match">Find your foster</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Foster-based animal rescue</p>
+          <h1>Every pet deserves a couch to nap on.</h1>
+          <p class="lead">We don't have a shelter. Our dogs and cats live with foster families until they find their forever home, so the more fosters we have, the more pets we can save.</p>
+          <div class="hero-actions">
+            <a class="button" href="#match">Become a foster</a>
+            <a class="button button-outline" href="#pets">Meet the pets</a>
+          </div>
+          <ul class="hero-proof"><li>All vet bills paid</li><li>Food and supplies included</li><li>Help 7 days a week</li></ul>
+        </div>
+        <div class="hero-art" aria-hidden="true"><img src="assets/home.svg" alt="" width="600" height="480"></div>
+      </div>
+    </section>
+
+    <section id="pets">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Ready to adopt</p><h2>Say hi to a few friends.</h2><p>Every pet is spayed or neutered, vaccinated and microchipped. Adoption fees are examples.</p></div>
+        <div class="pets">
+          <article class="pet"><div class="pet-art"><img src="assets/paw.svg" alt=""></div><h3>Biscuit</h3><p class="pet-facts">Dog · 3 years · $175</p><p>A couch potato who loves car rides and other dogs.</p></article>
+          <article class="pet"><div class="pet-art"><img src="assets/paw.svg" alt=""></div><h3>Pepper</h3><p class="pet-facts">Cat · 1 year · $95</p><p>Chatty, curious and very good at opening drawers.</p></article>
+          <article class="pet"><div class="pet-art"><img src="assets/paw.svg" alt=""></div><h3>Duke</h3><p class="pet-facts">Dog · 9 years · $50</p><p>A gentle senior who just wants a sunny spot and a walk.</p></article>
+          <article class="pet"><div class="pet-art"><img src="assets/paw.svg" alt=""></div><h3>Mango &amp; Kiwi</h3><p class="pet-facts">Cats · 4 months · $150 for both</p><p>Bonded kittens. They go home together.</p></article>
+        </div>
+        <p class="fine-print">Swap the paw prints for photos of your own pets.</p>
+      </div>
+    </section>
+
+    <section class="match-band" id="match">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Foster match</p>
+          <h2>Which kind of foster fits your life?</h2>
+          <p>Answer four quick questions and we'll suggest a match. You can always change your mind.</p>
+        </div>
+        <div class="match">
+          <div class="questions" data-questions>
+            <fieldset class="question"><legend>Where do you live?</legend><div class="answers" data-q="home"><button type="button" data-a="apartment" aria-pressed="true">Apartment</button><button type="button" data-a="house" aria-pressed="false">House</button><button type="button" data-a="yard" aria-pressed="false">House with a fenced yard</button></div></fieldset>
+            <fieldset class="question"><legend>How much are you home?</legend><div class="answers" data-q="time"><button type="button" data-a="day" aria-pressed="false">Most of the day</button><button type="button" data-a="evenings" aria-pressed="true">Evenings and weekends</button></div></fieldset>
+            <fieldset class="question"><legend>Any pets at home?</legend><div class="answers" data-q="pets"><button type="button" data-a="none" aria-pressed="true">None</button><button type="button" data-a="dogs" aria-pressed="false">Dogs</button><button type="button" data-a="cats" aria-pressed="false">Cats</button></div></fieldset>
+            <fieldset class="question"><legend>For how long?</legend><div class="answers" data-q="length"><button type="button" data-a="weekend" aria-pressed="false">A weekend</button><button type="button" data-a="weeks" aria-pressed="true">A few weeks</button><button type="button" data-a="adopted" aria-pressed="false">Until they're adopted</button></div></fieldset>
+          </div>
+          <aside class="result" data-result aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="foster">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Foster application</p>
+          <h2>Open your door for a while.</h2>
+          <p>A foster coordinator calls you within three days, visits your home and matches you with a pet. We pay for food, supplies and vet care.</p>
+          <p>Renting? We'll need your landlord's OK. Ask us for a letter they can sign.</p>
+        </div>
+        <form class="card-form" data-contact-form="A foster coordinator will call you within three days.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+          <label>ZIP code<input name="zip" autocomplete="postal-code" inputmode="numeric"></label>
+          <label class="full">Your match<input name="match" data-match-field placeholder="Use the foster match above, or tell us what you'd like"></label>
+          <label class="full">Tell us about your home<textarea name="message" placeholder="Who lives with you, your pets, your schedule"></textarea></label>
+          <button class="button full" type="submit">Send my application</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="help">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Other ways to help</p><h2>Not ready to foster? You can still help.</h2></div>
+        <div class="ways">
+          <article class="way"><h3>Send something</h3><p>Our wish list right now:</p><ul class="wish"><li>Kitten food</li><li>Puppy pads</li><li>Cat litter</li><li>Gift cards for the vet</li></ul></article>
+          <article class="way"><h3>Give monthly</h3><p>$20 a month pays for one pet's vaccines. Ask us for a receipt for your records.</p><a class="button button-peach" href="#">Donate</a></article>
+          <article class="way"><h3>Drive a pet</h3><p>Got a car and a Saturday? Take pets to vet visits and adoption days.</p><a class="button button-outline" href="#foster">Tell us</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="match-band">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Adoption days</p><h2>Come meet them in person.</h2></div>
+        <div class="days">
+          <article class="day"><strong>8<small>MAR</small></strong><div><h3>Pet store adoption day</h3><p>Saturday 11am–3pm · Oak Hollow Pet Supply</p></div></article>
+          <article class="day"><strong>22<small>MAR</small></strong><div><h3>Kitten shower</h3><p>Sunday 1–4pm · bring a wish list gift</p></div></article>
+          <article class="day"><strong>5<small>APR</small></strong><div><h3>Senior dog meet-up</h3><p>Saturday 10am · Willow Park, by the pond</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#content"><img src="assets/mark.svg" alt="" width="38" height="38">Willow Lane Rescue</a>
+        <p>A foster-based dog and cat rescue in Oak Hollow.<br>(555) 019-2275 · hello@example.org</p>
+      </div>
+      <div><h3>Pets</h3><p><a href="#pets">Adopt</a><br><a href="#match">Foster</a><br><a href="#help">Wish list</a></p></div>
+      <div><h3>Us</h3><p><a href="#help">Donate</a><br><a href="#help">Volunteer</a><br><a href="mailto:hello@example.org">Contact us</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Willow Lane Animal Rescue · A nonprofit organization.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Give | Northside Food Share</title>
+  <meta name="description" content="Ways to give to Northside Food Share: bring food, give money or host a food drive.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Northside<small>Food Share</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#food">Get food</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="give.html" aria-current="page">Give</a>
+        <a class="button button-small" href="volunteer.html#shifts">Pick a shift</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Give</p>
+        <h1>Every can, dollar and hour goes to a neighbor.</h1>
+        <p class="lead">We're run by volunteers, so your gift buys food, not offices. Ask us for a receipt for your records.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Ways to give</p><h2>Pick the one that fits.</h2></div>
+        <div class="ways">
+          <article class="way"><h3>Bring food</h3><p>Drop groceries in the green bin by the door while we're open. Check the most-needed list first.</p><a class="button button-outline" href="index.html#needs">Most needed</a></article>
+          <article class="way"><h3>Give money</h3><p>$25 stocks a family's shelf for a week. Give once or every month on our secure donation page.</p><a class="button" href="#">Donate</a></article>
+          <article class="way"><h3>Host a food drive</h3><p>At work, school or church. We'll bring bins, a list and a thank-you poster.</p><a class="button button-outline" href="#drive">Plan a drive</a></article>
+        </div>
+        <p class="fine-print">Link the Donate button to your own donation page (your payment provider, bank or fiscal sponsor).</p>
+      </div>
+    </section>
+
+    <section class="booking" id="drive">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Food drives</p>
+          <h2>Plan a food drive with us.</h2>
+          <p>Tell us where and when, and we'll send the bins, the list and someone to pick it all up.</p>
+          <ul class="check-list">
+            <li>Bins and a printed most-needed list</li>
+            <li>Pick-up when your drive ends</li>
+            <li>A thank-you poster with the total</li>
+          </ul>
+        </div>
+        <form class="card-form" data-contact-form="We'll write back within two days to plan your drive.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Where<input name="place" placeholder="Office, school, church…"></label>
+          <label>When<input name="when" placeholder="e.g. the first week of March"></label>
+          <label class="full">Anything else?<textarea name="message" placeholder="How many people, a theme, a goal you'd like to hit"></textarea></label>
+          <button class="button full" type="submit">Plan my drive</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Northside<small>Food Share</small></span></a>
+        <p>A volunteer-run food pantry in Lakeview.<br>210 Mercer Street · (555) 014-2290</p>
+      </div>
+      <div><h3>Get help</h3><p><a href="index.html#food">Pantry hours</a><br><a href="index.html#food">Home delivery</a><br><a href="index.html#needs">What we have</a></p></div>
+      <div><h3>Help out</h3><p><a href="volunteer.html">Volunteer</a><br><a href="give.html">Give</a><br><a href="give.html#drive">Host a food drive</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Northside Food Share · A nonprofit organization.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join | Elm Park Neighbors</title>
+  <meta name="description" content="Join Elm Park Neighbors: pick a membership and a committee.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Elm Park<small>Neighbors</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#work">Our work</a>
+        <a href="events.html">Events</a>
+        <a href="join.html" aria-current="page">Join</a>
+        <a class="button button-small" href="events.html#rsvp">RSVP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Join</p>
+        <h1>Members make the noise City Hall hears.</h1>
+        <p class="lead">Anyone can come to a meeting. Members vote on what we work on, and dues pay for flyers, permits and block party supplies.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="tiers">
+          <article class="tier"><h3>Student or senior</h3><p class="tier-price">$5 <small>a year</small></p><p>A vote at every meeting and the monthly newsletter.</p></article>
+          <article class="tier featured"><h3>Household</h3><p class="tier-price">$15 <small>a year</small></p><p>A vote for everyone at your address, and first pick of block party tables.</p></article>
+          <article class="tier"><h3>Local business</h3><p class="tier-price">$50 <small>a year</small></p><p>Your name on our flyers and a free table at the summer fair.</p></article>
+        </div>
+        <p class="fine-print">Can't pay dues? Join anyway: tell us in the form and it's free. Dues are examples.</p>
+      </div>
+    </section>
+
+    <section class="band" id="committees">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Sign up</p>
+          <h2>Join and pick a committee.</h2>
+          <p>Committees meet once a month for an hour. Pick as many as you like, or none for now.</p>
+        </div>
+        <form class="card-form" data-contact-form="Welcome to Elm Park Neighbors. We'll email you how to pay your dues.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Membership<select name="tier"><option>Household</option><option>Student or senior</option><option>Local business</option><option>Free (I can't pay dues)</option></select></label>
+          <label>Your street<input name="street" autocomplete="address-line1"></label>
+          <fieldset class="checks full">
+            <legend>Committees</legend>
+            <label class="check"><input type="checkbox" name="committee" value="Safe streets"><span>Safe streets</span></label>
+            <label class="check"><input type="checkbox" name="committee" value="Parks and trees"><span>Parks and trees</span></label>
+            <label class="check"><input type="checkbox" name="committee" value="Events"><span>Events</span></label>
+            <label class="check"><input type="checkbox" name="committee" value="Newsletter"><span>Newsletter</span></label>
+          </fieldset>
+          <button class="button full" type="submit">Join Elm Park Neighbors</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Elm Park<small>Neighbors</small></span></a>
+        <p>The neighborhood association for Elm Park, Brookside.<br>Meetings at the Elm Park Library · (555) 017-5512</p>
+      </div>
+      <div><h3>Take part</h3><p><a href="events.html">Events</a><br><a href="events.html#rsvp">RSVP</a><br><a href="join.html">Join</a></p></div>
+      <div><h3>About</h3><p><a href="index.html#work">Our work</a><br><a href="join.html#committees">Committees</a><br><a href="mailto:hello@example.org">Contact us</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Elm Park Neighbors · A nonprofit neighborhood association.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

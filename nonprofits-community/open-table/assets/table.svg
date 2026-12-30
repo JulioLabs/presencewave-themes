@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" fill="none">
+  <clipPath id="card"><rect x="20" y="20" width="560" height="440" rx="40"/></clipPath>
+  <rect x="20" y="20" width="560" height="440" rx="40" fill="#e5f0e8"/>
+  <circle cx="470" cy="110" r="54" fill="#f3c34f"/>
+  <path clip-path="url(#card)" d="M20 300c80-40 190-50 290-30s190 20 270-10v200H20z" fill="#cfe3d6"/>
+  <rect x="70" y="318" width="460" height="22" rx="11" fill="#2f6b4f"/>
+  <rect x="104" y="340" width="18" height="96" rx="9" fill="#23513b"/>
+  <rect x="478" y="340" width="18" height="96" rx="9" fill="#23513b"/>
+  <!-- crate of vegetables -->
+  <rect x="110" y="236" width="150" height="82" rx="10" fill="#b55c1c"/>
+  <path d="M110 262h150M110 290h150" stroke="#e2792f" stroke-width="6"/>
+  <circle cx="142" cy="230" r="24" fill="#e2792f"/>
+  <circle cx="186" cy="222" r="26" fill="#f3c34f"/>
+  <circle cx="230" cy="230" r="22" fill="#d9483b"/>
+  <path d="M186 196c0-14 8-22 20-24M142 206c-2-10 2-18 10-22" stroke="#2f6b4f" stroke-width="6" stroke-linecap="round"/>
+  <!-- bowl with steam -->
+  <path d="M300 268h120c0 30-27 50-60 50s-60-20-60-50z" fill="#fffdf8" stroke="#1e2a24" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M336 246c-8-10 8-18 0-30M362 246c-8-10 8-18 0-30M388 246c-8-10 8-18 0-30" stroke="#5b6961" stroke-width="5" stroke-linecap="round"/>
+  <!-- loaf -->
+  <path d="M438 318c0-28 18-44 42-44s42 16 42 44z" fill="#e2b06a" stroke="#b55c1c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M462 288l8 14M484 284l6 16M504 292l4 14" stroke="#b55c1c" stroke-width="4" stroke-linecap="round"/>
+  <!-- hearts -->
+  <path d="M300 120c-12-14-34-2-24 16l24 22 24-22c10-18-12-30-24-16z" fill="#e2792f"/>
+  <path d="M200 92c-8-9-22-1-16 10l16 14 16-14c6-11-8-19-16-10z" fill="#2f6b4f"/>
+</svg>

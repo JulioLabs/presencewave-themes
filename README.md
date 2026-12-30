@@ -242,6 +242,18 @@ Themes for craft breweries and taprooms, wineries and tasting rooms, brewpubs, w
 | Vine Club | Soft landing page for wine clubs with a club picker, prices and perks | [breweries-wineries-vine-club.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/breweries-wineries-vine-club.zip) |
 | Can Release | Loud landing page for small-batch breweries with a release countdown and pre-orders | [breweries-wineries-can-release.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/breweries-wineries-can-release.zip) |
 
+## Nonprofits and community groups
+
+Themes for food pantries and mutual aid groups, small charities, neighborhood associations, volunteer clean-up crews and animal rescues. [Browse the collection](nonprofits-community/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Open Table | Warm multi-page theme for food pantries and mutual aid groups with a volunteer shift picker | [nonprofits-community-open-table.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/nonprofits-community-open-table.zip) |
+| Ripple | Clean, data-led landing page for small charities with an impact calculator and a pledge form | [nonprofits-community-ripple.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/nonprofits-community-ripple.zip) |
+| Common Ground | Bold multi-page theme for neighborhood associations with filterable events and RSVPs | [nonprofits-community-common-ground.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/nonprofits-community-common-ground.zip) |
+| Trail Crew | Outdoorsy landing page for clean-up groups with a countdown and a crew planner | [nonprofits-community-trail-crew.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/nonprofits-community-trail-crew.zip) |
+| Second Chance | Soft, playful landing page for animal rescues with a foster match quiz | [nonprofits-community-second-chance.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/nonprofits-community-second-chance.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events | Elm Park Neighbors</title>
+  <meta name="description" content="Meetings, socials and clean-ups in Elm Park. Pick an event and RSVP.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Elm Park<small>Neighbors</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#work">Our work</a>
+        <a href="events.html" aria-current="page">Events</a>
+        <a href="join.html">Join</a>
+        <a class="button button-small" href="events.html#rsvp">RSVP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Events</p>
+        <h1>Something every month.</h1>
+        <p class="lead">Meetings to decide things, socials to meet people, and clean-ups to get our hands dirty. Pick one and tell us you're coming.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="filter" role="group" aria-label="Kind of event" data-kind-filter>
+          <button type="button" aria-pressed="true" data-value="all">Everything</button>
+          <button type="button" aria-pressed="false" data-value="meeting">Meetings</button>
+          <button type="button" aria-pressed="false" data-value="social">Socials</button>
+          <button type="button" aria-pressed="false" data-value="cleanup">Clean-ups</button>
+        </div>
+        <div class="event-list" data-event-list aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="band" id="rsvp">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">RSVP</p>
+          <h2>Tell us you're coming.</h2>
+          <p>It helps us plan chairs, snacks and gloves. We'll send a reminder the day before.</p>
+          <p>Need a ride, childcare or an interpreter? Say so in the note and we'll sort it out.</p>
+        </div>
+        <form class="card-form" data-contact-form="See you there. We'll send a reminder the day before.">
+          <label class="full">Event<select name="event" data-event-field></select></label>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>How many of you?<select name="people"><option>Just me</option><option>2</option><option>3–4</option><option>5 or more</option></select></label>
+          <label>Your street<input name="street" autocomplete="address-line1" placeholder="So we know which block"></label>
+          <label class="full">Anything we should know?<textarea name="message" placeholder="A ride, childcare, an interpreter, a question for the meeting"></textarea></label>
+          <button class="button full" type="submit">Count me in</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Elm Park<small>Neighbors</small></span></a>
+        <p>The neighborhood association for Elm Park, Brookside.<br>Meetings at the Elm Park Library · (555) 017-5512</p>
+      </div>
+      <div><h3>Take part</h3><p><a href="events.html">Events</a><br><a href="events.html#rsvp">RSVP</a><br><a href="join.html">Join</a></p></div>
+      <div><h3>About</h3><p><a href="index.html#work">Our work</a><br><a href="join.html#committees">Committees</a><br><a href="mailto:hello@example.org">Contact us</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Elm Park Neighbors · A nonprofit neighborhood association.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

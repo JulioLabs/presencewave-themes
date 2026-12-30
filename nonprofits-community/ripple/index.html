@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page by Page | Free reading tutors for kids in Fairview</title>
+  <meta name="description" content="Ripple is a clean, data-led single-page theme for small charities, with an impact calculator that shows what a gift pays for and a pledge request.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#content"><img src="assets/mark.svg" alt="" width="40" height="40">Page by Page</a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#programs">What we do</a>
+        <a href="#impact">Your impact</a>
+        <a href="#money">Where it goes</a>
+        <a class="button button-small" href="#pledge">Give</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Reading tutors for kids</p>
+          <h1>One hour a week turns a struggling reader into a confident one.</h1>
+          <p class="lead">We match volunteer tutors with second and third graders in Fairview's public schools, and send a bag of books home every month. Free for every family.</p>
+          <div class="hero-actions">
+            <a class="button" href="#impact">See what your gift does</a>
+            <a class="button button-outline" href="#programs">How it works</a>
+          </div>
+        </div>
+        <div class="stat-board">
+          <div class="stat"><strong>640</strong><span>kids tutored this school year</span></div>
+          <div class="stat"><strong>92%</strong><span>moved up a reading level</span></div>
+          <div class="stat stat-wide"><img src="assets/book.svg" alt="" width="56" height="56"><div><strong>11,800</strong><span>books sent home to keep</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What we do</p>
+          <h2>Three programs, one goal: kids who love to read.</h2>
+        </div>
+        <div class="programs">
+          <article class="program"><span class="program-tag">Weekly</span><h3>Reading buddies</h3><p>A trained volunteer and the same child, one hour a week at school, all year long.</p></article>
+          <article class="program"><span class="program-tag">Monthly</span><h3>Book bags</h3><p>Four new books a month, chosen by the child, to keep and read at home with family.</p></article>
+          <article class="program"><span class="program-tag">Summer</span><h3>Summer reading camp</h3><p>Four weeks of stories, games and library trips, so kids don't lose ground over the break.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="calc-band" id="impact">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Your impact</p>
+          <h2>See what your gift pays for.</h2>
+          <p>Pick an amount, once or every month. We'll show you what it covers, then send you a secure link to give.</p>
+        </div>
+        <div class="calc">
+          <div class="calc-panel">
+            <fieldset>
+              <legend>Amount</legend>
+              <div class="chips" data-amounts>
+                <button type="button" data-amount="25" aria-pressed="false">$25</button>
+                <button type="button" data-amount="50" aria-pressed="true">$50</button>
+                <button type="button" data-amount="100" aria-pressed="false">$100</button>
+                <button type="button" data-amount="250" aria-pressed="false">$250</button>
+              </div>
+            </fieldset>
+            <label>Or another amount ($)<input type="number" min="5" step="5" inputmode="numeric" data-custom placeholder="e.g. 75"></label>
+            <fieldset class="often">
+              <legend>How often</legend>
+              <div class="chips" data-often>
+                <button type="button" data-value="once" aria-pressed="true">One time</button>
+                <button type="button" data-value="monthly" aria-pressed="false">Every month</button>
+              </div>
+            </fieldset>
+          </div>
+          <div class="result" data-result aria-live="polite"></div>
+        </div>
+        <p class="fine-print">Costs are examples. Change them in <code>IMPACT</code> at the top of <code>js/main.js</code>.</p>
+      </div>
+    </section>
+
+    <section id="money">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Where it goes</p>
+          <h2>Most of every dollar reaches a child.</h2>
+          <p>We're a small team with a lot of volunteers, so we keep costs low. Our yearly report and audited accounts are free to read.</p>
+          <a class="button button-outline" href="#">Read the yearly report</a>
+        </div>
+        <div class="bars">
+          <div><p class="bar-label"><span>Tutoring and books</span><span>84%</span></p><div class="bar"><span style="width: 84%"></span></div></div>
+          <div><p class="bar-label"><span>Training volunteers</span><span>9%</span></p><div class="bar mint"><span style="width: 9%"></span></div></div>
+          <div><p class="bar-label"><span>Running the office</span><span>7%</span></p><div class="bar coral"><span style="width: 7%"></span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pledge-band" id="pledge">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Give</p>
+          <h2>Make a pledge.</h2>
+          <p>Tell us what you'd like to give. We'll email you a secure link to complete it, and a receipt for your records afterwards.</p>
+          <ul class="check-list">
+            <li>Stop or change a monthly gift any time</li>
+            <li>Gifts in someone's name get a card</li>
+            <li>Ask about matching gifts at your work</li>
+          </ul>
+        </div>
+        <form class="card-form" data-contact-form="We'll email you a secure link to complete your gift.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="full">Your gift<input name="gift" data-gift-field placeholder="Use the calculator above, or type an amount"></label>
+          <label class="full">In someone's name? (optional)<input name="honor" placeholder="Their name, and an email for the card"></label>
+          <label class="full">A note for us (optional)<textarea name="message"></textarea></label>
+          <button class="button full" type="submit">Send my pledge</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Questions</p><h2>Good to know.</h2></div>
+        <div class="faq">
+          <details><summary>Do you take gifts by check?</summary><p>Yes. Make it out to Page by Page and mail it to 75 Library Way, Fairview. We'll send a receipt.</p></details>
+          <details><summary>Can I volunteer as a tutor?</summary><p>Yes, if you can give one hour a week during the school day. We train you and pass a background check first.</p></details>
+          <details><summary>Can my company sponsor a school?</summary><p>One school costs about $12,000 a year. Write to us and we'll send what sponsors get.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#content"><img src="assets/mark.svg" alt="" width="36" height="36">Page by Page</a>
+        <p>Free reading tutors for kids in Fairview.<br>75 Library Way · (555) 016-3381</p>
+      </div>
+      <div><h3>Help</h3><p><a href="#pledge">Give</a><br><a href="#impact">Your impact</a><br><a href="#money">Where it goes</a></p></div>
+      <div><h3>About</h3><p><a href="#programs">Programs</a><br><a href="#">Yearly report</a><br><a href="mailto:hello@example.org">Contact us</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Page by Page · A nonprofit organization.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
