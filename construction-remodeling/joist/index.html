@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madrona Deck Co. | Custom decks and patios in Portland</title>
+  <meta name="description" content="Joist is a warm one-page theme for deck and patio builders, with a deck builder that draws the plan and gives a price range and a materials summary.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Madrona Deck Co.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="#builder">Design a deck</a>
+        <a href="#materials">Materials</a>
+        <a href="#process">How it works</a>
+        <a class="button button-small" href="#quote">Get a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Decks · Patios · Pergolas</p>
+          <h1>More summer, right outside the door.</h1>
+          <p class="lead">Custom decks built to last through Portland winters, in cedar, composite or pressure-treated wood. Designed with you, built by our own crew in about two weeks.</p>
+          <div class="hero-actions">
+            <a class="button" href="#builder">Design my deck</a>
+            <a class="button button-outline" href="#materials">Compare materials</a>
+          </div>
+          <p class="season"><strong>Booking now</strong> for spring and early summer builds</p>
+        </div>
+        <div aria-hidden="true"><img src="assets/deck.svg" alt="" width="600" height="460"></div>
+      </div>
+    </section>
+
+    <section class="builder-band" id="builder">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Deck builder</p>
+          <h2>Sketch your deck, see the price.</h2>
+          <p>Set the size, the wood and the extras. The plan and the price update as you go.</p>
+        </div>
+        <div class="builder">
+          <div>
+            <div class="box">
+              <h3>Size</h3>
+              <div class="dims">
+                <div class="stepper"><button type="button" data-step="width" data-by="-2" aria-label="Narrower">−</button><span data-width>16 ft<small>wide</small></span><button type="button" data-step="width" data-by="2" aria-label="Wider">+</button></div>
+                <div class="stepper"><button type="button" data-step="depth" data-by="-2" aria-label="Shallower">−</button><span data-depth>12 ft<small>deep</small></span><button type="button" data-step="depth" data-by="2" aria-label="Deeper">+</button></div>
+              </div>
+            </div>
+            <div class="box"><h3>Decking</h3><div class="chips" role="group" aria-label="Decking" data-material></div><p class="material-note" data-material-note></p></div>
+            <div class="box"><h3>Railing</h3><div class="chips" role="group" aria-label="Railing" data-railing></div></div>
+            <div class="box">
+              <h3>Stairs and extras</h3>
+              <div class="dims">
+                <div class="stepper"><button type="button" data-step="stairs" data-by="-1" aria-label="Fewer stairs">−</button><span data-stairs>1<small>set of stairs</small></span><button type="button" data-step="stairs" data-by="1" aria-label="More stairs">+</button></div>
+              </div>
+              <div class="chips" role="group" aria-label="Extras" data-extras style="margin-top:12px"></div>
+            </div>
+          </div>
+          <aside class="plan" aria-live="polite" data-plan></aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="materials">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">Materials</p><h2>Three woods, three budgets.</h2></div>
+        <div class="woods">
+          <article class="wood"><div class="swatch pt"></div><h3>Pressure-treated</h3><p>The budget pick. Sturdy and classic; needs a stain every couple of years.</p><p class="life">Lasts 15–20 years</p></article>
+          <article class="wood"><div class="swatch cedar"></div><h3>Western red cedar</h3><p>Warm color, smells great, stays cool underfoot. Seal it every year or let it go silver.</p><p class="life">Lasts 20–25 years</p></article>
+          <article class="wood"><div class="swatch composite"></div><h3>Composite</h3><p>No staining, no splinters, no rot. Costs more up front, almost nothing after.</p><p class="life">Lasts 25–30 years</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="container">
+        <div class="section-head"><p class="eyebrow">How it works</p><h2>From sketch to first barbecue.</h2></div>
+        <ol class="steps">
+          <li><h3>Backyard visit</h3><p>We measure, check the slope and the footings, and talk through how you'll use it.</p></li>
+          <li><h3>Design and quote</h3><p>A drawing with every board, and a fixed price, within a week.</p></li>
+          <li><h3>Permit</h3><p>We handle the city permit when it's needed, usually for decks over 30 inches high.</p></li>
+          <li><h3>Build</h3><p>About two weeks for most decks, and we haul away every scrap.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="form-band" id="quote">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Get a quote</p>
+          <h2>Let's plan it in your backyard.</h2>
+          <p>Send us your deck idea and we'll set up a free visit, usually within a week.</p>
+          <ul class="check-list">
+            <li>Free backyard visit and drawing</li>
+            <li>Fixed price before we start</li>
+            <li>Five-year warranty on our workmanship</li>
+          </ul>
+        </div>
+        <form class="card-form" data-contact-form="We'll email you within two business days to set up a backyard visit.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+          <label>ZIP code<input name="zip" inputmode="numeric" autocomplete="postal-code" placeholder="97214"></label>
+          <label class="full">Your deck<input name="deck" data-deck-field placeholder="e.g. 16 × 12 ft, cedar, wood railing, 1 set of stairs"></label>
+          <label class="full">Is there a deck there now?<select name="existing"><option>No, it's a new deck</option><option>Yes, replace it</option><option>Yes, add on to it</option></select></label>
+          <label class="full">Anything else?<textarea name="notes" placeholder="How high off the ground, a hot tub, shade, the view you want"></textarea></label>
+          <button class="button full" type="submit">Request my backyard visit</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Madrona Deck Co.</span></a>
+        <p>Custom decks, patios and pergolas in Portland and the east side suburbs. Licensed and insured.</p>
+      </div>
+      <div><h3>Contact</h3><p><a href="tel:+15550163318">(555) 016-3318</a><br><a href="mailto:hello@example.com">hello@example.com</a></p></div>
+      <div><h3>Shop</h3><p>2215 SE Division St<br>Portland, OR 97202</p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Madrona Deck Co.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

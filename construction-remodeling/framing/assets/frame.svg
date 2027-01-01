@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" fill="none">
+  <rect width="640" height="520" fill="#1c1c1c"/>
+  <g stroke="#3a3a3a" stroke-width="1"><path d="M0 60h640M0 140h640M0 220h640M0 300h640M0 380h640M0 460h640M80 0v520M160 0v520M240 0v520M320 0v520M400 0v520M480 0v520M560 0v520"/></g>
+  <path d="M90 250 320 90l230 160" stroke="#ff6a13" stroke-width="14" stroke-linejoin="round"/>
+  <g stroke="#e8e6e1" stroke-width="10"><path d="M130 240v200M510 240v200M120 440h400M130 330h380"/>
+  <path d="M180 240v200M230 240v200M280 240v90M360 240v90M410 240v200M460 240v200"/></g>
+  <g stroke="#e8e6e1" stroke-width="6"><path d="M280 330v110M360 330v110M280 380h80"/><path d="M180 180l0 60M230 146v94M410 146v94M460 180v60M320 104v136"/></g>
+  <path d="M60 470h520" stroke="#ff6a13" stroke-width="8"/>
+  <g fill="#ff6a13"><path d="M0 500h40l-20 20H0zM60 500h40l-20 20H40zM120 500h40l-20 20h-40zM180 500h40l-20 20h-40zM240 500h40l-20 20h-40zM300 500h40l-20 20h-40zM360 500h40l-20 20h-40zM420 500h40l-20 20h-40zM480 500h40l-20 20h-40zM540 500h40l-20 20h-40zM600 500h40v20h-60z"/></g>
+</svg>

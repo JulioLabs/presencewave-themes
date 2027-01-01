@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" fill="none">
+  <rect width="600" height="460" rx="32" fill="#e8eef0"/>
+  <circle cx="470" cy="100" r="44" fill="#f2c36b"/>
+  <path d="M0 330c90-40 180-50 300-30s220 10 300-20v180H0Z" fill="#c9d6b8"/>
+  <path d="M40 160l40-70 40 70Z M70 160l40-90 40 90Z" fill="#5c6b3c"/><path d="M80 160v30M110 160v30" stroke="#3b2a20" stroke-width="6"/>
+  <rect x="150" y="120" width="310" height="120" fill="#f5ecdf" stroke="#3b2a20" stroke-width="6"/>
+  <path d="M150 120 305 56l155 64" stroke="#3b2a20" stroke-width="6" stroke-linejoin="round" fill="#8e4d2b"/>
+  <rect x="200" y="160" width="60" height="80" fill="#fff" stroke="#3b2a20" stroke-width="5"/>
+  <rect x="330" y="150" width="90" height="56" fill="#fff" stroke="#3b2a20" stroke-width="5"/>
+  <path d="M120 240h380l40 60H80Z" fill="#c97a4a" stroke="#3b2a20" stroke-width="6" stroke-linejoin="round"/>
+  <g stroke="#8e4d2b" stroke-width="3"><path d="M110 255h400M100 270h420M90 285h440"/></g>
+  <g stroke="#3b2a20" stroke-width="6"><path d="M100 300v60M520 300v60M310 300v60"/><path d="M120 240v-44M500 240v-44M120 200h380"/></g>
+  <g stroke="#3b2a20" stroke-width="3"><path d="M160 200v40M200 200v40M240 200v40M280 200v40M340 200v40M380 200v40M420 200v40M460 200v40"/></g>
+  <path d="M520 300l40 50M540 300l40 50M520 300h20M532 316h20M544 332h20" stroke="#3b2a20" stroke-width="5"/>
+  <rect x="200" y="262" width="70" height="26" rx="6" fill="#5c6b3c"/><rect x="290" y="258" width="38" height="30" rx="15" fill="#f5ecdf" stroke="#3b2a20" stroke-width="4"/>
+</svg>

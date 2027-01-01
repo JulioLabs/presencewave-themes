@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Level Line Remodeling</title>
+  <meta name="description" content="Recent kitchen, bathroom, basement and addition projects by Level Line Remodeling, with timelines and price ranges.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Level Line<small>Remodeling</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#services">Services</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="index.html#process">How we work</a>
+        <a class="button button-small" href="estimate.html">Get a ballpark</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Projects</p>
+        <h1>Finished rooms, real numbers.</h1>
+        <p class="lead">Every project with its town, how long it took and the price range it landed in, so you know what to expect.</p>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="filter" role="group" aria-label="Filter projects" data-project-filter>
+          <button type="button" data-value="all" aria-pressed="true">All</button>
+          <button type="button" data-value="Kitchen" aria-pressed="false">Kitchens</button>
+          <button type="button" data-value="Bathroom" aria-pressed="false">Bathrooms</button>
+          <button type="button" data-value="Basement" aria-pressed="false">Basements</button>
+          <button type="button" data-value="Addition" aria-pressed="false">Additions</button>
+        </div>
+        <div class="project-grid" data-projects></div>
+        <p class="fine-print">Prices are examples. Replace them with your own projects.</p>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="container cta-grid">
+        <div><p class="eyebrow">Something like this?</p><h2>Get a ballpark for your own room.</h2></div>
+        <div class="hero-actions"><a class="button button-amber" href="estimate.html">Start my estimate</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Level Line<small>Remodeling</small></span></a>
+        <p>Kitchens, baths, basements and additions in Cedar Falls and nearby towns. Licensed and insured.<br>1408 Main Street · (555) 018-4470</p>
+      </div>
+      <div><h3>Remodeling</h3><p><a href="index.html#services">Kitchens and baths</a><br><a href="index.html#services">Basements</a><br><a href="index.html#services">Additions</a></p></div>
+      <div><h3>Start here</h3><p><a href="estimate.html">Ballpark estimate</a><br><a href="projects.html">Recent projects</a><br><a href="estimate.html#visit">Book a site visit</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Level Line Remodeling.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

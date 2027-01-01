@@ -254,6 +254,18 @@ Themes for food pantries and mutual aid groups, small charities, neighborhood as
 | Trail Crew | Outdoorsy landing page for clean-up groups with a countdown and a crew planner | [nonprofits-community-trail-crew.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/nonprofits-community-trail-crew.zip) |
 | Second Chance | Soft, playful landing page for animal rescues with a foster match quiz | [nonprofits-community-second-chance.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/nonprofits-community-second-chance.zip) |
 
+## Construction and remodeling
+
+Themes for kitchen and bath remodelers, general contractors and custom home builders, roofers, deck builders and kitchen and bath design studios. [Browse the collection](construction-remodeling/)
+
+| Theme | Style | Download |
+|---|---|---|
+| Blueprint | Clean multi-page theme for remodelers with a project estimator and a site visit request | [construction-remodeling-blueprint.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/construction-remodeling-blueprint.zip) |
+| Framing | Bold landing page for general contractors and custom home builders with a build timeline planner | [construction-remodeling-framing.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/construction-remodeling-framing.zip) |
+| Roofline | Sturdy landing page for roofing companies with a roof estimate and a storm inspection request | [construction-remodeling-roofline.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/construction-remodeling-roofline.zip) |
+| Joist | Warm landing page for deck builders with a deck builder that draws the plan | [construction-remodeling-joist.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/construction-remodeling-joist.zip) |
+| Tilework | Refined multi-page theme for kitchen and bath studios with a showroom visit planner | [construction-remodeling-tilework.zip](https://github.com/JulioLabs/presencewave-themes/releases/latest/download/construction-remodeling-tilework.zip) |
+
 ## Download links
 
 Each theme is attached to the [latest release](https://github.com/JulioLabs/presencewave-themes/releases/latest) as `<industry>-<theme>.zip`, for example `lawn-care-fairway.zip`. The cleaning themes also keep their original names (`afterglow.zip` and so on), so older links keep working.

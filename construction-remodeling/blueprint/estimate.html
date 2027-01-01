@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ballpark estimate | Level Line Remodeling</title>
+  <meta name="description" content="Get a ballpark price range and timeline for a kitchen, bathroom, basement or addition, then book a free site visit.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Level Line<small>Remodeling</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#services">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#process">How we work</a>
+        <a class="button button-small" href="estimate.html">Get a ballpark</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Ballpark estimate</p>
+        <h1>What will your project cost?</h1>
+        <p class="lead">Three quick choices give you a price range and a typical timeline. It's a ballpark, not a quote: the real number comes after a site visit.</p>
+      </div>
+    </section>
+
+    <section class="grid-bg">
+      <div class="container estimator">
+        <div>
+          <div class="step-card">
+            <h3>1. Which room?</h3>
+            <div class="choice-row" role="group" aria-label="Room" data-room-choice></div>
+          </div>
+          <div class="step-card">
+            <h3>2. How big is it?</h3>
+            <div class="range-row">
+              <label class="visually-hidden" for="size">Size in square feet</label>
+              <input id="size" type="range" min="40" max="400" step="10" value="180" data-size>
+              <output for="size" data-size-out>180 sq ft</output>
+            </div>
+            <p class="fine-print" data-size-hint></p>
+          </div>
+          <div class="step-card">
+            <h3>3. Finish level</h3>
+            <div class="choice-row" role="group" aria-label="Finish level" data-finish-choice></div>
+            <p class="fine-print" data-finish-note></p>
+          </div>
+        </div>
+        <aside class="result" aria-live="polite" data-result></aside>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container form-grid">
+        <div>
+          <p class="eyebrow">Book a site visit</p>
+          <h2>Let's measure it for real.</h2>
+          <p>We'll call within one business day to find a time. The visit is free and takes about an hour.</p>
+          <ul class="check-list">
+            <li>We measure and check what's behind the walls</li>
+            <li>You get drawings and a fixed price within two weeks</li>
+            <li>No pressure, no deposit until you sign</li>
+          </ul>
+        </div>
+        <form class="card-form" data-contact-form="We'll call you within one business day to set up your site visit.">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="full">Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="full">Your project<input name="project" data-estimate-field placeholder="e.g. Kitchen, 180 sq ft, mid-range"></label>
+          <label>ZIP code<input name="zip" inputmode="numeric" autocomplete="postal-code" placeholder="50613"></label>
+          <label>When would you like to start?<select name="start"><option>In the next 3 months</option><option>In 3–6 months</option><option>Later this year</option><option>Just planning</option></select></label>
+          <label class="full">Anything else?<textarea name="notes" placeholder="What you'd like to change, and anything we should know about the house"></textarea></label>
+          <button class="button full" type="submit">Request my site visit</button>
+          <p class="form-note full" data-contact-note aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Level Line<small>Remodeling</small></span></a>
+        <p>Kitchens, baths, basements and additions in Cedar Falls and nearby towns. Licensed and insured.<br>1408 Main Street · (555) 018-4470</p>
+      </div>
+      <div><h3>Remodeling</h3><p><a href="index.html#services">Kitchens and baths</a><br><a href="index.html#services">Basements</a><br><a href="index.html#services">Additions</a></p></div>
+      <div><h3>Start here</h3><p><a href="estimate.html">Ballpark estimate</a><br><a href="projects.html">Recent projects</a><br><a href="estimate.html#visit">Book a site visit</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Level Line Remodeling.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

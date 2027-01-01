@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Sable & Stone Kitchen + Bath</title>
+  <meta name="description" content="Recent kitchens and bathrooms by Sable & Stone, filterable by room and style.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="44" height="44"><span>Sable &amp; Stone<small>Kitchen + Bath</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html#rooms">Studio</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="index.html#process">Process</a>
+        <a class="button button-small" href="visit.html">Plan a visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Gallery</p>
+        <h1>Recent rooms.</h1>
+        <p class="lead">Kitchens and baths we designed and built in and around Raleigh, with the tile that made each one.</p>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="filters">
+          <div class="filter" role="group" aria-label="Room" data-filter="room"><span>Room</span>
+            <button type="button" data-value="all" aria-pressed="true">All</button><button type="button" data-value="Kitchen" aria-pressed="false">Kitchens</button><button type="button" data-value="Bath" aria-pressed="false">Baths</button></div>
+          <div class="filter" role="group" aria-label="Style" data-filter="style"><span>Style</span>
+            <button type="button" data-value="all" aria-pressed="true">All</button><button type="button" data-value="Warm modern" aria-pressed="false">Warm modern</button><button type="button" data-value="Classic" aria-pressed="false">Classic</button><button type="button" data-value="Old world" aria-pressed="false">Old world</button><button type="button" data-value="Soft coastal" aria-pressed="false">Soft coastal</button></div>
+        </div>
+        <div class="gallery" aria-live="polite" data-gallery></div>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="container">
+        <p class="eyebrow">Like what you see?</p>
+        <h2>See the samples in person.</h2>
+        <a class="button button-brass" href="visit.html">Plan a showroom visit</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/mark.svg" alt="" width="40" height="40"><span>Sable &amp; Stone<small>Kitchen + Bath</small></span></a>
+        <p>A kitchen and bath design studio and showroom in Raleigh. We design it, source it and build it. Licensed and insured.</p>
+      </div>
+      <div><h3>Showroom</h3><p>612 Glenwood Ave<br>Raleigh, NC 27603<br>Tue–Sat, 10am–5pm</p></div>
+      <div><h3>Talk to us</h3><p><a href="tel:+15550152277">(555) 015-2277</a><br><a href="visit.html">Plan a showroom visit</a><br><a href="gallery.html">See our work</a></p></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year></span> Sable &amp; Stone Kitchen + Bath.</p>
+      <p>Theme by <a href="https://presencewave.com">Presencewave</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
